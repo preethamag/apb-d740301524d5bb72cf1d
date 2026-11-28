@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 28 Nov 2026 01:15:02 GMT</lastBuildDate>
-<pubDate>Sat, 28 Nov 2026 01:11:57 GMT</pubDate>
+<lastBuildDate>Sat, 28 Nov 2026 16:28:58 GMT</lastBuildDate>
+<pubDate>Sat, 28 Nov 2026 16:26:56 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — Why ARR Per Employee Is a BS Metric, with David Paffenholz (Juicebox): Message-Market Fit vs Product-Market Fit / Ship It Broken / The Sequoia Discount / Hire Sellers Sooner / The MCP He Wouldn't Build (Conversational)</title>
+<itunes:title>20VC — Why ARR Per Employee Is a BS Metric, with David Paffenholz (Juicebox): Message-Market Fit vs Product-Market Fit / Ship It Broken / The Sequoia Discount / Hire Sellers Sooner / The MCP He Wouldn't Build (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-juicebox-paffenholz</guid>
+<pubDate>Sat, 28 Nov 2026 16:26:56 GMT</pubDate>
+<description>Andrew and Ava brief 20VC: Harry Stebbings with David Paffenholz, co-founder and CEO of Juicebox, the AI recruiting search tool Harry calls the LinkedIn Recruiter killer ($80 million Series B at an $850 million valuation, per the show notes). Why he got lost building the sales machine and neglected self-serve, why time-to-value matters less than answer quality once products go agentic, two and a half years as a two-person company, and the pivot rule that took them from a jukebox app to recruiting. Message-market fit versus product-market fit: a viral, admittedly broken LinkedIn launch whose first 100 paying users all churned within two months. The Sequoia IC and the paper term sheet, whether the Sequoia discount is real, the regret of not hiring sellers faster, the 70% deal-prediction test, 20% commissions, London on SF salary bands, why AI-native recruiting agencies don't work, turning down a 2x+ extension the day the wire landed, 240 outreaches and three replies, Harry's Instinct jersey trick, the MCP he refused to build, and why ARR per employee is a vanity metric. Listen from 14:50 to 18:05, 26:55 to 30:30, and 54:40 to 57:05.
+
+Listen verdict: LISTEN 00:14:50-00:18:05 (message-market vs product-market fit, the viral broken launch, 100 paying users all churned, polish mistake), 00:26:55-00:30:30 (hire sellers sooner, first AE Chris, the 70% deal-prediction test, demo on the first call) and 00:54:40-00:57:05 (the MCP he wouldn't build, ARR per employee as a vanity metric). Good 00:05:35-00:08:30 (sales-machine distraction, time-to-value vs quality for agentic products), 00:12:05-00:13:58 (recruiting-tech market math), 00:21:30-00:25:25 (Sequoia walk, IC, paper term sheet, discount), 00:39:50-00:42:15 (AI-native services), 00:43:55-00:46:00 (turning down 2x+), 00:50:30-00:52:45 (240 outreaches, personalization, Harry's Instinct jersey). Skim 00:04:15-00:05:35, 00:08:30-00:12:05, 00:32:10-00:39:50, 00:46:00-00:50:30. Skip 00:00:21-00:04:12 (intro + ads), 00:18:05-00:19:25, 00:57:15-end (ads) (box-transcript times).
+
+Sticky insights:
+- Message-market fit (a launch makes people want to learn more) is a different test from product-market fit; ship immediately even if broken. Juicebox's May 2023 viral launch got its first 100 paying users, and all of them churned within two months, but the stream of new users became the test lab.
+- Hand off sales when you can predict deals: after a discovery call David could call close-or-stall with ~70% accuracy. His regret is hiring sellers too slowly after the A. 20% commission early; demo on the first call in AI.
+- He refused to build MCP for ~5 months because nobody had a use case; now MCP usage is 'growing like crazy.' ARR per employee is 'a vanity metric in almost all cases'; only ARR growth matters.
+- The Sequoia discount is real (could have raised 'significantly higher'), but same dilution and cash wasn't the constraint. Turned down a 2x+ A extension the day the wire landed; never took the highest price.
+- Harry used Instinct to edit a photo of himself holding a football jersey with a candidate's surname on it, and it 'worked brilliantly.'</description>
+<itunes:summary>Andrew and Ava brief 20VC: Harry Stebbings with David Paffenholz, co-founder and CEO of Juicebox, the AI recruiting search tool Harry calls the LinkedIn Recruiter killer ($80 million Series B at an $850 million valuation, per the show notes). Why he got lost building the sales machine and neglected self-serve, why time-to-value matters less than answer quality once products go agentic, two and a half years as a two-person company, and the pivot rule that took them from a jukebox app to recruiting. Message-market fit versus product-market fit: a viral, admittedly broken LinkedIn launch whose first 100 paying users all churned within two months. The Sequoia IC and the paper term sheet, whether the Sequoia discount is real, the regret of not hiring sellers faster, the 70% deal-prediction test, 20% commissions, London on SF salary bands, why AI-native recruiting agencies don't work, turning down a 2x+ extension the day the wire landed, 240 outreaches and three replies, Harry's Instinct jersey trick, the MCP he refused to build, and why ARR per employee is a vanity metric. Listen from 14:50 to 18:05, 26:55 to 30:30, and 54:40 to 57:05.
+
+Listen verdict: LISTEN 00:14:50-00:18:05 (message-market vs product-market fit, the viral broken launch, 100 paying users all churned, polish mistake), 00:26:55-00:30:30 (hire sellers sooner, first AE Chris, the 70% deal-prediction test, demo on the first call) and 00:54:40-00:57:05 (the MCP he wouldn't build, ARR per employee as a vanity metric). Good 00:05:35-00:08:30 (sales-machine distraction, time-to-value vs quality for agentic products), 00:12:05-00:13:58 (recruiting-tech market math), 00:21:30-00:25:25 (Sequoia walk, IC, paper term sheet, discount), 00:39:50-00:42:15 (AI-native services), 00:43:55-00:46:00 (turning down 2x+), 00:50:30-00:52:45 (240 outreaches, personalization, Harry's Instinct jersey). Skim 00:04:15-00:05:35, 00:08:30-00:12:05, 00:32:10-00:39:50, 00:46:00-00:50:30. Skip 00:00:21-00:04:12 (intro + ads), 00:18:05-00:19:25, 00:57:15-end (ads) (box-transcript times).
+
+Sticky insights:
+- Message-market fit (a launch makes people want to learn more) is a different test from product-market fit; ship immediately even if broken. Juicebox's May 2023 viral launch got its first 100 paying users, and all of them churned within two months, but the stream of new users became the test lab.
+- Hand off sales when you can predict deals: after a discovery call David could call close-or-stall with ~70% accuracy. His regret is hiring sellers too slowly after the A. 20% commission early; demo on the first call in AI.
+- He refused to build MCP for ~5 months because nobody had a use case; now MCP usage is 'growing like crazy.' ARR per employee is 'a vanity metric in almost all cases'; only ARR growth matters.
+- The Sequoia discount is real (could have raised 'significantly higher'), but same dilution and cash wasn't the constraint. Turned down a 2x+ A extension the day the wire landed; never took the highest price.
+- Harry used Instinct to edit a photo of himself holding a football jersey with a candidate's surname on it, and it 'worked brilliantly.'</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-juicebox-paffenholz.mp3" length="16771244" type="audio/mpeg"/>
+<itunes:duration>17:28</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — Nvidia's Undoing?, China's AI Decline, Alexandr Wang's Superintelligence Warning, with Brian McCullough: Blackwells in Shanghai / Was Asia Propping Up Scarcity? / No Succession Plan as Leverage / China's Labs Slip / The Frontier for Who? (Conversational)</title>
 <itunes:title>Big Technology — Nvidia's Undoing?, China's AI Decline, Alexandr Wang's Superintelligence Warning, with Brian McCullough: Blackwells in Shanghai / Was Asia Propping Up Scarcity? / No Succession Plan as Leverage / China's Labs Slip / The Frontier for Who? (Conversational)</itunes:title>
