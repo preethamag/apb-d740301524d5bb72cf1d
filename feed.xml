@@ -7,7 +7,7 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 28 Nov 2026 21:56:26 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 21:56:54 GMT</lastBuildDate>
 <pubDate>Sat, 28 Nov 2026 21:56:23 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
@@ -885,70 +885,6 @@ Listen verdict: SKIM, worth hearing if you build agents for knowledge work: PM O
 Listen verdict: SKIM, worth hearing if you build agents for knowledge work: PM OS structure 10:39–11:57, AutoXP 22:24–26:26, Jev writing assistant demo 27:21–32:40, Instinct/Dots lightning round 33:58–36:33.</itunes:summary>
 <enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-ezra-mechaber.mp3" length="11560364" type="audio/mpeg"/>
 <itunes:duration>12:02</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>20VC — Erik Bernhardsson (Modal): Who Wins Inference, Why Software Margins Are Gone, GPU Gravity, Sandboxes' Four-Year Overnight Success &amp; the Limits of RL (Conversational)</title>
-<itunes:title>20VC — Erik Bernhardsson (Modal): Who Wins Inference, Why Software Margins Are Gone, GPU Gravity, Sandboxes' Four-Year Overnight Success &amp; the Limits of RL (Conversational)</itunes:title>
-<guid isPermaLink="false">20vc-erik-bernhardsson</guid>
-<pubDate>Mon, 02 Nov 2026 16:41:30 GMT</pubDate>
-<description>Andrew and Ava brief 20VC with Modal co-founder and CEO Erik Bernhardsson (&gt;$1B ARR, 15x in a year, $15.75B valuation): why he started at 36, hates the "eating glass" trope and has never made a pitch deck; raise less and keep VCs hungry; why early moats are delusion (the gingerbread-man strategy) and brand matters more than ever (Jev's pink fur coat); why inference is the new cloud but selling tokens alone is a race to the bottom; why 90% software margins are "topologically" gone; GPU buying as "an open-air drug market", pooling bursty demand, forecasting, and hardware prices as gravity; CUDA's real moat, neoclouds' financial engineering, open vs frontier models and Europe; sandboxes' four-year path to a ~$300M run rate; being late to open-source inference; the limits of post-training and RL and why engineers will be fine; selling environments to labs, owning your own intelligence, model routing, the coming pullback, and $20M new-grad offers. Instinct comes up three times, including Harry's 100 automations.
-
-Listen verdict: SKIM, with sections worth hearing for AI infra / market structure: platform vs commodity + margin topology 13:43–17:55 · GPU buying, pooling, forecasting, gravity 17:55–22:15 · Harry's Instinct usage + overbuild + Instinct revenue line 22:15–23:35 · CUDA + neocloud financial engineering 24:25–27:20 · sandboxes' 4-year second product 33:48–36:45 · open-source miss + Lemkin debate 37:15–38:40 · RL limits + engineers 41:30–44:15 · environments / own-your-intelligence / routing 45:45–51:00. Optional: origin + no pitch deck 04:50–10:17; Jev IC 30:15–32:50. Skip 00:00–03:58 and 58:58–end (ads).
-
-Sticky insights:
-- Inference is 'the new cloud', but selling tokens alone is a race to the bottom — winners bundle sandboxes, post-training, agent tools and batch
-- 90% software margins are 'topologically' gone: each layer (app → model → infra → cloud → Nvidia) takes 20–30%; Modal aims for 40–60% long term
-- Pool bursty demand across thousands of customers on your own scheduler; buy GPUs 3–4 months ahead at 30–40% monthly growth; hardware prices are 'like gravity'
-- Sandboxes took four years to matter, then hit a ~$300M run rate (~1/3 of revenue) once coding models got good — ship primitives, the killer app comes later
-- RL works where feedback is short (coding in sandboxes, math, security); longer-horizon work may limit it — Erik stays very bullish on engineers</description>
-<itunes:summary>Andrew and Ava brief 20VC with Modal co-founder and CEO Erik Bernhardsson (&gt;$1B ARR, 15x in a year, $15.75B valuation): why he started at 36, hates the "eating glass" trope and has never made a pitch deck; raise less and keep VCs hungry; why early moats are delusion (the gingerbread-man strategy) and brand matters more than ever (Jev's pink fur coat); why inference is the new cloud but selling tokens alone is a race to the bottom; why 90% software margins are "topologically" gone; GPU buying as "an open-air drug market", pooling bursty demand, forecasting, and hardware prices as gravity; CUDA's real moat, neoclouds' financial engineering, open vs frontier models and Europe; sandboxes' four-year path to a ~$300M run rate; being late to open-source inference; the limits of post-training and RL and why engineers will be fine; selling environments to labs, owning your own intelligence, model routing, the coming pullback, and $20M new-grad offers. Instinct comes up three times, including Harry's 100 automations.
-
-Listen verdict: SKIM, with sections worth hearing for AI infra / market structure: platform vs commodity + margin topology 13:43–17:55 · GPU buying, pooling, forecasting, gravity 17:55–22:15 · Harry's Instinct usage + overbuild + Instinct revenue line 22:15–23:35 · CUDA + neocloud financial engineering 24:25–27:20 · sandboxes' 4-year second product 33:48–36:45 · open-source miss + Lemkin debate 37:15–38:40 · RL limits + engineers 41:30–44:15 · environments / own-your-intelligence / routing 45:45–51:00. Optional: origin + no pitch deck 04:50–10:17; Jev IC 30:15–32:50. Skip 00:00–03:58 and 58:58–end (ads).
-
-Sticky insights:
-- Inference is 'the new cloud', but selling tokens alone is a race to the bottom — winners bundle sandboxes, post-training, agent tools and batch
-- 90% software margins are 'topologically' gone: each layer (app → model → infra → cloud → Nvidia) takes 20–30%; Modal aims for 40–60% long term
-- Pool bursty demand across thousands of customers on your own scheduler; buy GPUs 3–4 months ahead at 30–40% monthly growth; hardware prices are 'like gravity'
-- Sandboxes took four years to matter, then hit a ~$300M run rate (~1/3 of revenue) once coding models got good — ship primitives, the killer app comes later
-- RL works where feedback is short (coding in sandboxes, math, security); longer-horizon work may limit it — Erik stays very bullish on engineers</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-erik-bernhardsson.mp3" length="16226348" type="audio/mpeg"/>
-<itunes:duration>16:54</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>Lenny's — Hector Serrano (Wispr Flow): The 19-Year-Old Behind a $2B AI Company's Growth Engine — Performance-Paid Creators, the Smart Retainer, Ugly Ads &amp; Why the Best Marketers Are Allergic to AI (Conversational)</title>
-<itunes:title>Lenny's — Hector Serrano (Wispr Flow): The 19-Year-Old Behind a $2B AI Company's Growth Engine — Performance-Paid Creators, the Smart Retainer, Ugly Ads &amp; Why the Best Marketers Are Allergic to AI (Conversational)</itunes:title>
-<guid isPermaLink="false">lenny-hector-serrano</guid>
-<pubDate>Sun, 01 Nov 2026 16:21:45 GMT</pubDate>
-<description>Andrew and Ava brief Lenny's Podcast with Hector Serrano, Head of Content at Wispr Flow, who joined at 19 as an intern: why the product (not a hack) drove growth and why to turn paid ads on early as a learning tool; the organic UGC program that hit ~500M views and got killed for not converting; the performance-paid creator model on Trybe (a cut of ad spend for SaaS, of sales for e-com), the "smart retainer" floor, and creators earning ~$13K a month with 1–2K followers; building a 50-creator roster step by step (150–250 hand-written DMs → 5–6 creators, culture, slow growth, Meta's 60% similarity grouping and the rain-keyboard ad); ugly ads for technical buyers; the onboarding call; a ~15-person flat marketing team and why an ad now dies at ~$100K spend; hiring hungry young talent over resumes; "the best marketers are allergic to AI"; founder-led content and why YouTube packaging beats production; plus Miso, and Hector's one Instinct comparison.
-
-Listen verdict: SKIM, with sections worth hearing if you run growth or content: pay design + smart retainer 13:44–20:07 · step-by-step roster build 31:03–42:14 · DM + onboarding call 43:03–48:31 · ad-fatigue math 51:50–53:44 · allergic to AI 1:03:52–1:08:07 · founder-led content + YouTube packaging 1:08:07–1:20:06. Optional: hiring profile 20:07–25:03; Hector's journey 28:22–31:03. Skip teaser 00:00–01:17, WorkOS 07:27–08:27, DX 42:14–43:03; lightning round 1:21:09–1:27:17 only for Miso and the Instinct line at 1:25:14.
-
-Sticky insights:
-- Pay creators a cut of the ad spend behind their video (a cut of sales for e-com) plus a 'smart retainer' floor (e.g. 25 videos → $1,500 guaranteed) with uncapped upside — top Wispr creators make ~$13K/month with 1–2K followers
-- Views aren't buyers: Wispr's organic UGC hit ~500M views in ~2.5 months and was killed because it didn't convert; paid is the faster truth-teller, so turn it on early within budget
-- Recruit creators off-platform: 150–250 hand-written Instagram DMs → 5–6 great creators, each filling a specific audience gap; then culture, slow growth, and coaching against copycats (Meta groups ads &gt;60% similar)
-- Ad fatigue math: in 2024 one ad ran 12 months; now an ad dies at ~$100K spend in 2–4 weeks — hence ~5,000 lifetime ads, 800–900 live, from a ~15-person flat team plus one media buyer
-- 'The best marketers are allergic to AI': no AI in the final creative people see; even the most-automated growth lead keeps a human on the last 10%; YouTube packaging (title/thumbnail) beats production</description>
-<itunes:summary>Andrew and Ava brief Lenny's Podcast with Hector Serrano, Head of Content at Wispr Flow, who joined at 19 as an intern: why the product (not a hack) drove growth and why to turn paid ads on early as a learning tool; the organic UGC program that hit ~500M views and got killed for not converting; the performance-paid creator model on Trybe (a cut of ad spend for SaaS, of sales for e-com), the "smart retainer" floor, and creators earning ~$13K a month with 1–2K followers; building a 50-creator roster step by step (150–250 hand-written DMs → 5–6 creators, culture, slow growth, Meta's 60% similarity grouping and the rain-keyboard ad); ugly ads for technical buyers; the onboarding call; a ~15-person flat marketing team and why an ad now dies at ~$100K spend; hiring hungry young talent over resumes; "the best marketers are allergic to AI"; founder-led content and why YouTube packaging beats production; plus Miso, and Hector's one Instinct comparison.
-
-Listen verdict: SKIM, with sections worth hearing if you run growth or content: pay design + smart retainer 13:44–20:07 · step-by-step roster build 31:03–42:14 · DM + onboarding call 43:03–48:31 · ad-fatigue math 51:50–53:44 · allergic to AI 1:03:52–1:08:07 · founder-led content + YouTube packaging 1:08:07–1:20:06. Optional: hiring profile 20:07–25:03; Hector's journey 28:22–31:03. Skip teaser 00:00–01:17, WorkOS 07:27–08:27, DX 42:14–43:03; lightning round 1:21:09–1:27:17 only for Miso and the Instinct line at 1:25:14.
-
-Sticky insights:
-- Pay creators a cut of the ad spend behind their video (a cut of sales for e-com) plus a 'smart retainer' floor (e.g. 25 videos → $1,500 guaranteed) with uncapped upside — top Wispr creators make ~$13K/month with 1–2K followers
-- Views aren't buyers: Wispr's organic UGC hit ~500M views in ~2.5 months and was killed because it didn't convert; paid is the faster truth-teller, so turn it on early within budget
-- Recruit creators off-platform: 150–250 hand-written Instagram DMs → 5–6 great creators, each filling a specific audience gap; then culture, slow growth, and coaching against copycats (Meta groups ads &gt;60% similar)
-- Ad fatigue math: in 2024 one ad ran 12 months; now an ad dies at ~$100K spend in 2–4 weeks — hence ~5,000 lifetime ads, 800–900 live, from a ~15-person flat team plus one media buyer
-- 'The best marketers are allergic to AI': no AI in the final creative people see; even the most-automated growth lead keeps a human on the last 10%; YouTube packaging (title/thumbnail) beats production</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/lenny-hector-serrano.mp3" length="22533548" type="audio/mpeg"/>
-<itunes:duration>23:28</itunes:duration>
 <itunes:author>Atlas Gowda</itunes:author>
 <itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
 <itunes:explicit>false</itunes:explicit>
