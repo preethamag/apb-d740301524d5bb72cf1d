@@ -7,7 +7,7 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sun, 29 Nov 2026 16:32:41 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 16:33:08 GMT</lastBuildDate>
 <pubDate>Sun, 29 Nov 2026 16:32:35 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
@@ -865,56 +865,6 @@ Sticky insights:
 - Musk's ~$500M+ midterm spend 'a dramatic failure'; the one tech-money win: California's one-time 5% billionaire tax beaten by $330M+ into a Sergey Brin-linked nonprofit</itunes:summary>
 <enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-teddy-schleifer.mp3" length="12234668" type="audio/mpeg"/>
 <itunes:duration>12:45</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>Moonshots #308 — Big Tech’s $3T Bet &amp; Nervous Lenders, Claude Writes 90% of Anthropic’s Code, AIs Editing AI Weights, the Errands Benchmark &amp; the Freezer Hack (Conversational)</title>
-<itunes:title>Moonshots #308 — Big Tech’s $3T Bet &amp; Nervous Lenders, Claude Writes 90% of Anthropic’s Code, AIs Editing AI Weights, the Errands Benchmark &amp; the Freezer Hack (Conversational)</itunes:title>
-<guid isPermaLink="false">moonshots-308</guid>
-<pubDate>Wed, 04 Nov 2026 22:36:00 GMT</pubDate>
-<description>Andrew and Ava brief Moonshots #308 with Peter Diamandis, Salim Ismail, Dave Blundin and Alex Wissner-Gross (recorded on election day, Nov 3, 2026): Big Tech's $3 trillion in AI commitments as lenders demand tougher terms, OpenAI trims its round and investors buy protection — plus Elon's 8%-vs-15% jab, rising prices on three-year-old H100s and Alex's "insurance is next"; SemiAnalysis's GDPX, a "trial day at a real job" where the best model scores 12%; OpenAI's everyday-errands benchmark jumping from 49 to 81 in nine months, Dave's four-hour insurance call and "Metamuse is imminent"; Anthropic's filing showing internal Claude usage worth more than payroll at list price and Claude writing 90%+ of its code; MIT's paper on AIs editing other AIs' weights (a 0.016% edit taking a math score from 7.9% to 48.1%); hackers defrosting Europe's supermarket freezers; a positron held for a month; Artemis III and IV; and an AMA on longevity costs, purpose, empathy and robots. Muse and Grok come up as everyday assistants; Grok Bot, Instinct and Town are not named. Listen from 49:00 to 1:14:00 for the Anthropic and weight-editing segments.
-
-Listen verdict: SKIM (~1h54m with ads). LISTEN FULLY: Anthropic RSI line item `00:49:17`–`00:56:28`; MIT weight editing + SSI `01:02:05`–`01:14:02`. Skim: $3T bet + insurance `00:18:01`–`00:29:24`; GDPX + LifeVal + Muse/four-hour call `00:29:52`–`00:49:15`. Optional: election + Apple/RAM cold open `00:00:00`–`00:13:45`; freezer hack `01:14:02`–`01:19:04`; antimatter `01:20:57`–`01:26:37`; Artemis `01:26:38`–`01:33:58`; AMA `01:34:58`–`01:51:54`. Skip intros, ads, outro song.
-
-Sticky insights:
-- Anthropic's amended S-1 makes recursive self-improvement a line item: internal Claude usage at list price exceeds monthly cash payroll since April, grew 250×+ Jan→Sept, and Claude wrote 90%+ of September's code (Dave: ~'a buck a day' per human-equivalent; Alex: 'yes and no')
-- MIT CSAIL 'Sparks of Weight Space Programming': GPT-6 Astra edited 0.016% of a small open model's weights and its math score went 7.9% → 48.1% with no retraining; Alex 90%+ confident frontier labs already self-edit; Dave: a 'Hugging Face' of swappable neural modules
-- Five tech giants have disclosed $3T+ in AI commitments (~10 Apollo programs) while lenders tighten, OpenAI cut its round to ~$20B, HSBC offloads loan risk and CoreWeave puts hit a record; H100 prices rising; Alex: insurance capital is next
-- OpenAI's LifeVal errands benchmark went 49.3 → 80.6 in nine months, but Dave's analyst still spent four hours on the phone moving insurance — the models can do errands, the pipes aren't connected; SemiAnalysis GDPX tops out at 12%
-- Build the benchmark for what you care about (Peter/Alex, Solve Everything): 'if you can't measure it, you can't optimize it'; plus the European freezer hack — '1990s security on 2026 connectivity'</description>
-<itunes:summary>Andrew and Ava brief Moonshots #308 with Peter Diamandis, Salim Ismail, Dave Blundin and Alex Wissner-Gross (recorded on election day, Nov 3, 2026): Big Tech's $3 trillion in AI commitments as lenders demand tougher terms, OpenAI trims its round and investors buy protection — plus Elon's 8%-vs-15% jab, rising prices on three-year-old H100s and Alex's "insurance is next"; SemiAnalysis's GDPX, a "trial day at a real job" where the best model scores 12%; OpenAI's everyday-errands benchmark jumping from 49 to 81 in nine months, Dave's four-hour insurance call and "Metamuse is imminent"; Anthropic's filing showing internal Claude usage worth more than payroll at list price and Claude writing 90%+ of its code; MIT's paper on AIs editing other AIs' weights (a 0.016% edit taking a math score from 7.9% to 48.1%); hackers defrosting Europe's supermarket freezers; a positron held for a month; Artemis III and IV; and an AMA on longevity costs, purpose, empathy and robots. Muse and Grok come up as everyday assistants; Grok Bot, Instinct and Town are not named. Listen from 49:00 to 1:14:00 for the Anthropic and weight-editing segments.
-
-Listen verdict: SKIM (~1h54m with ads). LISTEN FULLY: Anthropic RSI line item `00:49:17`–`00:56:28`; MIT weight editing + SSI `01:02:05`–`01:14:02`. Skim: $3T bet + insurance `00:18:01`–`00:29:24`; GDPX + LifeVal + Muse/four-hour call `00:29:52`–`00:49:15`. Optional: election + Apple/RAM cold open `00:00:00`–`00:13:45`; freezer hack `01:14:02`–`01:19:04`; antimatter `01:20:57`–`01:26:37`; Artemis `01:26:38`–`01:33:58`; AMA `01:34:58`–`01:51:54`. Skip intros, ads, outro song.
-
-Sticky insights:
-- Anthropic's amended S-1 makes recursive self-improvement a line item: internal Claude usage at list price exceeds monthly cash payroll since April, grew 250×+ Jan→Sept, and Claude wrote 90%+ of September's code (Dave: ~'a buck a day' per human-equivalent; Alex: 'yes and no')
-- MIT CSAIL 'Sparks of Weight Space Programming': GPT-6 Astra edited 0.016% of a small open model's weights and its math score went 7.9% → 48.1% with no retraining; Alex 90%+ confident frontier labs already self-edit; Dave: a 'Hugging Face' of swappable neural modules
-- Five tech giants have disclosed $3T+ in AI commitments (~10 Apollo programs) while lenders tighten, OpenAI cut its round to ~$20B, HSBC offloads loan risk and CoreWeave puts hit a record; H100 prices rising; Alex: insurance capital is next
-- OpenAI's LifeVal errands benchmark went 49.3 → 80.6 in nine months, but Dave's analyst still spent four hours on the phone moving insurance — the models can do errands, the pipes aren't connected; SemiAnalysis GDPX tops out at 12%
-- Build the benchmark for what you care about (Peter/Alex, Solve Everything): 'if you can't measure it, you can't optimize it'; plus the European freezer hack — '1990s security on 2026 connectivity'</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-308.mp3" length="30404396" type="audio/mpeg"/>
-<itunes:duration>31:40</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>How I AI — Ezra Mechaber (Figma): PM OS, 31 Shared Skills, AutoXP's One Human Checkpoint &amp; a Real-Time Writing Assistant (Conversational)</title>
-<itunes:title>How I AI — Ezra Mechaber (Figma): PM OS, 31 Shared Skills, AutoXP's One Human Checkpoint &amp; a Real-Time Writing Assistant (Conversational)</itunes:title>
-<guid isPermaLink="false">how-i-ai-ezra-mechaber</guid>
-<pubDate>Mon, 02 Nov 2026 19:02:48 GMT</pubDate>
-<description>Andrew and Ava brief How I AI with Ezra Mechaber, a growth PM at Figma who wants to be "lazy in the right places": how a CPO challenge to get every PM AI-pilled turned his Claude Code setup into PM OS, a plain shared repo (agents.md, skills, a version-check hook keeping 60–70 PMs in sync, private sub-repos); "minimum viable doing" and raising the floor before taking off the ceiling; the org-chart and six-times-a-day "What's Up" Slack skills; rolling out with no telemetry; bug bashing in Codex with Astra (a thousand emojis, and "a" vs "an"); AutoXP, a self-running growth PM built from three Cursor automations with one human checkpoint before launch; a real-time Jev writing assistant that fills gaps and backs up claims while you type; plus the lightning round on Instinct, Dots, Claire's "for work, I'm all Grok Bot", Muse, and why not to yell at your AI.
-
-Listen verdict: SKIM, worth hearing if you build agents for knowledge work: PM OS structure 10:39–11:57, AutoXP 22:24–26:26, Jev writing assistant demo 27:21–32:40, Instinct/Dots lightning round 33:58–36:33.</description>
-<itunes:summary>Andrew and Ava brief How I AI with Ezra Mechaber, a growth PM at Figma who wants to be "lazy in the right places": how a CPO challenge to get every PM AI-pilled turned his Claude Code setup into PM OS, a plain shared repo (agents.md, skills, a version-check hook keeping 60–70 PMs in sync, private sub-repos); "minimum viable doing" and raising the floor before taking off the ceiling; the org-chart and six-times-a-day "What's Up" Slack skills; rolling out with no telemetry; bug bashing in Codex with Astra (a thousand emojis, and "a" vs "an"); AutoXP, a self-running growth PM built from three Cursor automations with one human checkpoint before launch; a real-time Jev writing assistant that fills gaps and backs up claims while you type; plus the lightning round on Instinct, Dots, Claire's "for work, I'm all Grok Bot", Muse, and why not to yell at your AI.
-
-Listen verdict: SKIM, worth hearing if you build agents for knowledge work: PM OS structure 10:39–11:57, AutoXP 22:24–26:26, Jev writing assistant demo 27:21–32:40, Instinct/Dots lightning round 33:58–36:33.</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-ezra-mechaber.mp3" length="11560364" type="audio/mpeg"/>
-<itunes:duration>12:02</itunes:duration>
 <itunes:author>Atlas Gowda</itunes:author>
 <itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
 <itunes:explicit>false</itunes:explicit>
