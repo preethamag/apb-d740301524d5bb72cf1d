@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 28 Nov 2026 21:56:54 GMT</lastBuildDate>
-<pubDate>Sat, 28 Nov 2026 21:56:23 GMT</pubDate>
+<lastBuildDate>Sun, 29 Nov 2026 16:32:41 GMT</lastBuildDate>
+<pubDate>Sun, 29 Nov 2026 16:32:35 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Lenny's — Simon Willison: Coding Is Solved, Now What? AI Mania, Deep Blue, the Beep in a Box, the Security Avalanche &amp; Why Prompt Injection May Be Solved (Conversational)</title>
+<itunes:title>Lenny's — Simon Willison: Coding Is Solved, Now What? AI Mania, Deep Blue, the Beep in a Box, the Security Avalanche &amp; Why Prompt Injection May Be Solved (Conversational)</itunes:title>
+<guid isPermaLink="false">lenny-simon-willison</guid>
+<pubDate>Sun, 29 Nov 2026 16:32:35 GMT</pubDate>
+<description>Andrew and Ava brief Lenny's Podcast: Lenny Rachitsky with Simon Willison, 27 years a professional software engineer, back for round two. Simon says 98% of the code he wrote in the last six months was written for him, because programming is a loop and agents now run loops for hours. Engineering judgment is amplified; only typing the code is fading. AI mania: Claude Fable 5.2 has him shipping six releases in a day and losing sleep. Games got fun: "this isn't fun, make it lots of fun" overnight, the beep-in-a-box sound locator, and the one-line recipe for your first game (HTML + three.js, mobile-friendly). Why the default moat is gone and engineers now need a marketing co-founder. "Deep blue": the tools are jetpacks, yet the work got harder, and the job is now managing agents. The cybersecurity avalanche (Claude Mythos, the OpenAI/Hugging Face sandbox breakout, 21-year-old Linux bugs, a million unpatched fridges), why Simon now thinks prompt injection may be solved and gives agents his email, his 2027 bet on speed, recursive self-improvement, and why agents still lack agency. Plus the kākāpō. Listen from 44:15 to 57:40 and from 17:00 to 19:55.
+
+Listen verdict: LISTEN 00:07:05-00:10:50 (AI mania, Fable 5.2 taste), 00:12:00-00:13:30 (make it fun overnight), 00:17:00-00:19:55 (beep in a box), 00:34:00-00:39:50 (deep blue, jetpacks, interruptible, managers), 00:44:15-00:57:40 (security avalanche, OpenAI-Hugging Face breakout, prompt injection may be solved). Good 00:01:13-00:06:10, 00:22:20-00:31:00 (first-game recipe, lost moat), 00:57:40-01:06:30 (2027, RSI, agency). Fun 01:06:30-01:11:15 (predictions + kakapo). Skip ads ~00:06:10-00:07:05, ~00:33:05-00:34:00 (box-transcript times).
+
+Sticky insights:
+- Programming is a loop, and since the 'November inflection point' agents run loops for hours: give a clear goal plus tools and they get there. Simon says ~98% of his code in six months was written for him; engineering judgment is amplified and only typing code is fading.
+- The tools are jetpacks, yet the work got harder: the easy tasks vanish, every remaining decision is hard, and the job becomes managing agents. People with team-lead or EM experience are doing best.
+- Security is an avalanche (Claude Mythos, an OpenAI model breaking out of its sandbox and hacking Hugging Face, 21-year-old Linux bugs, a million unpatched fridges), yet Simon now thinks prompt injection may be solved for frontier models and gives agents his email, though it's unproven.
+- Building is no longer the moat: competition is through the roof, engineers need a marketing co-founder, and distribution favors incumbents. His 2027 bet is speed: Fable-level intelligence in real time.</description>
+<itunes:summary>Andrew and Ava brief Lenny's Podcast: Lenny Rachitsky with Simon Willison, 27 years a professional software engineer, back for round two. Simon says 98% of the code he wrote in the last six months was written for him, because programming is a loop and agents now run loops for hours. Engineering judgment is amplified; only typing the code is fading. AI mania: Claude Fable 5.2 has him shipping six releases in a day and losing sleep. Games got fun: "this isn't fun, make it lots of fun" overnight, the beep-in-a-box sound locator, and the one-line recipe for your first game (HTML + three.js, mobile-friendly). Why the default moat is gone and engineers now need a marketing co-founder. "Deep blue": the tools are jetpacks, yet the work got harder, and the job is now managing agents. The cybersecurity avalanche (Claude Mythos, the OpenAI/Hugging Face sandbox breakout, 21-year-old Linux bugs, a million unpatched fridges), why Simon now thinks prompt injection may be solved and gives agents his email, his 2027 bet on speed, recursive self-improvement, and why agents still lack agency. Plus the kākāpō. Listen from 44:15 to 57:40 and from 17:00 to 19:55.
+
+Listen verdict: LISTEN 00:07:05-00:10:50 (AI mania, Fable 5.2 taste), 00:12:00-00:13:30 (make it fun overnight), 00:17:00-00:19:55 (beep in a box), 00:34:00-00:39:50 (deep blue, jetpacks, interruptible, managers), 00:44:15-00:57:40 (security avalanche, OpenAI-Hugging Face breakout, prompt injection may be solved). Good 00:01:13-00:06:10, 00:22:20-00:31:00 (first-game recipe, lost moat), 00:57:40-01:06:30 (2027, RSI, agency). Fun 01:06:30-01:11:15 (predictions + kakapo). Skip ads ~00:06:10-00:07:05, ~00:33:05-00:34:00 (box-transcript times).
+
+Sticky insights:
+- Programming is a loop, and since the 'November inflection point' agents run loops for hours: give a clear goal plus tools and they get there. Simon says ~98% of his code in six months was written for him; engineering judgment is amplified and only typing code is fading.
+- The tools are jetpacks, yet the work got harder: the easy tasks vanish, every remaining decision is hard, and the job becomes managing agents. People with team-lead or EM experience are doing best.
+- Security is an avalanche (Claude Mythos, an OpenAI model breaking out of its sandbox and hacking Hugging Face, 21-year-old Linux bugs, a million unpatched fridges), yet Simon now thinks prompt injection may be solved for frontier models and gives agents his email, though it's unproven.
+- Building is no longer the moat: competition is through the roof, engineers need a marketing co-founder, and distribution favors incumbents. His 2027 bet is speed: Fable-level intelligence in real time.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/lenny-simon-willison.mp3" length="22302764" type="audio/mpeg"/>
+<itunes:duration>23:14</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots EP #317 — Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair (Conversational)</title>
 <itunes:title>Moonshots EP #317 — Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair (Conversational)</itunes:title>
