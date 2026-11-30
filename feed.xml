@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 30 Nov 2026 16:37:54 GMT</lastBuildDate>
-<pubDate>Mon, 30 Nov 2026 16:35:56 GMT</pubDate>
+<lastBuildDate>Mon, 30 Nov 2026 19:03:30 GMT</lastBuildDate>
+<pubDate>Mon, 30 Nov 2026 18:52:48 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — David Clark (VenCap): Why Picking Seed Managers Is BS, Why an AI Crash Could Be Good for VC, Early Metrics Are Noise &amp; The Mega Platforms Have Won (Conversational)</title>
+<itunes:title>20VC — David Clark (VenCap): Why Picking Seed Managers Is BS, Why an AI Crash Could Be Good for VC, Early Metrics Are Noise &amp; The Mega Platforms Have Won (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-vencap-david-clark</guid>
+<pubDate>Mon, 30 Nov 2026 18:52:48 GMT</pubDate>
+<description>Andrew and Ava brief 20VC: Harry Stebbings with David Clark, chief investment officer of VenCap, a fund of funds that has committed over $3 billion to about 500 venture funds since 1987. Why 87% of funds that return 3x have at least one company that pays back the whole fund, why a $110 billion average top-50 exit is believable but $500 billion is "a leap too far," and why ownership has fallen to 5-6% at early stage. Why access to top managers is now "necessary but not sufficient," and why co-investing alongside managers is less adversely selected in the AI compute era. Who gets the SpaceX and Anthropic cash (and who won't see a penny), why you don't become a legendary VC by selling winners early, Europe's fee caps and Harry's EU rant, and the stat that the top 1% of companies made nearly two-thirds of the gains. Why picking seed managers is "bullshit," why any performance metric in the first five years is noise (year-3 DPI vs final DPI: 0.003), marks, China's 50 robotic-hand startups, why a firm with no team changes is the biggest red flag (with an Instinct early-investor story), the Conviction miss, and why an AI correction could be the best thing for venture. Listen around 05:15, 32:10, 42:45, 45:10 and 57:15.
+
+Listen verdict: **LISTEN:** 05:15–08:45 (fund-returner math), 32:10–33:10 (seed), 42:45–44:20 (metrics), 45:10–47:40 (team changes, Instinct), 57:15–59:30 (AI crash). **GOOD:** 15:00–17:55, 18:00–20:40, 28:20–29:15, 30:00–32:10, 33:10–35:40, 37:00–38:40. **SKIM:** 10:50–14:20, 20:40–25:25, 38:40–42:45, 49:00–56:50. **SKIP:** 00:35–04:09 (intro and ads), 59:30–end (thanks and ads). **Verdict:** SKIM-PLUS for an operator; LISTEN for anyone thinking about fund construction or LP behavior. The briefing covers it well.
+
+Sticky insights:
+- An AI correction would be good for venture (57:15–59:30). Too much capital, very high valuations, lots of me-too companies. VenCap's recent loss ratios are 10–20% vs a historical ~60% from the A round onward (~80% from seed per Carta), so a wave of failures hasn't shown up yet; better to weed them o
+- Access is everything: the one-fund-returner math (05:15–08:45, 28:20–29:15). 87% of 3x-net funds have at least one fund-returner (86% early, 88% growth; ~40 years of data). VenCap's 2010–2020 funds: the top 1% of companies (~47) made nearly two-thirds of gains; without the top 10%, the other 90% los
+- Early metrics are noise; seed-manager picking is unproven (32:10–33:10, 42:45–44:20). Correlation of year-3 DPI with final DPI: 0.003. IRR means something from year 6–7; quartiles mostly stick from year 5–6 (Cambridge Associates). "Zero confidence" picking seed funds; indexing seed broadly (Steve Ki
+- No team changes is the biggest red flag (45:10–49:00). Firms must reinvent as founders change; seniors must know when to step aside. A manager that was an early investor in Instinct credited a 25-year-old partner plus a 55-year-old senior partner together for winning the deal. "Brand plus people is 
+- The fund-of-funds model is shifting to secondaries and co-invest (15:00–17:55, 35:40–37:00). Access to top managers is "necessary but not sufficient." AI companies' compute needs mean managers write big checks into the same rounds, so LP co-invest is less adversely selected ("not just the dumb money</description>
+<itunes:summary>Andrew and Ava brief 20VC: Harry Stebbings with David Clark, chief investment officer of VenCap, a fund of funds that has committed over $3 billion to about 500 venture funds since 1987. Why 87% of funds that return 3x have at least one company that pays back the whole fund, why a $110 billion average top-50 exit is believable but $500 billion is "a leap too far," and why ownership has fallen to 5-6% at early stage. Why access to top managers is now "necessary but not sufficient," and why co-investing alongside managers is less adversely selected in the AI compute era. Who gets the SpaceX and Anthropic cash (and who won't see a penny), why you don't become a legendary VC by selling winners early, Europe's fee caps and Harry's EU rant, and the stat that the top 1% of companies made nearly two-thirds of the gains. Why picking seed managers is "bullshit," why any performance metric in the first five years is noise (year-3 DPI vs final DPI: 0.003), marks, China's 50 robotic-hand startups, why a firm with no team changes is the biggest red flag (with an Instinct early-investor story), the Conviction miss, and why an AI correction could be the best thing for venture. Listen around 05:15, 32:10, 42:45, 45:10 and 57:15.
+
+Listen verdict: **LISTEN:** 05:15–08:45 (fund-returner math), 32:10–33:10 (seed), 42:45–44:20 (metrics), 45:10–47:40 (team changes, Instinct), 57:15–59:30 (AI crash). **GOOD:** 15:00–17:55, 18:00–20:40, 28:20–29:15, 30:00–32:10, 33:10–35:40, 37:00–38:40. **SKIM:** 10:50–14:20, 20:40–25:25, 38:40–42:45, 49:00–56:50. **SKIP:** 00:35–04:09 (intro and ads), 59:30–end (thanks and ads). **Verdict:** SKIM-PLUS for an operator; LISTEN for anyone thinking about fund construction or LP behavior. The briefing covers it well.
+
+Sticky insights:
+- An AI correction would be good for venture (57:15–59:30). Too much capital, very high valuations, lots of me-too companies. VenCap's recent loss ratios are 10–20% vs a historical ~60% from the A round onward (~80% from seed per Carta), so a wave of failures hasn't shown up yet; better to weed them o
+- Access is everything: the one-fund-returner math (05:15–08:45, 28:20–29:15). 87% of 3x-net funds have at least one fund-returner (86% early, 88% growth; ~40 years of data). VenCap's 2010–2020 funds: the top 1% of companies (~47) made nearly two-thirds of gains; without the top 10%, the other 90% los
+- Early metrics are noise; seed-manager picking is unproven (32:10–33:10, 42:45–44:20). Correlation of year-3 DPI with final DPI: 0.003. IRR means something from year 6–7; quartiles mostly stick from year 5–6 (Cambridge Associates). "Zero confidence" picking seed funds; indexing seed broadly (Steve Ki
+- No team changes is the biggest red flag (45:10–49:00). Firms must reinvent as founders change; seniors must know when to step aside. A manager that was an early investor in Instinct credited a 25-year-old partner plus a 55-year-old senior partner together for winning the deal. "Brand plus people is 
+- The fund-of-funds model is shifting to secondaries and co-invest (15:00–17:55, 35:40–37:00). Access to top managers is "necessary but not sufficient." AI companies' compute needs mean managers write big checks into the same rounds, so LP co-invest is less adversely selected ("not just the dumb money</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-vencap-david-clark.mp3" length="17562668" type="audio/mpeg"/>
+<itunes:duration>18:18</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>How I AI — My AI Video Stack, with Claire Vo: Coding Is Solved / One Sloppy Prompt + a Saved Skill / Changelog to Pop-Punk Video / Grok Bot to an Animated Weekly Podcast / A Face-Only Beauty Filter (Conversational)</title>
 <itunes:title>How I AI — My AI Video Stack, with Claire Vo: Coding Is Solved / One Sloppy Prompt + a Saved Skill / Changelog to Pop-Punk Video / Grok Bot to an Animated Weekly Podcast / A Face-Only Beauty Filter (Conversational)</itunes:title>
