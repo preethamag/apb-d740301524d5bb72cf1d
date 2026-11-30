@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sun, 29 Nov 2026 16:33:08 GMT</lastBuildDate>
-<pubDate>Sun, 29 Nov 2026 16:32:35 GMT</pubDate>
+<lastBuildDate>Mon, 30 Nov 2026 16:37:54 GMT</lastBuildDate>
+<pubDate>Mon, 30 Nov 2026 16:35:56 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — My AI Video Stack, with Claire Vo: Coding Is Solved / One Sloppy Prompt + a Saved Skill / Changelog to Pop-Punk Video / Grok Bot to an Animated Weekly Podcast / A Face-Only Beauty Filter (Conversational)</title>
+<itunes:title>How I AI — My AI Video Stack, with Claire Vo: Coding Is Solved / One Sloppy Prompt + a Saved Skill / Changelog to Pop-Punk Video / Grok Bot to an Animated Weekly Podcast / A Face-Only Beauty Filter (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-ai-video-stack</guid>
+<pubDate>Mon, 30 Nov 2026 16:35:56 GMT</pubDate>
+<description>Andrew and Ava brief a solo How I AI: Claire Vo walks through five AI video workflows she actually runs. Why she says "coding is solved" and moved on to media; cutting a long recording into a funny vertical short with one sloppy prompt to Gemini 4 Neon in Antigravity (after Astra and Opus), editing by waveform, and the habit of folding every good tweak back into a saved skill; turning the ChatPRD changelog into a pop-punk product video with Opus 5.5, the Suno MCP and HeyGen's HyperFrames; a Grok Bot that triages her X bookmarks every Thursday for co-founder Zach, whose handwritten posts become a fully animated weekly cxo.dev podcast with ElevenLabs voice clones and Fable-animated invader bots; a phonics explainer for her kid; and a custom beauty filter that retouches only her face. Listen from 17:05 to 24:00 and 10:47 to 16:00.
+
+Listen verdict: SKIM-PLUS (~32 min; ~28 min content). LISTEN 00:17:05-00:23:59 (Grok Bot triages X bookmarks every Thursday -&gt; Zach's handwritten posts -&gt; fully animated weekly CXO dot dev podcast; ~30 min per run, quality comes from brand + handwritten posts) and 00:10:47-00:16:00 (ChatPRD changelog -&gt; pop-punk product video with Opus 5.5, Suno MCP, HyperFrames). Good 00:02:13-00:07:52 (funny-short flow: GPT/Astra -&gt; Opus -&gt; Gemini 4 Neon, sloppy prompt + saved skill, waveform editing, 'so much alpha in distribution'), 00:09:57-00:10:47 (point the AI at a format you like; 'I always keep it in a skill') and 00:26:11-00:30:41 (smudge fix, face-only beauty filter, eval over time). Skim 00:00:00-00:01:05, 00:07:52-00:09:57 (horizontal recut, bleep + black bar), 00:24:00-00:25:52 (phonics), 00:30:41-00:31:56 (wrap). Skip ads 00:01:05-00:02:13, ~00:16:00-00:17:03, ~00:22:05-00:22:28, 00:31:56-end (box-transcript times). Demo-heavy and visual, so the brief carries most of it.
+
+Sticky insights:
+- Claire's frame: 'Coding is solved' — every frontier model did well on software tasks in her benchmark — so the creative frontier for testing models is video, games, images and sound.
+- One sloppy prompt works because the real instructions live in a saved skill; whenever a tweak lands (like the bleep + black-bar teaser), she has the AI update the skill. 'I always keep it in a skill.'
+- Model map for video: Astra was best at cutting shorts for a while, then Opus got a little better, now she's 'shifted entirely' to Gemini 4 Neon as the best multimodal model; Opus 5.5 'finally got really good at product videos.'
+- A Grok Bot (the 'CXO Dev newsletter bot') triages her X bookmarks every Thursday and DMs picks to co-founder Zach in Slack; his handwritten posts become a fully animated weekly podcast (~30 min per run), and quality holds because the inputs aren't slop.
+- She built a CapCut-style beauty filter that finds only her face in multi-person video and edits just her — a use case she says you can build specific to yourself and eval over time.</description>
+<itunes:summary>Andrew and Ava brief a solo How I AI: Claire Vo walks through five AI video workflows she actually runs. Why she says "coding is solved" and moved on to media; cutting a long recording into a funny vertical short with one sloppy prompt to Gemini 4 Neon in Antigravity (after Astra and Opus), editing by waveform, and the habit of folding every good tweak back into a saved skill; turning the ChatPRD changelog into a pop-punk product video with Opus 5.5, the Suno MCP and HeyGen's HyperFrames; a Grok Bot that triages her X bookmarks every Thursday for co-founder Zach, whose handwritten posts become a fully animated weekly cxo.dev podcast with ElevenLabs voice clones and Fable-animated invader bots; a phonics explainer for her kid; and a custom beauty filter that retouches only her face. Listen from 17:05 to 24:00 and 10:47 to 16:00.
+
+Listen verdict: SKIM-PLUS (~32 min; ~28 min content). LISTEN 00:17:05-00:23:59 (Grok Bot triages X bookmarks every Thursday -&gt; Zach's handwritten posts -&gt; fully animated weekly CXO dot dev podcast; ~30 min per run, quality comes from brand + handwritten posts) and 00:10:47-00:16:00 (ChatPRD changelog -&gt; pop-punk product video with Opus 5.5, Suno MCP, HyperFrames). Good 00:02:13-00:07:52 (funny-short flow: GPT/Astra -&gt; Opus -&gt; Gemini 4 Neon, sloppy prompt + saved skill, waveform editing, 'so much alpha in distribution'), 00:09:57-00:10:47 (point the AI at a format you like; 'I always keep it in a skill') and 00:26:11-00:30:41 (smudge fix, face-only beauty filter, eval over time). Skim 00:00:00-00:01:05, 00:07:52-00:09:57 (horizontal recut, bleep + black bar), 00:24:00-00:25:52 (phonics), 00:30:41-00:31:56 (wrap). Skip ads 00:01:05-00:02:13, ~00:16:00-00:17:03, ~00:22:05-00:22:28, 00:31:56-end (box-transcript times). Demo-heavy and visual, so the brief carries most of it.
+
+Sticky insights:
+- Claire's frame: 'Coding is solved' — every frontier model did well on software tasks in her benchmark — so the creative frontier for testing models is video, games, images and sound.
+- One sloppy prompt works because the real instructions live in a saved skill; whenever a tweak lands (like the bleep + black-bar teaser), she has the AI update the skill. 'I always keep it in a skill.'
+- Model map for video: Astra was best at cutting shorts for a while, then Opus got a little better, now she's 'shifted entirely' to Gemini 4 Neon as the best multimodal model; Opus 5.5 'finally got really good at product videos.'
+- A Grok Bot (the 'CXO Dev newsletter bot') triages her X bookmarks every Thursday and DMs picks to co-founder Zach in Slack; his handwritten posts become a fully animated weekly podcast (~30 min per run), and quality holds because the inputs aren't slop.
+- She built a CapCut-style beauty filter that finds only her face in multi-person video and edits just her — a use case she says you can build specific to yourself and eval over time.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-ai-video-stack.mp3" length="12803756" type="audio/mpeg"/>
+<itunes:duration>13:20</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Lenny's — Simon Willison: Coding Is Solved, Now What? AI Mania, Deep Blue, the Beep in a Box, the Security Avalanche &amp; Why Prompt Injection May Be Solved (Conversational)</title>
 <itunes:title>Lenny's — Simon Willison: Coding Is Solved, Now What? AI Mania, Deep Blue, the Beep in a Box, the Security Avalanche &amp; Why Prompt Injection May Be Solved (Conversational)</itunes:title>
