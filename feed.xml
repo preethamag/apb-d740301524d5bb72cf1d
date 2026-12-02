@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 30 Nov 2026 19:04:01 GMT</lastBuildDate>
-<pubDate>Mon, 30 Nov 2026 18:52:48 GMT</pubDate>
+<lastBuildDate>Wed, 02 Dec 2026 22:21:42 GMT</lastBuildDate>
+<pubDate>Wed, 02 Dec 2026 22:21:27 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,34 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Moonshots EP #318 — Can AI Hack Everything? Inside Cybersecurity’s COVID Moment (Conversational)</title>
+<itunes:title>Moonshots EP #318 — Can AI Hack Everything? Inside Cybersecurity’s COVID Moment (Conversational)</itunes:title>
+<guid isPermaLink="false">moonshots-318</guid>
+<pubDate>Wed, 02 Dec 2026 22:21:27 GMT</pubDate>
+<description>Andrew and Ava brief Moonshots #318: Peter Diamandis, Salim Ismail, Dave Blundin, Alex Wissner-Gross and Emad Mostaque on cybersecurity's "COVID moment." Covered: the weekend rumor that Anthropic "cracked" 2048-bit encryption versus what it actually said (post-quantum vulnerabilities with no practical use yet); Alex's bet that we'll know within months whether factoring is easy; Anthropic finding 18,000 security issues in its own code; Dario's Pace the Frontier part two (five asks, including a 60–90 day pause between self-improvement cycles) and the panel's fight over whether it's sincere or a "safety cartel"; Washington waking up; the FCC approving a million SpaceX Starmind data-center satellites by 2040; Trump accounts and "universal basic equity"; claims that Claude underperforms on AI-research tasks; Amazon's open model and Nvidia's know-your-customer rules for neoclouds; Emad's four-page one-axiom physics paper; Google's Cell Gemma; and the AMA on Apple and P vs NP. Listen from 0:00 to 16:20, 21:00 to 47:00 and 1:03:00 to 1:11:00.
+
+Listen verdict: LISTEN 0:00-16:20 (crypto scare, P vs NP, resilience), 21:00-47:00 (Dario's Pace the Frontier debate + Washington), 1:03:00-1:11:00 (Claude underperformance and AI-vendor risk). Good 47:00-56:00 Starmind, 1:11:00-1:21:50 open models/Nvidia KYC, 1:38:30-1:45:30 Cell Gemma. Skim Trump accounts (worth it for parents), Emad's physics paper, Apple. Skip ads and the 2:08:50 outro song.
+
+Sticky insights:
+- Anthropic's 'cracked 2048-bit' rumor vs the actual narrow post-quantum finding; Alex: we'll know about factoring within months
+- Dario's Pace the Frontier part two: five asks incl. a 60-90 day pause between self-improvement cycles; 'safety cartel' vs sincere fear
+- An AI API can change what it will do for you overnight (Claude underperformance claims) - keep a second model path</description>
+<itunes:summary>Andrew and Ava brief Moonshots #318: Peter Diamandis, Salim Ismail, Dave Blundin, Alex Wissner-Gross and Emad Mostaque on cybersecurity's "COVID moment." Covered: the weekend rumor that Anthropic "cracked" 2048-bit encryption versus what it actually said (post-quantum vulnerabilities with no practical use yet); Alex's bet that we'll know within months whether factoring is easy; Anthropic finding 18,000 security issues in its own code; Dario's Pace the Frontier part two (five asks, including a 60–90 day pause between self-improvement cycles) and the panel's fight over whether it's sincere or a "safety cartel"; Washington waking up; the FCC approving a million SpaceX Starmind data-center satellites by 2040; Trump accounts and "universal basic equity"; claims that Claude underperforms on AI-research tasks; Amazon's open model and Nvidia's know-your-customer rules for neoclouds; Emad's four-page one-axiom physics paper; Google's Cell Gemma; and the AMA on Apple and P vs NP. Listen from 0:00 to 16:20, 21:00 to 47:00 and 1:03:00 to 1:11:00.
+
+Listen verdict: LISTEN 0:00-16:20 (crypto scare, P vs NP, resilience), 21:00-47:00 (Dario's Pace the Frontier debate + Washington), 1:03:00-1:11:00 (Claude underperformance and AI-vendor risk). Good 47:00-56:00 Starmind, 1:11:00-1:21:50 open models/Nvidia KYC, 1:38:30-1:45:30 Cell Gemma. Skim Trump accounts (worth it for parents), Emad's physics paper, Apple. Skip ads and the 2:08:50 outro song.
+
+Sticky insights:
+- Anthropic's 'cracked 2048-bit' rumor vs the actual narrow post-quantum finding; Alex: we'll know about factoring within months
+- Dario's Pace the Frontier part two: five asks incl. a 60-90 day pause between self-improvement cycles; 'safety cartel' vs sincere fear
+- An AI API can change what it will do for you overnight (Claude underperformance claims) - keep a second model path</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-318.mp3" length="38153900" type="audio/mpeg"/>
+<itunes:duration>39:45</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — David Clark (VenCap): Why Picking Seed Managers Is BS, Why an AI Crash Could Be Good for VC, Early Metrics Are Noise &amp; The Mega Platforms Have Won (Conversational)</title>
 <itunes:title>20VC — David Clark (VenCap): Why Picking Seed Managers Is BS, Why an AI Crash Could Be Good for VC, Early Metrics Are Noise &amp; The Mega Platforms Have Won (Conversational)</itunes:title>
