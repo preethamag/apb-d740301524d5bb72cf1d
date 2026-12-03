@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Thu, 03 Dec 2026 01:04:20 GMT</lastBuildDate>
-<pubDate>Thu, 03 Dec 2026 01:03:07 GMT</pubDate>
+<lastBuildDate>Thu, 03 Dec 2026 16:20:15 GMT</lastBuildDate>
+<pubDate>Thu, 03 Dec 2026 16:20:07 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC Trio EP.85 — Leopold's $1T AI Revenue Call / OpenAI's $45B Burn and Stalled Raise / Could Sam Step Down? / "Agents Are Stubborn": ElevenLabs vs Stripe / a16z's $20B Fund vs Khosla / YC as the Rolex of Founders / Zapier Refounds (Conversational)</title>
+<itunes:title>20VC Trio EP.85 — Leopold's $1T AI Revenue Call / OpenAI's $45B Burn and Stalled Raise / Could Sam Step Down? / "Agents Are Stubborn": ElevenLabs vs Stripe / a16z's $20B Fund vs Khosla / YC as the Rolex of Founders / Zapier Refounds (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-trio-85</guid>
+<pubDate>Thu, 03 Dec 2026 16:20:07 GMT</pubDate>
+<description>Andrew and Ava brief 20VC Trio EP.85, with Harry Stebbings, Rory O'Driscoll (back from holiday) and Jason Lemkin. Leopold Aschenbrenner's investor letter: a 65% quarterly loss, and a call for roughly $1 trillion in combined OpenAI and Anthropic revenue run rate by the end of next year, plus why the panel thinks power users with huge token budgets are the real path. OpenAI's $20 billion raise at $1.25 trillion meets an Anthropic that is bigger, faster-growing and public, while price cuts push OpenAI's burn toward $45 billion. Could Sam Altman step down after an IPO? Investment committee: ElevenLabs at $33 billion vs Stripe at $200 billion, and Jason's idea that "agents are stubborn" customers. Ownership targets cut by two-thirds, Andreessen's $20 billion fund vs Khosla, why YC is "the Rolex of founders", and Zapier refounding as agents connect apps directly through MCP (Jason names Muse and Instinct). Listen from 26:00 to 29:00, and from 56:00 to 58:00.
+
+Listen verdict: LISTEN (selective; ~68 min with ads, ~60 min content). LISTEN `00:26:00`-`00:29:00` (Jason: 'agents are very stubborn' - how agents pick vendors and why they don't churn) and `00:56:00`-`00:58:00` (Zapier vs agents going direct via MCP; Jason names Muse and Instinct). Good: `00:09:00`-`00:14:30` (Leopold's two routes to $1T; 50,000 power users; Salesforce AI caps), `00:18:00`-`00:22:00` (OpenAI $45B burn, price wars, last-billion question), `00:31:00`-`00:36:00` (Stripe 'almost a bond' vs ElevenLabs; ownership cut by two-thirds). Skim: Sam succession `00:22:00`-`00:24:30`; mega funds and a16z vs Khosla `00:37:00`-`00:50:00`; YC `00:50:00`-`00:56:00`; refounding-is-late `00:58:00`-`01:04:40`. Skip ads `00:01:19`-`00:04:37`, `01:04:47`-end.
+
+Sticky insights:
+- Jason: 'agents are very stubborn' - they churn if the product breaks, price triples or 'the MCP sucks', but if it's cheap, works and best of breed they won't leave; an agent sets up ElevenLabs in 60 seconds and moves on to 'the other 500 tasks'.
+- Leopold's ~$1T lab run-rate call (vs ~$300B consensus) can come from 50,000-100,000 power users with massive token budgets - '50,000 Jasons'; Rory still doesn't buy it.
+- OpenAI: reported $20B raise at $1.25T vs Anthropic public at ~$1.4T; burn ~$45B after price cuts ~20% below Opus 'worked for market share and destroyed them on burn'.
+- Rory: Stripe went ~$100B -&gt; ~$50B -&gt; $200B since 2021, 'almost a bond'; ElevenLabs tripled in six months. Jason: cut prior ownership targets by two-thirds.
+- Jason: 'Go to use Muse or Instinct. How often does it ask you for a Zap? It doesn't.' SaaStr's AI agent built its last Zap replacement in 15 minutes.</description>
+<itunes:summary>Andrew and Ava brief 20VC Trio EP.85, with Harry Stebbings, Rory O'Driscoll (back from holiday) and Jason Lemkin. Leopold Aschenbrenner's investor letter: a 65% quarterly loss, and a call for roughly $1 trillion in combined OpenAI and Anthropic revenue run rate by the end of next year, plus why the panel thinks power users with huge token budgets are the real path. OpenAI's $20 billion raise at $1.25 trillion meets an Anthropic that is bigger, faster-growing and public, while price cuts push OpenAI's burn toward $45 billion. Could Sam Altman step down after an IPO? Investment committee: ElevenLabs at $33 billion vs Stripe at $200 billion, and Jason's idea that "agents are stubborn" customers. Ownership targets cut by two-thirds, Andreessen's $20 billion fund vs Khosla, why YC is "the Rolex of founders", and Zapier refounding as agents connect apps directly through MCP (Jason names Muse and Instinct). Listen from 26:00 to 29:00, and from 56:00 to 58:00.
+
+Listen verdict: LISTEN (selective; ~68 min with ads, ~60 min content). LISTEN `00:26:00`-`00:29:00` (Jason: 'agents are very stubborn' - how agents pick vendors and why they don't churn) and `00:56:00`-`00:58:00` (Zapier vs agents going direct via MCP; Jason names Muse and Instinct). Good: `00:09:00`-`00:14:30` (Leopold's two routes to $1T; 50,000 power users; Salesforce AI caps), `00:18:00`-`00:22:00` (OpenAI $45B burn, price wars, last-billion question), `00:31:00`-`00:36:00` (Stripe 'almost a bond' vs ElevenLabs; ownership cut by two-thirds). Skim: Sam succession `00:22:00`-`00:24:30`; mega funds and a16z vs Khosla `00:37:00`-`00:50:00`; YC `00:50:00`-`00:56:00`; refounding-is-late `00:58:00`-`01:04:40`. Skip ads `00:01:19`-`00:04:37`, `01:04:47`-end.
+
+Sticky insights:
+- Jason: 'agents are very stubborn' - they churn if the product breaks, price triples or 'the MCP sucks', but if it's cheap, works and best of breed they won't leave; an agent sets up ElevenLabs in 60 seconds and moves on to 'the other 500 tasks'.
+- Leopold's ~$1T lab run-rate call (vs ~$300B consensus) can come from 50,000-100,000 power users with massive token budgets - '50,000 Jasons'; Rory still doesn't buy it.
+- OpenAI: reported $20B raise at $1.25T vs Anthropic public at ~$1.4T; burn ~$45B after price cuts ~20% below Opus 'worked for market share and destroyed them on burn'.
+- Rory: Stripe went ~$100B -&gt; ~$50B -&gt; $200B since 2021, 'almost a bond'; ElevenLabs tripled in six months. Jason: cut prior ownership targets by two-thirds.
+- Jason: 'Go to use Muse or Instinct. How often does it ask you for a Zap? It doesn't.' SaaStr's AI agent built its last Zap replacement in 15 minutes.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-trio-85.mp3" length="17726636" type="audio/mpeg"/>
+<itunes:duration>18:28</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — Jensen Huang Goes To Washington, with Josh Rogin: The First Inning / $70B Still to Examine / Lawful but Awful vs Smuggling / Salt Typhoon &amp; the DOGE'd Enforcers / Vance vs Rubio (Conversational)</title>
 <itunes:title>Big Technology — Jensen Huang Goes To Washington, with Josh Rogin: The First Inning / $70B Still to Examine / Lawful but Awful vs Smuggling / Salt Typhoon &amp; the DOGE'd Enforcers / Vance vs Rubio (Conversational)</itunes:title>
