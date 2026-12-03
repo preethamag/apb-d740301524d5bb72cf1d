@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 02 Dec 2026 22:22:19 GMT</lastBuildDate>
-<pubDate>Wed, 02 Dec 2026 22:21:27 GMT</pubDate>
+<lastBuildDate>Thu, 03 Dec 2026 01:04:20 GMT</lastBuildDate>
+<pubDate>Thu, 03 Dec 2026 01:03:07 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — Jensen Huang Goes To Washington, with Josh Rogin: The First Inning / $70B Still to Examine / Lawful but Awful vs Smuggling / Salt Typhoon &amp; the DOGE'd Enforcers / Vance vs Rubio (Conversational)</title>
+<itunes:title>Big Technology — Jensen Huang Goes To Washington, with Josh Rogin: The First Inning / $70B Still to Examine / Lawful but Awful vs Smuggling / Salt Typhoon &amp; the DOGE'd Enforcers / Vance vs Rubio (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-josh-rogin</guid>
+<pubDate>Thu, 03 Dec 2026 01:03:07 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology: Alex Kantrowitz and Josh Rogin (Washington Post lead global security analyst, The Cable) the day after Jensen Huang's ten-hour closed-door session with Congress. Covered: why Josh calls it the "first inning" (a public Senate Banking hearing next, House Intel in January) and the roughly $70B of Nvidia sales into the region still to be examined; the NDAA's coming notification rules for big chip sales; the A5/A6 country tiers and why a data center deal is "only really good for two years"; "lawful but awful" Malaysian data centers versus illegal smuggling (and the Post finding Blackwells in China with four phone calls); the localize-anyway tradeoff on selling chips to China; Salt Typhoon and Volt Typhoon; enforcement staff "DOGE'd"; Vance versus Rubio, Ro Khanna, and Lutnick's "triple dipping"; and why the AI buildout can no longer be untangled from geopolitics. Listen from 13:14 to 23:16 and 2:13 to 8:21.
+
+Listen verdict: LISTEN 13:14-23:16 (two baskets: lawful-but-awful vs smuggling, Post's four phone calls, localize-anyway tradeoff, Salt/Volt Typhoon, enforcement staff 'DOGE'd') and 2:13-8:21 (first inning, ~$70B still to examine, impunity, NDAA notification). Good 10:01-13:14 (A5/A6 tiers, eight-foot racks, 2029 problem, drone nets/rare earths), 24:37-31:16 (Vance vs Rubio, Ro Khanna, Lutnick 'triple dipping', testimony locked in), 31:16-34:05 (national treasure, end of the free run). Skim 0:29-2:13 intro, 8:41-9:56 affair tangent. Skip ads 0:00-0:29, 23:29-24:37, 34:50-end (box-transcript times).
+
+Sticky insights:
+- Josh: the ten-hour hearing was the 'first inning'; ~$80B of Nvidia sales into the region (McGuire estimate) minus Megaspeed leaves ~$70B to examine.
+- Two baskets: 'lawful but awful' Malaysian data centers (companies Chinese yesterday, Singaporean today; $5B 'probably from Alibaba') vs illegal smuggling ($2.5B charged case; Post found Blackwells with four phone calls).
+- Tradeoff: China localizes anyway, so the question is whether to fill their gaps and how far behind to keep them (one generation or three); meanwhile the enforcers 'were DOGE'd'.
+- A five- or six-year data center deal is 'only really good for two years' because the next president can throw the system out in 2029.</description>
+<itunes:summary>Andrew and Ava brief Big Technology: Alex Kantrowitz and Josh Rogin (Washington Post lead global security analyst, The Cable) the day after Jensen Huang's ten-hour closed-door session with Congress. Covered: why Josh calls it the "first inning" (a public Senate Banking hearing next, House Intel in January) and the roughly $70B of Nvidia sales into the region still to be examined; the NDAA's coming notification rules for big chip sales; the A5/A6 country tiers and why a data center deal is "only really good for two years"; "lawful but awful" Malaysian data centers versus illegal smuggling (and the Post finding Blackwells in China with four phone calls); the localize-anyway tradeoff on selling chips to China; Salt Typhoon and Volt Typhoon; enforcement staff "DOGE'd"; Vance versus Rubio, Ro Khanna, and Lutnick's "triple dipping"; and why the AI buildout can no longer be untangled from geopolitics. Listen from 13:14 to 23:16 and 2:13 to 8:21.
+
+Listen verdict: LISTEN 13:14-23:16 (two baskets: lawful-but-awful vs smuggling, Post's four phone calls, localize-anyway tradeoff, Salt/Volt Typhoon, enforcement staff 'DOGE'd') and 2:13-8:21 (first inning, ~$70B still to examine, impunity, NDAA notification). Good 10:01-13:14 (A5/A6 tiers, eight-foot racks, 2029 problem, drone nets/rare earths), 24:37-31:16 (Vance vs Rubio, Ro Khanna, Lutnick 'triple dipping', testimony locked in), 31:16-34:05 (national treasure, end of the free run). Skim 0:29-2:13 intro, 8:41-9:56 affair tangent. Skip ads 0:00-0:29, 23:29-24:37, 34:50-end (box-transcript times).
+
+Sticky insights:
+- Josh: the ten-hour hearing was the 'first inning'; ~$80B of Nvidia sales into the region (McGuire estimate) minus Megaspeed leaves ~$70B to examine.
+- Two baskets: 'lawful but awful' Malaysian data centers (companies Chinese yesterday, Singaporean today; $5B 'probably from Alibaba') vs illegal smuggling ($2.5B charged case; Post found Blackwells with four phone calls).
+- Tradeoff: China localizes anyway, so the question is whether to fill their gaps and how far behind to keep them (one generation or three); meanwhile the enforcers 'were DOGE'd'.
+- A five- or six-year data center deal is 'only really good for two years' because the next president can throw the system out in 2029.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-josh-rogin.mp3" length="11957420" type="audio/mpeg"/>
+<itunes:duration>12:27</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots EP #318 — Can AI Hack Everything? Inside Cybersecurity’s COVID Moment (Conversational)</title>
 <itunes:title>Moonshots EP #318 — Can AI Hack Everything? Inside Cybersecurity’s COVID Moment (Conversational)</itunes:title>
