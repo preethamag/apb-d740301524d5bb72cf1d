@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 05 Dec 2026 04:10:14 GMT</lastBuildDate>
-<pubDate>Sat, 05 Dec 2026 04:06:54 GMT</pubDate>
+<lastBuildDate>Sat, 05 Dec 2026 16:19:29 GMT</lastBuildDate>
+<pubDate>Sat, 05 Dec 2026 16:13:37 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — Richard Socher (Recursive): RSI Next Year, Why Big Labs Struggle to Let AI Have the Ideas, Own Your Intelligence, "Buy an Instinct," Agents Over Headcount, Uninvestable Chip Startups &amp; Missing Cursor (Conversational)</title>
+<itunes:title>20VC — Richard Socher (Recursive): RSI Next Year, Why Big Labs Struggle to Let AI Have the Ideas, Own Your Intelligence, "Buy an Instinct," Agents Over Headcount, Uninvestable Chip Startups &amp; Missing Cursor (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-richard-socher</guid>
+<pubDate>Sat, 05 Dec 2026 16:13:37 GMT</pubDate>
+<description>Andrew and Ava brief 20VC: Harry Stebbings with Richard Socher, CEO of Recursive Superintelligence (and co-founder of You.com, ex-Salesforce chief scientist). What recursive self-improvement actually is and why he says "we're gonna have it next year"; why big labs with thousands of researchers may struggle to hand the ideas to the AI; reward hacking and the supply-chain argument against doom; commoditizing foundation models and why open weights mean owning your intelligence; Recursive's Flint vs Chinese open models; "until we all run five to eight agents, we don't have enough compute"; Amazon suing shopping agents and his advice to Andy Jassy to "buy an Instinct"; coding-agent lock-in, routers and zero data retention; spending "way beyond 100%" of dev salary on tokens; why he won't fund Nvidia challengers; passing on Cursor at 4%; and why world models are overrated. Listen to 22:55–27:45, 33:45–38:20 and 40:55–45:45.
+
+Listen verdict: LISTEN 22:55-27:45 (Amazon suing shopping agents, Alexa 'wasn't like an Instinct', 'buy an Instinct' advice to Jassy, ads to agents), 33:45-38:20 (coding-agent lock-in, routers and fake zero data retention, 'way beyond 100%' of dev salary on tokens, more agents than headcount) and 40:55-45:45 (chip-startup timelines vs Nvidia; passing on Cursor at 4%). Good 04:21-10:00 (what RSI is, why big labs struggle, reward hacking), 11:50-18:45 (commoditization, own your intelligence, China, Flint, Jev's Diogo on pre-training), 18:45-22:55 (five-to-eight agents, rich-people trick), 48:45-51:45 (world models overrated, RSI next year). Skim 27:45-33:45, 38:20-40:55, 51:45-54:20. Skip ads 01:05-04:19, 54:20-end (box-transcript times).
+
+Sticky insights:
+- RSI = an AI running the scientific method on itself; using Claude Code on someone else's code base is 'auto research'. Test any RSI claim by asking which layer (prompt ... tokenizer, pre-training, architecture) the AI may change. Richard: 'we're gonna have it next year', without a hard takeoff.
+- Big labs may lose RSI for organizational reasons: thousands of well-paid researchers want compute for their own ideas, not to hand the ideas to the AI.
+- Amazon is suing personal agents that buy for humans; Richard's advice to Andy Jassy is to 'buy an Instinct or an Instinct-like competitor'.
+- Recursive spends 'way beyond 100%' of developer salary on tokens, with more agent count than headcount and no token caps; he passed on Cursor at 4% because the fund wanted to show LPs 5-10% ownership.</description>
+<itunes:summary>Andrew and Ava brief 20VC: Harry Stebbings with Richard Socher, CEO of Recursive Superintelligence (and co-founder of You.com, ex-Salesforce chief scientist). What recursive self-improvement actually is and why he says "we're gonna have it next year"; why big labs with thousands of researchers may struggle to hand the ideas to the AI; reward hacking and the supply-chain argument against doom; commoditizing foundation models and why open weights mean owning your intelligence; Recursive's Flint vs Chinese open models; "until we all run five to eight agents, we don't have enough compute"; Amazon suing shopping agents and his advice to Andy Jassy to "buy an Instinct"; coding-agent lock-in, routers and zero data retention; spending "way beyond 100%" of dev salary on tokens; why he won't fund Nvidia challengers; passing on Cursor at 4%; and why world models are overrated. Listen to 22:55–27:45, 33:45–38:20 and 40:55–45:45.
+
+Listen verdict: LISTEN 22:55-27:45 (Amazon suing shopping agents, Alexa 'wasn't like an Instinct', 'buy an Instinct' advice to Jassy, ads to agents), 33:45-38:20 (coding-agent lock-in, routers and fake zero data retention, 'way beyond 100%' of dev salary on tokens, more agents than headcount) and 40:55-45:45 (chip-startup timelines vs Nvidia; passing on Cursor at 4%). Good 04:21-10:00 (what RSI is, why big labs struggle, reward hacking), 11:50-18:45 (commoditization, own your intelligence, China, Flint, Jev's Diogo on pre-training), 18:45-22:55 (five-to-eight agents, rich-people trick), 48:45-51:45 (world models overrated, RSI next year). Skim 27:45-33:45, 38:20-40:55, 51:45-54:20. Skip ads 01:05-04:19, 54:20-end (box-transcript times).
+
+Sticky insights:
+- RSI = an AI running the scientific method on itself; using Claude Code on someone else's code base is 'auto research'. Test any RSI claim by asking which layer (prompt ... tokenizer, pre-training, architecture) the AI may change. Richard: 'we're gonna have it next year', without a hard takeoff.
+- Big labs may lose RSI for organizational reasons: thousands of well-paid researchers want compute for their own ideas, not to hand the ideas to the AI.
+- Amazon is suing personal agents that buy for humans; Richard's advice to Andy Jassy is to 'buy an Instinct or an Instinct-like competitor'.
+- Recursive spends 'way beyond 100%' of developer salary on tokens, with more agent count than headcount and no token caps; he passed on Cursor at 4% because the fund wanted to show LPs 5-10% ownership.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-richard-socher.mp3" length="17173676" type="audio/mpeg"/>
+<itunes:duration>17:53</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — Is OpenAI Stuck? $50B and Flat / Dots After Instinct &amp; Muse / The Cyber Monday ARR / Jensen's Two Parallel Realities / AI vs Encryption (Conversational)</title>
 <itunes:title>Big Technology — Is OpenAI Stuck? $50B and Flat / Dots After Instinct &amp; Muse / The Cyber Monday ARR / Jensen's Two Parallel Realities / AI vs Encryption (Conversational)</itunes:title>
