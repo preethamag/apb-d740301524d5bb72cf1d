@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Thu, 03 Dec 2026 16:20:45 GMT</lastBuildDate>
-<pubDate>Thu, 03 Dec 2026 16:20:07 GMT</pubDate>
+<lastBuildDate>Sat, 05 Dec 2026 04:09:42 GMT</lastBuildDate>
+<pubDate>Sat, 05 Dec 2026 04:06:54 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — Is OpenAI Stuck? $50B and Flat / Dots After Instinct &amp; Muse / The Cyber Monday ARR / Jensen's Two Parallel Realities / AI vs Encryption (Conversational)</title>
+<itunes:title>Big Technology — Is OpenAI Stuck? $50B and Flat / Dots After Instinct &amp; Muse / The Cyber Monday ARR / Jensen's Two Parallel Realities / AI vs Encryption (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-openai-stuck</guid>
+<pubDate>Sat, 05 Dec 2026 04:06:54 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology's Friday edition: Alex Kantrowitz and Ranjan Roy (Margins) on OpenAI stuck at $50B ARR, nearly 20% below its own outlook, and why the $3B ads run rate was one Cyber Monday; commoditization, OpenRouter and Amazon's open-weights Ergo (Matt Garman: 50–90% of workloads could go open); why Dots landed flat after Instinct and Muse, and Ranjan citing Elon on Grok Bot's costs; Gene Munster's "the AI trade is intact"; Anthropic's stock above its IPO price; Jensen Huang's three-hour testimony, the answer Alex thinks he should have given, and Alex's "two parallel realities" thesis; and the NSA's warning on AI and encryption. Listen to the first ~25 minutes and 45:11–49:14.
+
+Listen verdict: LISTEN 1:56-24:31 (OpenAI flat at $50B ARR and ~20% below outlook, commoditization via OpenRouter, Dots after Instinct/Muse, Grok Bot cost line, Ergo + Garman 50-90%, duration mismatch, Cyber Monday ARR, Munster 'AI trade is intact') and 45:11-49:14 (Alex's two parallel realities). Good 33:44-45:11 (testimony specifics, steelman, 'today's standards on yesterday's reality'), 49:14-56:03 (resignation reason, succession, 'probably a buy'), 56:04-62:10 (NSA encryption warning, patch outages, 2027). Skim 24:31-30:21 (Muse charm, Siri, Apple Watch, Anthropic stock), 0:37-1:56 intro. Skip ads 0:15-0:37, 30:38-33:44, 63:30-end (box-transcript times).
+
+Sticky insights:
+- OpenAI ended November at $50B ARR, flat for two months and nearly 20% below its internal outlook (WSJ), largely on GPT 6.2's weak debut; Alex blames commoditization as router spend shifts to standard and open models.
+- Ranjan: Instinct launched the personal-agent category, then Muse and Claude Duet; Dots came late and gated, and OpenAI 'is not there at all yet' on Muse-style knowledge work, which is token hungry but unpaid.
+- OpenAI's $3B ads run rate was one day, Cyber Monday (Sarah Friar); Ranjan cites Elon saying Grok Bot is starting to cost a lot of money, so consumer agents need a business model, possibly ads.
+- Alex's duration mismatch: $750B of compute commitments come due in one to two years while 'a Claude Code' for other industries is closer to five; Amazon's open-weights Ergo and Garman's 50-90% claim sharpen commoditization.</description>
+<itunes:summary>Andrew and Ava brief Big Technology's Friday edition: Alex Kantrowitz and Ranjan Roy (Margins) on OpenAI stuck at $50B ARR, nearly 20% below its own outlook, and why the $3B ads run rate was one Cyber Monday; commoditization, OpenRouter and Amazon's open-weights Ergo (Matt Garman: 50–90% of workloads could go open); why Dots landed flat after Instinct and Muse, and Ranjan citing Elon on Grok Bot's costs; Gene Munster's "the AI trade is intact"; Anthropic's stock above its IPO price; Jensen Huang's three-hour testimony, the answer Alex thinks he should have given, and Alex's "two parallel realities" thesis; and the NSA's warning on AI and encryption. Listen to the first ~25 minutes and 45:11–49:14.
+
+Listen verdict: LISTEN 1:56-24:31 (OpenAI flat at $50B ARR and ~20% below outlook, commoditization via OpenRouter, Dots after Instinct/Muse, Grok Bot cost line, Ergo + Garman 50-90%, duration mismatch, Cyber Monday ARR, Munster 'AI trade is intact') and 45:11-49:14 (Alex's two parallel realities). Good 33:44-45:11 (testimony specifics, steelman, 'today's standards on yesterday's reality'), 49:14-56:03 (resignation reason, succession, 'probably a buy'), 56:04-62:10 (NSA encryption warning, patch outages, 2027). Skim 24:31-30:21 (Muse charm, Siri, Apple Watch, Anthropic stock), 0:37-1:56 intro. Skip ads 0:15-0:37, 30:38-33:44, 63:30-end (box-transcript times).
+
+Sticky insights:
+- OpenAI ended November at $50B ARR, flat for two months and nearly 20% below its internal outlook (WSJ), largely on GPT 6.2's weak debut; Alex blames commoditization as router spend shifts to standard and open models.
+- Ranjan: Instinct launched the personal-agent category, then Muse and Claude Duet; Dots came late and gated, and OpenAI 'is not there at all yet' on Muse-style knowledge work, which is token hungry but unpaid.
+- OpenAI's $3B ads run rate was one day, Cyber Monday (Sarah Friar); Ranjan cites Elon saying Grok Bot is starting to cost a lot of money, so consumer agents need a business model, possibly ads.
+- Alex's duration mismatch: $750B of compute commitments come due in one to two years while 'a Claude Code' for other industries is closer to five; Amazon's open-weights Ergo and Garman's 50-90% claim sharpen commoditization.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-openai-stuck.mp3" length="18755756" type="audio/mpeg"/>
+<itunes:duration>19:32</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC Trio EP.85 — Leopold's $1T AI Revenue Call / OpenAI's $45B Burn and Stalled Raise / Could Sam Step Down? / "Agents Are Stubborn": ElevenLabs vs Stripe / a16z's $20B Fund vs Khosla / YC as the Rolex of Founders / Zapier Refounds (Conversational)</title>
 <itunes:title>20VC Trio EP.85 — Leopold's $1T AI Revenue Call / OpenAI's $45B Burn and Stalled Raise / Could Sam Step Down? / "Agents Are Stubborn": ElevenLabs vs Stripe / a16z's $20B Fund vs Khosla / YC as the Rolex of Founders / Zapier Refounds (Conversational)</itunes:title>
