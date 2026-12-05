@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 05 Dec 2026 16:19:52 GMT</lastBuildDate>
-<pubDate>Sat, 05 Dec 2026 16:13:37 GMT</pubDate>
+<lastBuildDate>Sat, 05 Dec 2026 21:55:27 GMT</lastBuildDate>
+<pubDate>Sat, 05 Dec 2026 19:32:18 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Moonshots #319 — AI vs. Encryption with Dave Friedberg: NSA Warning, "Cryptography Is Cooked," Surprise From Inside the House, P = BQP Rumor, Data Centers as Utilities, 6 GB Frontier Models, Amazon's $40M Open Model &amp; OpenAI's Desperation Deals (Conversational)</title>
+<itunes:title>Moonshots #319 — AI vs. Encryption with Dave Friedberg: NSA Warning, "Cryptography Is Cooked," Surprise From Inside the House, P = BQP Rumor, Data Centers as Utilities, 6 GB Frontier Models, Amazon's $40M Open Model &amp; OpenAI's Desperation Deals (Conversational)</itunes:title>
+<guid isPermaLink="false">moonshots-319</guid>
+<pubDate>Sat, 05 Dec 2026 19:32:18 GMT</pubDate>
+<description>Andrew and Ava brief Moonshots #319, a Moonshots and All-In crossover: Peter Diamandis, Salim Ismail, Dave Blundin, Alex Wissner-Gross and Emad Mostaque with David Friedberg. The NSA and White House warning that AI companies found weaknesses in cryptography in use today, and Alex's "official versus unofficial story" (rumors that RSA and elliptic curve are vulnerable too); Friedberg on a post-encryption world and why governments may seize data centers as utilities; "the surprise is coming from inside the house": private labs out-pacing the NSA; the Martin Shkreli P = BQP rumor (unconfirmed); Jensen Huang's evidence-free hearings; debt, deflation and a token tax; Bitcoin at $50K; Bernie Sanders' superintelligence ban and a 6 GB Qwen 4 that fits on a fridge; Amazon's $40M open model; OpenAI's "desperation" deals with SpaceX's Grok Build and AWS on-prem; Blue Origin and floating data centers. Listen to 41:53–1:06:40, 1:16:07–1:31:00 and 1:47:44–1:55:45.
+
+Listen verdict: LISTEN 41:53-1:06:40 (NSA/White House crypto warning, Alex's official vs unofficial story and 'cryptography is cooked', Friedberg's post-encryption society, DB2 on private conversations with your AI, 'surprise is coming from inside the house', Shkreli P = BQP rumor), 1:16:07-1:31:00 (Sanders superintelligence ban, Friedberg enforcement = tyranny, Emad's 6 GB Qwen 4, chips phone home, T-shirt equation) and 1:47:44-1:55:45 (OpenAI-SpaceX Grok Build and AWS on-prem deals, 'I smell desperation'). Good 0:00-13:50, 18:25-31:30, 1:31:41-1:35:15, 1:37:10-1:47:40, 1:59:52-2:02:13. Skim Elon 14:07-18:25, Buffett/intro 32:03-38:40, Bitcoin 1:08:10-1:16:07, space/floating DCs 1:55:46-2:09:15. Skip ads 13:50-14:07, 1:00:03-1:01:05, 1:35:15-1:37:09, outro 2:09:16-end (box-transcript times).
+
+Sticky insights:
+- Official story: move to post-quantum crypto after AI labs disclosed discoveries to the NSA; unofficial (Alex): RSA and elliptic curve are vulnerable too and labs were told to sit on the exploits, so 'cryptography in general is cooked'.
+- Alex: for 80 years codebreaking was a government job; now 'the surprise is coming from inside the house': private labs out-pace the NSA and shock their own governments. Friedberg expects governments to respond by treating data centers as seizable utilities.
+- DB2: next year encryption is about whether your conversations with your AI agent are private; Friedberg's Ohalo keeps sensitive data on in-house models and uses a frontier lab only for the hardest work.
+- Emad: Qwen 4 compressed is ~6 GB at early-2026 Opus level and fits a fridge; Amazon's open model cost ~$40M to train ('massive head fake'); Alex: OpenAI's SpaceX and AWS deals smell of desperation.</description>
+<itunes:summary>Andrew and Ava brief Moonshots #319, a Moonshots and All-In crossover: Peter Diamandis, Salim Ismail, Dave Blundin, Alex Wissner-Gross and Emad Mostaque with David Friedberg. The NSA and White House warning that AI companies found weaknesses in cryptography in use today, and Alex's "official versus unofficial story" (rumors that RSA and elliptic curve are vulnerable too); Friedberg on a post-encryption world and why governments may seize data centers as utilities; "the surprise is coming from inside the house": private labs out-pacing the NSA; the Martin Shkreli P = BQP rumor (unconfirmed); Jensen Huang's evidence-free hearings; debt, deflation and a token tax; Bitcoin at $50K; Bernie Sanders' superintelligence ban and a 6 GB Qwen 4 that fits on a fridge; Amazon's $40M open model; OpenAI's "desperation" deals with SpaceX's Grok Build and AWS on-prem; Blue Origin and floating data centers. Listen to 41:53–1:06:40, 1:16:07–1:31:00 and 1:47:44–1:55:45.
+
+Listen verdict: LISTEN 41:53-1:06:40 (NSA/White House crypto warning, Alex's official vs unofficial story and 'cryptography is cooked', Friedberg's post-encryption society, DB2 on private conversations with your AI, 'surprise is coming from inside the house', Shkreli P = BQP rumor), 1:16:07-1:31:00 (Sanders superintelligence ban, Friedberg enforcement = tyranny, Emad's 6 GB Qwen 4, chips phone home, T-shirt equation) and 1:47:44-1:55:45 (OpenAI-SpaceX Grok Build and AWS on-prem deals, 'I smell desperation'). Good 0:00-13:50, 18:25-31:30, 1:31:41-1:35:15, 1:37:10-1:47:40, 1:59:52-2:02:13. Skim Elon 14:07-18:25, Buffett/intro 32:03-38:40, Bitcoin 1:08:10-1:16:07, space/floating DCs 1:55:46-2:09:15. Skip ads 13:50-14:07, 1:00:03-1:01:05, 1:35:15-1:37:09, outro 2:09:16-end (box-transcript times).
+
+Sticky insights:
+- Official story: move to post-quantum crypto after AI labs disclosed discoveries to the NSA; unofficial (Alex): RSA and elliptic curve are vulnerable too and labs were told to sit on the exploits, so 'cryptography in general is cooked'.
+- Alex: for 80 years codebreaking was a government job; now 'the surprise is coming from inside the house': private labs out-pace the NSA and shock their own governments. Friedberg expects governments to respond by treating data centers as seizable utilities.
+- DB2: next year encryption is about whether your conversations with your AI agent are private; Friedberg's Ohalo keeps sensitive data on in-house models and uses a frontier lab only for the hardest work.
+- Emad: Qwen 4 compressed is ~6 GB at early-2026 Opus level and fits a fridge; Amazon's open model cost ~$40M to train ('massive head fake'); Alex: OpenAI's SpaceX and AWS deals smell of desperation.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-319.mp3" length="37268012" type="audio/mpeg"/>
+<itunes:duration>38:49</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — Richard Socher (Recursive): RSI Next Year, Why Big Labs Struggle to Let AI Have the Ideas, Own Your Intelligence, "Buy an Instinct," Agents Over Headcount, Uninvestable Chip Startups &amp; Missing Cursor (Conversational)</title>
 <itunes:title>20VC — Richard Socher (Recursive): RSI Next Year, Why Big Labs Struggle to Let AI Have the Ideas, Own Your Intelligence, "Buy an Instinct," Agents Over Headcount, Uninvestable Chip Startups &amp; Missing Cursor (Conversational)</itunes:title>
