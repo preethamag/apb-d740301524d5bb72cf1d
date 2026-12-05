@@ -7,7 +7,7 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 05 Dec 2026 16:19:29 GMT</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 16:19:52 GMT</lastBuildDate>
 <pubDate>Sat, 05 Dec 2026 16:13:37 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
@@ -909,24 +909,6 @@ Listen verdict: SKIM (mostly). LISTEN FULLY: open-model safety, 80% own-model tr
 Listen verdict: SKIM (mostly). LISTEN FULLY: open-model safety, 80% own-model traffic and export controls 08:52–12:59; closed labs will come for your business 13:03–14:41; energy ~10% of compute cost, bottleneck ~2029–30 14:41–17:31. Skim: cloud as industrial process 17:35–20:20; FDEs, runtime and CPU sandboxes 24:04–29:47; inference market and NeoLabs 30:25–35:28; data wall, stock sell-off, ill-defined problems 35:28–39:55. Optional: quickfire and IPO 42:45–46:28. Skip ads 00:47–03:52 and 46:28–end.</itunes:summary>
 <enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-mistral-mensch.mp3" length="13690412" type="audio/mpeg"/>
 <itunes:duration>14:16</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>How I AI — William Imoh (Hackmamba): Building Mural, a Better Duolingo, with Codex &amp; Running a Company with a Lord of the Rings Grok Bot Fellowship (Conversational)</title>
-<itunes:title>How I AI — William Imoh (Hackmamba): Building Mural, a Better Duolingo, with Codex &amp; Running a Company with a Lord of the Rings Grok Bot Fellowship (Conversational)</itunes:title>
-<guid isPermaLink="false">how-i-ai-william-imoh</guid>
-<pubDate>Mon, 09 Nov 2026 16:33:01 GMT</pubDate>
-<description>Andrew and Ava brief How I AI with William Imoh, solo founder of Hackmamba (a ~25-person developer marketing company) and creator of Mural, a real-time voice app he built to learn Norwegian after a 1,000-day Duolingo streak left him unable to hold a conversation: why polite Norwegians switching to English kills the feedback loop; building native Swift and Kotlin apps with Codex having never written Swift; the first prompt (aesthetic opener, GPT-Live-1, an autumn-colored orb, "senior designer at Apple", ruthless minimalism) and the dark-mode miss; Claire Vo on taste as design and product vocabulary; a live demo where the app refuses to speak English; about $3–5 per 30 minutes to run; his "100x" mandate; ChatGPT/Codex projects and a Sunday operator brief; his Lord of the Rings Grok Bot "fellowship" (Gandalf as chief of staff) that "gave me colleagues, whereas with ChatGPT and Codex I got folders"; giving agents access to everything except write access to the bank; ThreePipes and the systems-of-record thesis; his few remaining skills; Grok Bot driving his Cursor agent; and why his real fear is dependence on agents.
-
-Listen verdict: SKIM, with one LISTEN stretch: Grok Bot fellowship, access-to-everything-but-the-bank, ThreePipes and skills 28:47–34:33. Also good: first prompt 08:28–11:41 and Claire on taste 11:44–13:28; dependency fear 36:36–37:14. Skip teaser 00:00–01:05, WorkOS 01:44–02:52, Vanta 20:02–21:09.</description>
-<itunes:summary>Andrew and Ava brief How I AI with William Imoh, solo founder of Hackmamba (a ~25-person developer marketing company) and creator of Mural, a real-time voice app he built to learn Norwegian after a 1,000-day Duolingo streak left him unable to hold a conversation: why polite Norwegians switching to English kills the feedback loop; building native Swift and Kotlin apps with Codex having never written Swift; the first prompt (aesthetic opener, GPT-Live-1, an autumn-colored orb, "senior designer at Apple", ruthless minimalism) and the dark-mode miss; Claire Vo on taste as design and product vocabulary; a live demo where the app refuses to speak English; about $3–5 per 30 minutes to run; his "100x" mandate; ChatGPT/Codex projects and a Sunday operator brief; his Lord of the Rings Grok Bot "fellowship" (Gandalf as chief of staff) that "gave me colleagues, whereas with ChatGPT and Codex I got folders"; giving agents access to everything except write access to the bank; ThreePipes and the systems-of-record thesis; his few remaining skills; Grok Bot driving his Cursor agent; and why his real fear is dependence on agents.
-
-Listen verdict: SKIM, with one LISTEN stretch: Grok Bot fellowship, access-to-everything-but-the-bank, ThreePipes and skills 28:47–34:33. Also good: first prompt 08:28–11:41 and Claire on taste 11:44–13:28; dependency fear 36:36–37:14. Skip teaser 00:00–01:05, WorkOS 01:44–02:52, Vanta 20:02–21:09.</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-william-imoh.mp3" length="12226988" type="audio/mpeg"/>
-<itunes:duration>12:44</itunes:duration>
 <itunes:author>Atlas Gowda</itunes:author>
 <itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
 <itunes:explicit>false</itunes:explicit>
