@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 05 Dec 2026 21:55:54 GMT</lastBuildDate>
-<pubDate>Sat, 05 Dec 2026 19:32:18 GMT</pubDate>
+<lastBuildDate>Sun, 06 Dec 2026 16:12:04 GMT</lastBuildDate>
+<pubDate>Sun, 06 Dec 2026 16:06:14 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,34 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Lenny's Podcast — Jack Gaul (Serval): Why Everyone Is Hiring Forward Deployed Engineers, the Telephone Game, Digging the Tunnel From Both Sides, No PMs Ever, Agents Inside Guardrails &amp; "Your Favorite Word Has to Become No" (Conversational)</title>
+<itunes:title>Lenny's Podcast — Jack Gaul (Serval): Why Everyone Is Hiring Forward Deployed Engineers, the Telephone Game, Digging the Tunnel From Both Sides, No PMs Ever, Agents Inside Guardrails &amp; "Your Favorite Word Has to Become No" (Conversational)</itunes:title>
+<guid isPermaLink="false">lenny-jack-gaul</guid>
+<pubDate>Sun, 06 Dec 2026 16:06:14 GMT</pubDate>
+<description>Andrew and Ava brief Lenny's Podcast: Lenny Rachitsky with Jack Gaul, employee number eight and founding deployed software engineer at Serval, the AI-native ServiceNow challenger that has never hired a product manager. What a forward deployed engineer actually does and why openings are up 400%; the "telephone game" that drops and distorts customer requests; digging the tunnel from both sides; the three skills (communication, product sense, engineering); Serval's deployment strategists, deployed engineers and pods with no PMs; prototyping during the customer call; agents that handle tickets inside strict rules; why "your favorite word kind of has to become no"; why product sense is the hardest thing to hire; and pilots as proof. Listen to 07:41–16:50, 53:33–1:02:50 and 1:04:50–1:09:55.
+
+Listen verdict: LISTEN 07:41-16:50 (why FDE demand is exploding: AI-adoption gap, the telephone game that drops and distorts requests, cloud-shift parallel, tunnel from both sides), 53:33-1:02:50 (agents handling tickets, the email-alias guardrail example, CEO Jake Stauch's build-or-push-back question, saying no to a giant customer) and 1:04:50-1:09:55 (product sense is the hardest skill to hire; every customer interaction is selling). Good 03:52-06:30, 20:14-29:10, 40:45-53:33, 1:10:06-1:18:38. Skim 01:17-03:52, 29:10-39:50, 1:18:38-1:32:55. Skip teaser 00:00-01:17, ads 06:30-07:41 and 39:50-40:45, outro 1:32:55-end (box-transcript times).
+
+Sticky insights:
+- A forward deployed engineer is a product-minded engineer embedded with a customer who owns the loop from hearing a problem to shipping the fix; openings went from ~40-50 (nearly all Palantir) to ~1,500, up 400% in a year, partly because the title is becoming a buzzword.
+- The old customer-to-salesperson-to-PM-to-engineer chain wastes scarce engineering hours twice: good requests get dropped and built features drift; Serval has never hired a PM and routes depth-based decisions from strategists to deployed engineers to pod leads.
+- 'Your favorite word kind of has to become no': the builder reframes requests into what the product does today, and only a strong customer relationship lets you refuse a giant customer; the hardest trait to hire is product sense.</description>
+<itunes:summary>Andrew and Ava brief Lenny's Podcast: Lenny Rachitsky with Jack Gaul, employee number eight and founding deployed software engineer at Serval, the AI-native ServiceNow challenger that has never hired a product manager. What a forward deployed engineer actually does and why openings are up 400%; the "telephone game" that drops and distorts customer requests; digging the tunnel from both sides; the three skills (communication, product sense, engineering); Serval's deployment strategists, deployed engineers and pods with no PMs; prototyping during the customer call; agents that handle tickets inside strict rules; why "your favorite word kind of has to become no"; why product sense is the hardest thing to hire; and pilots as proof. Listen to 07:41–16:50, 53:33–1:02:50 and 1:04:50–1:09:55.
+
+Listen verdict: LISTEN 07:41-16:50 (why FDE demand is exploding: AI-adoption gap, the telephone game that drops and distorts requests, cloud-shift parallel, tunnel from both sides), 53:33-1:02:50 (agents handling tickets, the email-alias guardrail example, CEO Jake Stauch's build-or-push-back question, saying no to a giant customer) and 1:04:50-1:09:55 (product sense is the hardest skill to hire; every customer interaction is selling). Good 03:52-06:30, 20:14-29:10, 40:45-53:33, 1:10:06-1:18:38. Skim 01:17-03:52, 29:10-39:50, 1:18:38-1:32:55. Skip teaser 00:00-01:17, ads 06:30-07:41 and 39:50-40:45, outro 1:32:55-end (box-transcript times).
+
+Sticky insights:
+- A forward deployed engineer is a product-minded engineer embedded with a customer who owns the loop from hearing a problem to shipping the fix; openings went from ~40-50 (nearly all Palantir) to ~1,500, up 400% in a year, partly because the title is becoming a buzzword.
+- The old customer-to-salesperson-to-PM-to-engineer chain wastes scarce engineering hours twice: good requests get dropped and built features drift; Serval has never hired a PM and routes depth-based decisions from strategists to deployed engineers to pod leads.
+- 'Your favorite word kind of has to become no': the builder reframes requests into what the product does today, and only a strong customer relationship lets you refuse a giant customer; the hardest trait to hire is product sense.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/lenny-jack-gaul.mp3" length="23910956" type="audio/mpeg"/>
+<itunes:duration>24:54</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots #319 — AI vs. Encryption with Dave Friedberg: NSA Warning, "Cryptography Is Cooked," Surprise From Inside the House, P = BQP Rumor, Data Centers as Utilities, 6 GB Frontier Models, Amazon's $40M Open Model &amp; OpenAI's Desperation Deals (Conversational)</title>
 <itunes:title>Moonshots #319 — AI vs. Encryption with Dave Friedberg: NSA Warning, "Cryptography Is Cooked," Surprise From Inside the House, P = BQP Rumor, Data Centers as Utilities, 6 GB Frontier Models, Amazon's $40M Open Model &amp; OpenAI's Desperation Deals (Conversational)</itunes:title>
