@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 07 Dec 2026 16:32:27 GMT</lastBuildDate>
-<pubDate>Mon, 07 Dec 2026 16:18:18 GMT</pubDate>
+<lastBuildDate>Mon, 07 Dec 2026 16:45:21 GMT</lastBuildDate>
+<pubDate>Mon, 07 Dec 2026 16:43:15 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — Steve Jurvetson (Future Ventures): Why Alignment Can't Work (and Shouldn't), a Policing Layer for AI, Why OpenAI Is Off His Top Three, Meta vs Muse, Data Centers in Space &amp; Tesla vs Waymo (Conversational)</title>
+<itunes:title>20VC — Steve Jurvetson (Future Ventures): Why Alignment Can't Work (and Shouldn't), a Policing Layer for AI, Why OpenAI Is Off His Top Three, Meta vs Muse, Data Centers in Space &amp; Tesla vs Waymo (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-steve-jurvetson</guid>
+<pubDate>Mon, 07 Dec 2026 16:43:15 GMT</pubDate>
+<description>Andrew and Ava brief 20VC: Harry Stebbings with Steve Jurvetson, co-founder of Future Ventures and longtime SpaceX board member. Why he thinks controlling or aligning frontier AI is impossible ("training an AI is like parenting a teenager"), why Anthropic keeps trying, a policing layer instead, and why "it would be horrible if alignment works"; energy bottlenecks and lithography; why his funds stay at $200M and how SoftBank ruins sectors; why most AI chip startups share one idea; Elon right on the bet, late on the clock; the bull and bear case for data centers in space; why OpenAI is off his top three (Grok/SpaceX, Google, Anthropic) and Meta is "even worse" — with Harry's Muse counterpoint; Google's comeback; Tesla's data edge versus Waymo; and quick-fire on the Hoffman Process, Antonio Gracias, Gwynne Shotwell and universal vaccines. Listen to 56:55–1:02:30, 04:49–18:17 and 51:46–56:53.
+
+Listen verdict: LISTEN 56:55-1:02:30 (OpenAI off his top three on 'the character of its leader'; Meta 'even worse'; Harry's Muse/Alexandr Wang counter), 04:49-18:17 (alignment impossible, 'parenting a teenager', policing layer, 'it would be horrible if alignment works') and 51:46-56:53 (data centers in space bull vs bear). Good 38:44-47:49, 1:02:29-1:07:46, 25:56-32:21, 1:14:43-1:19:36. Skip ads 00:59-04:05, 1:23:17-end (box-transcript times).
+
+Sticky insights:
+- Trained AI is inscrutable from inside, so the lever is the training process ('like parenting a teenager'), not post-hoc neuron tweaks or heavy RLHF.
+- Steve argues perfect alignment would be worse (more authoritarian AIs than democratic ones) and proposes an independent policing layer that screens every query and output.
+- He drops OpenAI from his top three for superintelligence (Grok/SpaceX, Google, Anthropic) on the character of its leader, his own allegation; Harry counters that Muse under Alexandr Wang is the primary consumer AI partner in America.
+- Space data centers: the bull case is cost dominance ~2030-32 with 24/7 sun; the bear case is Earth power getting cheaper first, which hits orbital timing but SpaceX wins either way.</description>
+<itunes:summary>Andrew and Ava brief 20VC: Harry Stebbings with Steve Jurvetson, co-founder of Future Ventures and longtime SpaceX board member. Why he thinks controlling or aligning frontier AI is impossible ("training an AI is like parenting a teenager"), why Anthropic keeps trying, a policing layer instead, and why "it would be horrible if alignment works"; energy bottlenecks and lithography; why his funds stay at $200M and how SoftBank ruins sectors; why most AI chip startups share one idea; Elon right on the bet, late on the clock; the bull and bear case for data centers in space; why OpenAI is off his top three (Grok/SpaceX, Google, Anthropic) and Meta is "even worse" — with Harry's Muse counterpoint; Google's comeback; Tesla's data edge versus Waymo; and quick-fire on the Hoffman Process, Antonio Gracias, Gwynne Shotwell and universal vaccines. Listen to 56:55–1:02:30, 04:49–18:17 and 51:46–56:53.
+
+Listen verdict: LISTEN 56:55-1:02:30 (OpenAI off his top three on 'the character of its leader'; Meta 'even worse'; Harry's Muse/Alexandr Wang counter), 04:49-18:17 (alignment impossible, 'parenting a teenager', policing layer, 'it would be horrible if alignment works') and 51:46-56:53 (data centers in space bull vs bear). Good 38:44-47:49, 1:02:29-1:07:46, 25:56-32:21, 1:14:43-1:19:36. Skip ads 00:59-04:05, 1:23:17-end (box-transcript times).
+
+Sticky insights:
+- Trained AI is inscrutable from inside, so the lever is the training process ('like parenting a teenager'), not post-hoc neuron tweaks or heavy RLHF.
+- Steve argues perfect alignment would be worse (more authoritarian AIs than democratic ones) and proposes an independent policing layer that screens every query and output.
+- He drops OpenAI from his top three for superintelligence (Grok/SpaceX, Google, Anthropic) on the character of its leader, his own allegation; Harry counters that Muse under Alexandr Wang is the primary consumer AI partner in America.
+- Space data centers: the bull case is cost dominance ~2030-32 with 24/7 sun; the bear case is Earth power getting cheaper first, which hits orbital timing but SpaceX wins either way.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-steve-jurvetson.mp3" length="23179052" type="audio/mpeg"/>
+<itunes:duration>24:09</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>How I AI — Hoopsalytics' Bill Dettering &amp; Mike Murphy: An AI Assistant Coach Built with Claude Code, Prompts as the Product, the Stat the AI Read Backwards &amp; Henry's Claude-to-Gamma Report (Conversational)</title>
 <itunes:title>How I AI — Hoopsalytics' Bill Dettering &amp; Mike Murphy: An AI Assistant Coach Built with Claude Code, Prompts as the Product, the Stat the AI Read Backwards &amp; Henry's Claude-to-Gamma Report (Conversational)</itunes:title>
