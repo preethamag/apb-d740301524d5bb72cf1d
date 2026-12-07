@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sun, 06 Dec 2026 16:12:31 GMT</lastBuildDate>
-<pubDate>Sun, 06 Dec 2026 16:06:14 GMT</pubDate>
+<lastBuildDate>Mon, 07 Dec 2026 16:32:27 GMT</lastBuildDate>
+<pubDate>Mon, 07 Dec 2026 16:18:18 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — Hoopsalytics' Bill Dettering &amp; Mike Murphy: An AI Assistant Coach Built with Claude Code, Prompts as the Product, the Stat the AI Read Backwards &amp; Henry's Claude-to-Gamma Report (Conversational)</title>
+<itunes:title>How I AI — Hoopsalytics' Bill Dettering &amp; Mike Murphy: An AI Assistant Coach Built with Claude Code, Prompts as the Product, the Stat the AI Read Backwards &amp; Henry's Claude-to-Gamma Report (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-hoopsalytics</guid>
+<pubDate>Mon, 07 Dec 2026 16:18:18 GMT</pubDate>
+<description>Andrew and Ava brief How I AI: Claire Vo with Bill Dettering and Mike Murphy, the high school basketball coaches behind Hoopsalytics. How Claude Code helped them add an AI assistant coach to an old PHP and MySQL app; why their prompts are "the secret sauce" and why shooting reports use the coach's own room, rhythm and range vocabulary; the pace stat the AI read backwards; picking models through OpenRouter with simple eye-check evals (and skipping Fable on cost); win impact rankings, lineups, and when to overrule the AI; Claire's call-out that these coaches are "smoking" tech leaders on data; using AI to get kids off screens; and Claire's nine-year-old Henry turning Claude analysis into a Gamma report for his coach. Listen to 26:44–32:32, 09:05–13:29 and 15:11–20:52.
+
+Listen verdict: LISTEN 26:44-32:32 (Henry's Claude -&gt; PDF -&gt; Gamma report for his coach; 'what you can learn from each other'), 09:05-13:29 (prompts as the secret sauce; the coach's room/rhythm/range vocabulary) and 15:11-20:52 (box-score demo, the pace stat read backwards, Gemini -&gt; OpenRouter -&gt; an OpenAI model, eye-check evals, Fable too expensive, lineups and overruling the AI). Good 02:01-09:05, 22:04-26:44, 32:43-38:25. Skim 00:00-00:54, 38:26-40:28. Skip ads 00:54-02:01, 20:54-21:59, 40:29-end (box-transcript times).
+
+Sticky insights:
+- Prompts are where expertise becomes product: Bill calls them 'our secret sauce… the black art', and Mike's shooting reports reuse his own room/rhythm/range vocabulary.
+- Out of the box the AI read pace backwards (higher number = slower, not faster), so every stat in the prompt now carries why it matters and how to read it.
+- Model choice is cheap and informal: Gemini first, OpenRouter for testing, an OpenAI model now; evals = coach the game and check the summary; Fable is 'prohibitively expensive' and not needed.
+- Claire: the best AI-with-kids use gets kids off screens; Henry (nine) turns Claude analysis into a Gamma handout he prints for his coach: 'I made this to help us win.'</description>
+<itunes:summary>Andrew and Ava brief How I AI: Claire Vo with Bill Dettering and Mike Murphy, the high school basketball coaches behind Hoopsalytics. How Claude Code helped them add an AI assistant coach to an old PHP and MySQL app; why their prompts are "the secret sauce" and why shooting reports use the coach's own room, rhythm and range vocabulary; the pace stat the AI read backwards; picking models through OpenRouter with simple eye-check evals (and skipping Fable on cost); win impact rankings, lineups, and when to overrule the AI; Claire's call-out that these coaches are "smoking" tech leaders on data; using AI to get kids off screens; and Claire's nine-year-old Henry turning Claude analysis into a Gamma report for his coach. Listen to 26:44–32:32, 09:05–13:29 and 15:11–20:52.
+
+Listen verdict: LISTEN 26:44-32:32 (Henry's Claude -&gt; PDF -&gt; Gamma report for his coach; 'what you can learn from each other'), 09:05-13:29 (prompts as the secret sauce; the coach's room/rhythm/range vocabulary) and 15:11-20:52 (box-score demo, the pace stat read backwards, Gemini -&gt; OpenRouter -&gt; an OpenAI model, eye-check evals, Fable too expensive, lineups and overruling the AI). Good 02:01-09:05, 22:04-26:44, 32:43-38:25. Skim 00:00-00:54, 38:26-40:28. Skip ads 00:54-02:01, 20:54-21:59, 40:29-end (box-transcript times).
+
+Sticky insights:
+- Prompts are where expertise becomes product: Bill calls them 'our secret sauce… the black art', and Mike's shooting reports reuse his own room/rhythm/range vocabulary.
+- Out of the box the AI read pace backwards (higher number = slower, not faster), so every stat in the prompt now carries why it matters and how to read it.
+- Model choice is cheap and informal: Gemini first, OpenRouter for testing, an OpenAI model now; evals = coach the game and check the summary; Fable is 'prohibitively expensive' and not needed.
+- Claire: the best AI-with-kids use gets kids off screens; Henry (nine) turns Claude analysis into a Gamma handout he prints for his coach: 'I made this to help us win.'</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-hoopsalytics.mp3" length="12550316" type="audio/mpeg"/>
+<itunes:duration>13:04</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Lenny's Podcast — Jack Gaul (Serval): Why Everyone Is Hiring Forward Deployed Engineers, the Telephone Game, Digging the Tunnel From Both Sides, No PMs Ever, Agents Inside Guardrails &amp; "Your Favorite Word Has to Become No" (Conversational)</title>
 <itunes:title>Lenny's Podcast — Jack Gaul (Serval): Why Everyone Is Hiring Forward Deployed Engineers, the Telephone Game, Digging the Tunnel From Both Sides, No PMs Ever, Agents Inside Guardrails &amp; "Your Favorite Word Has to Become No" (Conversational)</itunes:title>
