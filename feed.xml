@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 07 Dec 2026 16:45:51 GMT</lastBuildDate>
-<pubDate>Mon, 07 Dec 2026 16:43:15 GMT</pubDate>
+<lastBuildDate>Mon, 07 Dec 2026 22:14:59 GMT</lastBuildDate>
+<pubDate>Mon, 07 Dec 2026 22:11:05 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — M.G. Siegler (Spyglass): Can Muse Replace the iPhone? / Make the iPhone Matter Less / Phones Not Called Phones / Siri AI vs 'An Agent for That' / Google Back &amp; the AI Ad Problem / Amazon's Open-Weight Compute Play / Tesla–SpaceX Merger Off (Conversational)</title>
+<itunes:title>Big Technology — M.G. Siegler (Spyglass): Can Muse Replace the iPhone? / Make the iPhone Matter Less / Phones Not Called Phones / Siri AI vs 'An Agent for That' / Google Back &amp; the AI Ad Problem / Amazon's Open-Weight Compute Play / Tesla–SpaceX Merger Off (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-siegler-muse-iphone</guid>
+<pubDate>Mon, 07 Dec 2026 22:11:05 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology: Alex Kantrowitz with M.G. Siegler of Spyglass on whether Meta's Muse Charm could replace the iPhone. Why M.G. went from "let's not get the masses hyped" to "Third time's a Muse Charm"; Meta's long escape from Apple ("never going to make an iPhone killer" — make the iPhone matter less); the Charm's own Verizon connection, like the original Kindle; phones that won't be called phones; voice as the interface; assistants over apps and Alex's rescheduling rule; text as "an accident of history"; Apple's Siri AI counter versus "there's an agent for that"; Google back at the frontier and the "only ever three" rule; Amazon's open-weight model as an AWS compute play; Google changing the engine mid-air on search ads, OpenAI's ad run rate and Anthropic's no-ads stance; and why Tesla and SpaceX called off their merger ("two falling knives"). Listen to 04:01–14:17 and 44:30–48:07.
+
+Listen verdict: LISTEN 04:01-09:59 (Meta's escape-the-iPhone through line; 'never going to make an iPhone killer… make the iPhone less important'), 09:59-14:17 (own Verizon connection like the Kindle; 'inevitable' Meta phone not called a phone; compute hubs) and 44:30-48:07 (Google changing the engine mid-air; click vs no-click ads; 'I'm not sure Google does either'; OpenAI ads vs Anthropic no-ads). Good 18:31-21:42, 26:55-29:30, 35:53-40:39, 48:07-51:50. Skip ads 00:07-00:34, 29:51-33:38, 52:30-end (box-transcript times).
+
+Sticky insights:
+- Meta won't build an iPhone killer; M.G. says the play is making the iPhone less important, one device among many, as Apple itself does with Watch, glasses and AirPods.
+- The Charm's own Verizon 5G connection (a year included, 'beyond $300' per Alex), like the original Kindle, is the tell; M.G. calls a Meta phone-like hub 'inevitable', just not called a phone.
+- Apple wants apps plugged into Siri AI with download as permission; Muse/OpenAI/Anthropic push 'AI is the new UI' — Alex: 'there's an agent for that'.
+- AI search breaks the click-ad model: Google's earnings took a hit, the ad unit must be new and native to AI, and 'I'm not sure Google does either'; OpenAI ads multi-billion, Anthropic no ads.
+- Amazon's open-weight model cedes the closed frontier and stakes the open one; Alex: the weights are free, the AWS compute isn't.</description>
+<itunes:summary>Andrew and Ava brief Big Technology: Alex Kantrowitz with M.G. Siegler of Spyglass on whether Meta's Muse Charm could replace the iPhone. Why M.G. went from "let's not get the masses hyped" to "Third time's a Muse Charm"; Meta's long escape from Apple ("never going to make an iPhone killer" — make the iPhone matter less); the Charm's own Verizon connection, like the original Kindle; phones that won't be called phones; voice as the interface; assistants over apps and Alex's rescheduling rule; text as "an accident of history"; Apple's Siri AI counter versus "there's an agent for that"; Google back at the frontier and the "only ever three" rule; Amazon's open-weight model as an AWS compute play; Google changing the engine mid-air on search ads, OpenAI's ad run rate and Anthropic's no-ads stance; and why Tesla and SpaceX called off their merger ("two falling knives"). Listen to 04:01–14:17 and 44:30–48:07.
+
+Listen verdict: LISTEN 04:01-09:59 (Meta's escape-the-iPhone through line; 'never going to make an iPhone killer… make the iPhone less important'), 09:59-14:17 (own Verizon connection like the Kindle; 'inevitable' Meta phone not called a phone; compute hubs) and 44:30-48:07 (Google changing the engine mid-air; click vs no-click ads; 'I'm not sure Google does either'; OpenAI ads vs Anthropic no-ads). Good 18:31-21:42, 26:55-29:30, 35:53-40:39, 48:07-51:50. Skip ads 00:07-00:34, 29:51-33:38, 52:30-end (box-transcript times).
+
+Sticky insights:
+- Meta won't build an iPhone killer; M.G. says the play is making the iPhone less important, one device among many, as Apple itself does with Watch, glasses and AirPods.
+- The Charm's own Verizon 5G connection (a year included, 'beyond $300' per Alex), like the original Kindle, is the tell; M.G. calls a Meta phone-like hub 'inevitable', just not called a phone.
+- Apple wants apps plugged into Siri AI with download as permission; Muse/OpenAI/Anthropic push 'AI is the new UI' — Alex: 'there's an agent for that'.
+- AI search breaks the click-ad model: Google's earnings took a hit, the ad unit must be new and native to AI, and 'I'm not sure Google does either'; OpenAI ads multi-billion, Anthropic no ads.
+- Amazon's open-weight model cedes the closed frontier and stakes the open one; Alex: the weights are free, the AWS compute isn't.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-siegler-muse-iphone.mp3" length="14390060" type="audio/mpeg"/>
+<itunes:duration>14:59</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — Steve Jurvetson (Future Ventures): Why Alignment Can't Work (and Shouldn't), a Policing Layer for AI, Why OpenAI Is Off His Top Three, Meta vs Muse, Data Centers in Space &amp; Tesla vs Waymo (Conversational)</title>
 <itunes:title>20VC — Steve Jurvetson (Future Ventures): Why Alignment Can't Work (and Shouldn't), a Policing Layer for AI, Why OpenAI Is Off His Top Three, Meta vs Muse, Data Centers in Space &amp; Tesla vs Waymo (Conversational)</itunes:title>
