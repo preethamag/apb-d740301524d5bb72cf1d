@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 07 Dec 2026 22:15:28 GMT</lastBuildDate>
-<pubDate>Mon, 07 Dec 2026 22:11:05 GMT</pubDate>
+<lastBuildDate>Wed, 09 Dec 2026 16:12:40 GMT</lastBuildDate>
+<pubDate>Wed, 09 Dec 2026 16:10:42 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — Metaview CTO Nick Mayhew: From Under 20% to ~90% AI Adoption Company-Wide, a Database Built by Ops and Finance with Claude Code, No Semantic Layer, Rook the Slack Coding Agent &amp; Why 2027 Is About Agent Cost (Conversational)</title>
+<itunes:title>How I AI — Metaview CTO Nick Mayhew: From Under 20% to ~90% AI Adoption Company-Wide, a Database Built by Ops and Finance with Claude Code, No Semantic Layer, Rook the Slack Coding Agent &amp; Why 2027 Is About Agent Cost (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-metaview</guid>
+<pubDate>Wed, 09 Dec 2026 16:10:42 GMT</pubDate>
+<description>Andrew and Ava brief How I AI: Claire Vo with Nick Mayhew, CTO of Metaview, on going from under 20% to nearly 90% AI adoption across the whole company. How ops and the head of finance moved a one-person master spreadsheet into a database with Claude Code and wrapped it in an MCP anyone can query; why there's no semantic layer, just SQL access plus skill files; the live 88% adoption query and the SDRs on Claude Code; "where's the money pit"; the Opus 5.5 inflection; Rook, Metaview's Slack coding agent, and why building it taught them how to build agents for customers; and why 2027 is the year of optimizing agent cost after the adoption push. Listen to 22:29–30:10, 12:23–18:42 and 30:12–33:48.
+
+Listen verdict: LISTEN 22:29-30:10 (Rook, the Slack coding agent; build vs buy; why leaders must build agents hands-on), 12:23-16:06 + 16:38-18:42 (no semantic layer, just SQL plus skill files; live 88% query; SDRs on Claude Code; 'where's the money pit') and 30:12-33:48 (2027 = optimizing agent cost; frontier first, then optimize; stop defaulting to Fable). Good 01:52-12:22, 18:43-22:29, 33:48-37:44. Skim 00:00-00:45, 37:44-38:15. Skip ads 00:45-01:52, 16:06-16:38, 38:15-end (box-transcript times).
+
+Sticky insights:
+- Measure AI use by person, team and tool, beyond licenses: Metaview went from under 20% to nearly 90% weekly-or-daily use company-wide (live query 88%; engineering 93%; SDRs, ops, talent and sales heavy).
+- The analytics database was built almost entirely by non-engineers (ops and the head of finance) with Claude Code; engineers consult and monitor through guardrails.
+- No semantic layer: an MCP that runs whatever SQL the agent decides plus skill files on where data lives ('embrace the bitter lesson').
+- Building Rook, their Slack coding agent, taught them how to build agents for customers; buying gets adoption but 'you don't learn the hard lessons.'
+- 2027 is the year of optimizing agents: get adoption up on frontier models first, then route, pick models and cap spend; stop defaulting to Fable.</description>
+<itunes:summary>Andrew and Ava brief How I AI: Claire Vo with Nick Mayhew, CTO of Metaview, on going from under 20% to nearly 90% AI adoption across the whole company. How ops and the head of finance moved a one-person master spreadsheet into a database with Claude Code and wrapped it in an MCP anyone can query; why there's no semantic layer, just SQL access plus skill files; the live 88% adoption query and the SDRs on Claude Code; "where's the money pit"; the Opus 5.5 inflection; Rook, Metaview's Slack coding agent, and why building it taught them how to build agents for customers; and why 2027 is the year of optimizing agent cost after the adoption push. Listen to 22:29–30:10, 12:23–18:42 and 30:12–33:48.
+
+Listen verdict: LISTEN 22:29-30:10 (Rook, the Slack coding agent; build vs buy; why leaders must build agents hands-on), 12:23-16:06 + 16:38-18:42 (no semantic layer, just SQL plus skill files; live 88% query; SDRs on Claude Code; 'where's the money pit') and 30:12-33:48 (2027 = optimizing agent cost; frontier first, then optimize; stop defaulting to Fable). Good 01:52-12:22, 18:43-22:29, 33:48-37:44. Skim 00:00-00:45, 37:44-38:15. Skip ads 00:45-01:52, 16:06-16:38, 38:15-end (box-transcript times).
+
+Sticky insights:
+- Measure AI use by person, team and tool, beyond licenses: Metaview went from under 20% to nearly 90% weekly-or-daily use company-wide (live query 88%; engineering 93%; SDRs, ops, talent and sales heavy).
+- The analytics database was built almost entirely by non-engineers (ops and the head of finance) with Claude Code; engineers consult and monitor through guardrails.
+- No semantic layer: an MCP that runs whatever SQL the agent decides plus skill files on where data lives ('embrace the bitter lesson').
+- Building Rook, their Slack coding agent, taught them how to build agents for customers; buying gets adoption but 'you don't learn the hard lessons.'
+- 2027 is the year of optimizing agents: get adoption up on frontier models first, then route, pick models and cap spend; stop defaulting to Fable.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-metaview.mp3" length="12283820" type="audio/mpeg"/>
+<itunes:duration>12:48</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — M.G. Siegler (Spyglass): Can Muse Replace the iPhone? / Make the iPhone Matter Less / Phones Not Called Phones / Siri AI vs 'An Agent for That' / Google Back &amp; the AI Ad Problem / Amazon's Open-Weight Compute Play / Tesla–SpaceX Merger Off (Conversational)</title>
 <itunes:title>Big Technology — M.G. Siegler (Spyglass): Can Muse Replace the iPhone? / Make the iPhone Matter Less / Phones Not Called Phones / Siri AI vs 'An Agent for That' / Google Back &amp; the AI Ad Problem / Amazon's Open-Weight Compute Play / Tesla–SpaceX Merger Off (Conversational)</itunes:title>
