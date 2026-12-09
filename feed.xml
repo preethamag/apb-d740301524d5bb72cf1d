@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 09 Dec 2026 16:12:40 GMT</lastBuildDate>
-<pubDate>Wed, 09 Dec 2026 16:10:42 GMT</pubDate>
+<lastBuildDate>Wed, 09 Dec 2026 19:12:08 GMT</lastBuildDate>
+<pubDate>Wed, 09 Dec 2026 19:03:47 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,40 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — AWS CEO Matt Garman: Open Weights as an Exit Door / Hinton's Plutonium Analogy / Post-Quantum Urgency / Greenlight Rules for Agents / Is the AI Boom Sustainable? / Nvidia's Software Moat / Small AI-Native Pods (Conversational)</title>
+<itunes:title>Big Technology — AWS CEO Matt Garman: Open Weights as an Exit Door / Hinton's Plutonium Analogy / Post-Quantum Urgency / Greenlight Rules for Agents / Is the AI Boom Sustainable? / Nvidia's Software Moat / Small AI-Native Pods (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-aws-ceo</guid>
+<pubDate>Wed, 09 Dec 2026 19:03:47 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology: Alex Kantrowitz with AWS CEO Matt Garman at the end of re:Invent. Why AWS released an open-weight model (open weights as an exit door, KYC-gated weights someday, and Garman's pushback on Hinton's "plutonium" analogy); the post-quantum cryptography statement and vulnerability fatigue after Black October; automated reasoning and AWS Greenlight as provable rules around AI agents; whether the AI boom is sustainable (demand "multiples" of supply, over $200 billion of capex, AWS vs neocloud risk); Nvidia's eroding software moat and Trainium 3; the data center backlash and the unnamed rule-flouter; where AWS's re-accelerating growth comes from; and small AI-native pods delivering "10x more." Listen to 18:50–27:34 and 45:27–48:32.
+
+Listen verdict: LISTEN 18:50-21:58 (automated reasoning via chess; AWS Greenlight proving an agent can't escalate privileges), 21:58-27:34 (demand 'multiples' of supply; capital constraint; &gt;$200B capex; 'want the I to be as big as possible'; AWS vs neocloud concentration) and 45:27-48:32 (six engineers in 76 days; small pods delivering 10x; org structure, reviews, mentoring). Good 00:40-11:24, 27:34-31:32, 38:28-41:47, 48:32-51:55. Skim 11:24-18:50, 31:32-38:28. Skip ads 00:07-00:40, 41:47-45:27, 52:00-end (box-transcript times).
+
+Sticky insights:
+- AWS's open-weight model is pitched as an exit door: customers value being able to leave if the AWS relationship 'goes sour', like Linux and Postgres.
+- Garman calls Hinton's 'plutonium' analogy 'really dangerous' and floats KYC-gated open weights later, but names no capability threshold.
+- AWS Greenlight uses automated reasoning to prove rules around non-deterministic agents (e.g. never escalate privileges) — 'not a magic bullet yet'.
+- Compute demand is 'multiples' of supply; AWS spent over $200B of capital this year; its diversified long-term commits are far less risky than neoclouds tied to one to three customers.
+- Nvidia's software moat is eroding (one line of PyTorch to switch to Trainium), yet AWS is landing 2 million Nvidia chips: 'not a winner-take-all place'.
+- Small AI-native pods (a PM, three or four devs, a senior lead) deliver '10x more', and orgs still have to rethink reporting lines, reviews and mentoring.</description>
+<itunes:summary>Andrew and Ava brief Big Technology: Alex Kantrowitz with AWS CEO Matt Garman at the end of re:Invent. Why AWS released an open-weight model (open weights as an exit door, KYC-gated weights someday, and Garman's pushback on Hinton's "plutonium" analogy); the post-quantum cryptography statement and vulnerability fatigue after Black October; automated reasoning and AWS Greenlight as provable rules around AI agents; whether the AI boom is sustainable (demand "multiples" of supply, over $200 billion of capex, AWS vs neocloud risk); Nvidia's eroding software moat and Trainium 3; the data center backlash and the unnamed rule-flouter; where AWS's re-accelerating growth comes from; and small AI-native pods delivering "10x more." Listen to 18:50–27:34 and 45:27–48:32.
+
+Listen verdict: LISTEN 18:50-21:58 (automated reasoning via chess; AWS Greenlight proving an agent can't escalate privileges), 21:58-27:34 (demand 'multiples' of supply; capital constraint; &gt;$200B capex; 'want the I to be as big as possible'; AWS vs neocloud concentration) and 45:27-48:32 (six engineers in 76 days; small pods delivering 10x; org structure, reviews, mentoring). Good 00:40-11:24, 27:34-31:32, 38:28-41:47, 48:32-51:55. Skim 11:24-18:50, 31:32-38:28. Skip ads 00:07-00:40, 41:47-45:27, 52:00-end (box-transcript times).
+
+Sticky insights:
+- AWS's open-weight model is pitched as an exit door: customers value being able to leave if the AWS relationship 'goes sour', like Linux and Postgres.
+- Garman calls Hinton's 'plutonium' analogy 'really dangerous' and floats KYC-gated open weights later, but names no capability threshold.
+- AWS Greenlight uses automated reasoning to prove rules around non-deterministic agents (e.g. never escalate privileges) — 'not a magic bullet yet'.
+- Compute demand is 'multiples' of supply; AWS spent over $200B of capital this year; its diversified long-term commits are far less risky than neoclouds tied to one to three customers.
+- Nvidia's software moat is eroding (one line of PyTorch to switch to Trainium), yet AWS is landing 2 million Nvidia chips: 'not a winner-take-all place'.
+- Small AI-native pods (a PM, three or four devs, a senior lead) deliver '10x more', and orgs still have to rethink reporting lines, reviews and mentoring.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-aws-ceo.mp3" length="14888876" type="audio/mpeg"/>
+<itunes:duration>15:31</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>How I AI — Metaview CTO Nick Mayhew: From Under 20% to ~90% AI Adoption Company-Wide, a Database Built by Ops and Finance with Claude Code, No Semantic Layer, Rook the Slack Coding Agent &amp; Why 2027 Is About Agent Cost (Conversational)</title>
 <itunes:title>How I AI — Metaview CTO Nick Mayhew: From Under 20% to ~90% AI Adoption Company-Wide, a Database Built by Ops and Finance with Claude Code, No Semantic Layer, Rook the Slack Coding Agent &amp; Why 2027 Is About Agent Cost (Conversational)</itunes:title>
