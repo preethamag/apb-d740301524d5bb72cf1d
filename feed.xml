@@ -7,7 +7,7 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 09 Dec 2026 19:12:08 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 19:12:41 GMT</lastBuildDate>
 <pubDate>Wed, 09 Dec 2026 19:03:47 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
@@ -963,24 +963,6 @@ Listen verdict: SKIM (~75.5 min with ads; ~69 min content). LISTEN: memory wall 
 Listen verdict: SKIM (~75.5 min with ads; ~69 min content). LISTEN: memory wall + DRAM-on-logic stacking `00:16:09`-`00:22:39`; inference is everything, 10,000-agent swarm, no dark GPUs `00:41:47`-`00:49:43`. Also good: mixed Groq+GPU data centers strand capacity / Groq insurance `00:55:35`-`01:00:50`; Nvidia $10T + 'priced in exuberance' `01:09:40`-`01:11:06`. Skim: vertical integration, commoditization, neo clouds, FluidStack `00:04:03`-`00:16:09`; production, Broadcom Lego model, tape-out, land and power, China energy `00:27:37`-`00:41:47`. Optional: token cost, Satya, orchestration `00:49:43`-`00:55:35`; inference providers, $720M round, TSMC/Inherent/d-Matrix `01:00:50`-`01:09:40`. Skip ads `00:00:57`-`00:04:00`, `01:12:43`-end.</itunes:summary>
 <enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-fractile-goodwin.mp3" length="20680364" type="audio/mpeg"/>
 <itunes:duration>21:32</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>Moonshots #311 — Jensen's Departure: Alex's Export-Control Theory / Who Runs Nvidia / Christiano's AI-Takeover Warning &amp; the Pushback / Demis on Closed-Loop RSI / Solve-All-Disease Grand Bargain — with Emad Mostaque (Conversational)</title>
-<itunes:title>Moonshots #311 — Jensen's Departure: Alex's Export-Control Theory / Who Runs Nvidia / Christiano's AI-Takeover Warning &amp; the Pushback / Demis on Closed-Loop RSI / Solve-All-Disease Grand Bargain — with Emad Mostaque (Conversational)</itunes:title>
-<guid isPermaLink="false">moonshots-311</guid>
-<pubDate>Sat, 14 Nov 2026 04:39:24 GMT</pubDate>
-<description>Andrew and Ava brief Moonshots #311, an emergency live episode where Peter Diamandis, Alex Wissner-Gross and Salim Ismail are joined by Emad Mostaque: Jensen Huang's resignation and Alex's theory that it is really about export controls (RASA and Pax Silica); who could run Nvidia, why nobody fears a CFO, and whether a post-Jensen Nvidia de-risks circular financing; Paul Christiano's warning of AI takeover within three years and the panel's pushback, including "alignment equals capabilities"; Demis Hassabis on closed-loop recursive self-improvement; Anthropic's Claude office apps and connectors; Dario's "license to operate" and the solve-all-disease grand bargain; AI finds a possible Mayan site, rebuilds Babylon and spots a dwarf planet; and listener questions on UBI, Nvidia's investments and Anthropic's internal models.
-
-Listen verdict: SKIM (~2h01m, no mid-roll ads detected). LISTEN: Alex's RASA/Pax Silica theory `00:11:29`-`00:15:26`; circular-financing glass half full/empty `00:29:05`-`00:32:09`; Christiano clip + rebuttals + alignment=capabilities `00:39:31`-`00:52:00`; grand bargain + AI 2027 `00:52:02`-`00:54:13`; familiar-not-alien + Emad on RSI `01:01:44`-`01:08:12`; Dario license to operate + virtual cells `01:22:52`-`01:29:19`. Also good: `00:15:45`-`00:23:42`, `00:33:05`-`00:37:30`, `01:08:15`-`01:12:21`. Skim: `00:05:16`-`00:11:24` (recap + Fox clip), `00:54:13`-`00:57:45`, `01:12:21`-`01:21:44` (Claude office apps), `01:29:58`-`01:41:00` (Planet/Mayan/Babylon/dwarf planet), `01:44:08`-`01:56:10` (AMA). Skip `00:00:00`-`00:05:16`, `01:56:10`-end.</description>
-<itunes:summary>Andrew and Ava brief Moonshots #311, an emergency live episode where Peter Diamandis, Alex Wissner-Gross and Salim Ismail are joined by Emad Mostaque: Jensen Huang's resignation and Alex's theory that it is really about export controls (RASA and Pax Silica); who could run Nvidia, why nobody fears a CFO, and whether a post-Jensen Nvidia de-risks circular financing; Paul Christiano's warning of AI takeover within three years and the panel's pushback, including "alignment equals capabilities"; Demis Hassabis on closed-loop recursive self-improvement; Anthropic's Claude office apps and connectors; Dario's "license to operate" and the solve-all-disease grand bargain; AI finds a possible Mayan site, rebuilds Babylon and spots a dwarf planet; and listener questions on UBI, Nvidia's investments and Anthropic's internal models.
-
-Listen verdict: SKIM (~2h01m, no mid-roll ads detected). LISTEN: Alex's RASA/Pax Silica theory `00:11:29`-`00:15:26`; circular-financing glass half full/empty `00:29:05`-`00:32:09`; Christiano clip + rebuttals + alignment=capabilities `00:39:31`-`00:52:00`; grand bargain + AI 2027 `00:52:02`-`00:54:13`; familiar-not-alien + Emad on RSI `01:01:44`-`01:08:12`; Dario license to operate + virtual cells `01:22:52`-`01:29:19`. Also good: `00:15:45`-`00:23:42`, `00:33:05`-`00:37:30`, `01:08:15`-`01:12:21`. Skim: `00:05:16`-`00:11:24` (recap + Fox clip), `00:54:13`-`00:57:45`, `01:12:21`-`01:21:44` (Claude office apps), `01:29:58`-`01:41:00` (Planet/Mayan/Babylon/dwarf planet), `01:44:08`-`01:56:10` (AMA). Skip `00:00:00`-`00:05:16`, `01:56:10`-end.</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-311.mp3" length="36038828" type="audio/mpeg"/>
-<itunes:duration>37:32</itunes:duration>
 <itunes:author>Atlas Gowda</itunes:author>
 <itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
 <itunes:explicit>false</itunes:explicit>
