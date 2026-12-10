@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 09 Dec 2026 22:22:23 GMT</lastBuildDate>
-<pubDate>Wed, 09 Dec 2026 22:17:53 GMT</pubDate>
+<lastBuildDate>Thu, 10 Dec 2026 16:40:53 GMT</lastBuildDate>
+<pubDate>Thu, 10 Dec 2026 16:36:22 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — Jensen Huang Before the Senate / OpenAI's $45B Spend and Flat Revenue / Encryption and Bitcoin Scare / Cognition vs Higgsfield vs Vinted: Will AI Customers Stay Loyal? / Sequoia's $100B Bar (Conversational)</title>
+<itunes:title>20VC — Jensen Huang Before the Senate / OpenAI's $45B Spend and Flat Revenue / Encryption and Bitcoin Scare / Cognition vs Higgsfield vs Vinted: Will AI Customers Stay Loyal? / Sequoia's $100B Bar (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-jensen-senate</guid>
+<pubDate>Thu, 10 Dec 2026 16:36:22 GMT</pubDate>
+<description>Andrew and Ava brief 20VC with Harry Stebbings, Jason Lemkin and Rory O'Driscoll (the weekly roundup, 81 minutes): Jensen Huang before the Senate and why the Nvidia board's real problem is the surround sound, not just the facts; OpenAI's $45 billion spend, flat run-rate revenue and the CFO growth numbers that cannot both be true; whether model companies end up in a price war; Meta's Muse versus ChatGPT; the encryption and Bitcoin scare, the NSA and recorded data that may become readable; a pretend investment committee on Cognition ($78B), Higgsfield ($15B) and Vinted ($16B) with a sharp argument about retention when agents route around vendors; Salesforce dropping Agentforce ARR; Sequoia's $100 billion gain target and what it means for founders; Snowflake, HubSpot and the reported collapse of Tesla–SpaceX. Listen to 05:07–17:25 (Jensen and the board), 27:44–34:35 (encryption) and 46:00–54:00 (retention fight); extras 17:34–24:33 and 58:40–1:08:30.
+
+Listen verdict: LISTEN 05:07-17:25 (Jensen/board/investigator debate), 27:44-34:35 (encryption explainer; recorded data becomes readable), 46:00-54:00 (Cognition retention fight: agents route around vendors). Good extras 17:34-24:33 (OpenAI revenue math, loyalty) and 58:40-1:08:30 (Sequoia $100B bar and founder advice). Skim Muse 24:36-26:59, Salesforce 54:40-58:40, Snowflake/HubSpot/Tesla-SpaceX 1:09:30-1:18:30. Skip ads 00:00-04:10 and ~1:18:55-end (box-transcript times).
+
+Sticky insights:
+- Jensen's trouble is two-part: a possible real export-control breach, or just 'the process' (even a 10-Q related-party disclosure) plus a bipartisan pile-on that makes fixing compliance harder.
+- OpenAI's CFO growth numbers (150% year over year and 50% quarter over quarter) cannot both be true: about $15B vs $12.5B for Q4 off ~$10B in Q3.
+- Encryption scare: nobody said frontier AI is breaking encryption, but recorded encrypted data could become readable; the NSA is telling labs to check in first.
+- The Cognition debate is really about retention: a renewal at $250M that never grows to $500M because agents route work to whichever tool is better; late-2026 growth deals likely return ~3x, not 10x.
+- Sequoia hunting $100B gains means pass on anything not worth $100B; founders should not assume the next round and should sequence raises.</description>
+<itunes:summary>Andrew and Ava brief 20VC with Harry Stebbings, Jason Lemkin and Rory O'Driscoll (the weekly roundup, 81 minutes): Jensen Huang before the Senate and why the Nvidia board's real problem is the surround sound, not just the facts; OpenAI's $45 billion spend, flat run-rate revenue and the CFO growth numbers that cannot both be true; whether model companies end up in a price war; Meta's Muse versus ChatGPT; the encryption and Bitcoin scare, the NSA and recorded data that may become readable; a pretend investment committee on Cognition ($78B), Higgsfield ($15B) and Vinted ($16B) with a sharp argument about retention when agents route around vendors; Salesforce dropping Agentforce ARR; Sequoia's $100 billion gain target and what it means for founders; Snowflake, HubSpot and the reported collapse of Tesla–SpaceX. Listen to 05:07–17:25 (Jensen and the board), 27:44–34:35 (encryption) and 46:00–54:00 (retention fight); extras 17:34–24:33 and 58:40–1:08:30.
+
+Listen verdict: LISTEN 05:07-17:25 (Jensen/board/investigator debate), 27:44-34:35 (encryption explainer; recorded data becomes readable), 46:00-54:00 (Cognition retention fight: agents route around vendors). Good extras 17:34-24:33 (OpenAI revenue math, loyalty) and 58:40-1:08:30 (Sequoia $100B bar and founder advice). Skim Muse 24:36-26:59, Salesforce 54:40-58:40, Snowflake/HubSpot/Tesla-SpaceX 1:09:30-1:18:30. Skip ads 00:00-04:10 and ~1:18:55-end (box-transcript times).
+
+Sticky insights:
+- Jensen's trouble is two-part: a possible real export-control breach, or just 'the process' (even a 10-Q related-party disclosure) plus a bipartisan pile-on that makes fixing compliance harder.
+- OpenAI's CFO growth numbers (150% year over year and 50% quarter over quarter) cannot both be true: about $15B vs $12.5B for Q4 off ~$10B in Q3.
+- Encryption scare: nobody said frontier AI is breaking encryption, but recorded encrypted data could become readable; the NSA is telling labs to check in first.
+- The Cognition debate is really about retention: a renewal at $250M that never grows to $500M because agents route work to whichever tool is better; late-2026 growth deals likely return ~3x, not 10x.
+- Sequoia hunting $100B gains means pass on anything not worth $100B; founders should not assume the next round and should sequence raises.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-jensen-senate.mp3" length="23885996" type="audio/mpeg"/>
+<itunes:duration>24:53</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots EP #320 — Why Elon Musk's Tesla–SpaceX Merger Collapsed / Is OpenAI's Revenue Stalling? / Auditor Agents Catch AI Fabricating Records / AI Cyberattacks on Four Continents / The AI That Won by Making Zero Sales / Lexfina Debugs US Law (Conversation)</title>
 <itunes:title>Moonshots EP #320 — Why Elon Musk's Tesla–SpaceX Merger Collapsed / Is OpenAI's Revenue Stalling? / Auditor Agents Catch AI Fabricating Records / AI Cyberattacks on Four Continents / The AI That Won by Making Zero Sales / Lexfina Debugs US Law (Conversation)</itunes:title>
