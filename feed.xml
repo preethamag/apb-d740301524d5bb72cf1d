@@ -7,7 +7,7 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Fri, 11 Dec 2026 22:36:37 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:37:03 GMT</lastBuildDate>
 <pubDate>Fri, 11 Dec 2026 22:34:56 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
@@ -1005,24 +1005,6 @@ Listen verdict: SKIM (39:46; ~37 min content; solo talk with no guest). LISTEN i
 Listen verdict: SKIM (39:46; ~37 min content; solo talk with no guest). LISTEN if you run any AI product with sign-ups: six abuse patterns incl. the 24/7 MCP worker `00:05:25`–`00:11:24`; bots that watch the bots (Jev classifier, hourly agent, support-desk attack vector) `00:30:25`–`00:35:30`; takeaways `00:35:30`–`00:38:00`. Skim: abuser types `00:11:24`–`00:13:45`; business controls `00:15:00`–`00:20:20`; technical defenses `00:20:53`–`00:30:25` (useful checklist if you build). Skip ads `00:00:54`–`00:02:05`, `00:20:20`–`00:20:53`, outro `00:39:18`–end.</itunes:summary>
 <enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-token-fraud.mp3" length="11866796" type="audio/mpeg"/>
 <itunes:duration>12:22</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>20VC — Jev's Creator Diogo Almeida on Reliability as AI's Bottleneck / Why Data Beats Compute / Why OpenAI Won't Copy Jev / Owning Your Intelligence Is a Horseless Carriage / Open Source vs China / The Bubble and the $750M Round (Conversational)</title>
-<itunes:title>20VC — Jev's Creator Diogo Almeida on Reliability as AI's Bottleneck / Why Data Beats Compute / Why OpenAI Won't Copy Jev / Owning Your Intelligence Is a Horseless Carriage / Open Source vs China / The Bubble and the $750M Round (Conversational)</itunes:title>
-<guid isPermaLink="false">20vc-diogo-almeida</guid>
-<pubDate>Mon, 16 Nov 2026 16:06:29 GMT</pubDate>
-<description>Andrew and Ava brief 20VC's conversation between Harry Stebbings and Diogo Almeida, co-founder and CEO of TypeSafe AI, the company behind Jev, the decision model that lets software make calls on its own and say how confident it is: why reliability, not raw smarts, is the bottleneck to automation ("Einstein 95% of the time, Mr. Bean the other 5%"); his "bitterest lesson" that the right task and data matter more than compute; why he says OpenAI won't simply copy Jev and how optimizing for monthly users produced sycophancy; owning your own intelligence as the horseless carriage of AI; who misleads most on benchmarks; whether American open models catch China; why he calls AI a bubble and still expects a mega Jevons paradox; and the $750M round with no deck. Listen from 5:55 to 10:25 for reliability and 49:40 to 54:25 for the bubble and the Jevons math.
-
-Listen verdict: SKIM-PLUS / LISTEN to key stretches (~73.7 min with ads; ~66 min content). LISTEN: reliability, Einstein vs Mr. Bean, bitterest lesson `00:05:55`–`00:10:25`; why OpenAI won't copy + sycophancy from optimizing MAU `00:22:00`–`00:24:45`; owning intelligence as a horseless carriage `00:32:22`–`00:37:54`; bubble + Jevons mechanics + "all tied at roughly 0%" `00:49:40`–`00:54:25`. Good: right task &gt; data `00:12:05`–`00:14:50`; who misleads on benchmarks + open source vs China `00:42:23`–`00:48:45`; why not hire from OpenAI `01:07:04`–`01:08:24`. Skim: data vendors/neolabs `00:15:11`–`00:18:53`; round/investors/hiring `00:56:09`–`01:05:44`. Skip ads `00:01:34`–`00:04:30`, `01:10:44`–end.</description>
-<itunes:summary>Andrew and Ava brief 20VC's conversation between Harry Stebbings and Diogo Almeida, co-founder and CEO of TypeSafe AI, the company behind Jev, the decision model that lets software make calls on its own and say how confident it is: why reliability, not raw smarts, is the bottleneck to automation ("Einstein 95% of the time, Mr. Bean the other 5%"); his "bitterest lesson" that the right task and data matter more than compute; why he says OpenAI won't simply copy Jev and how optimizing for monthly users produced sycophancy; owning your own intelligence as the horseless carriage of AI; who misleads most on benchmarks; whether American open models catch China; why he calls AI a bubble and still expects a mega Jevons paradox; and the $750M round with no deck. Listen from 5:55 to 10:25 for reliability and 49:40 to 54:25 for the bubble and the Jevons math.
-
-Listen verdict: SKIM-PLUS / LISTEN to key stretches (~73.7 min with ads; ~66 min content). LISTEN: reliability, Einstein vs Mr. Bean, bitterest lesson `00:05:55`–`00:10:25`; why OpenAI won't copy + sycophancy from optimizing MAU `00:22:00`–`00:24:45`; owning intelligence as a horseless carriage `00:32:22`–`00:37:54`; bubble + Jevons mechanics + "all tied at roughly 0%" `00:49:40`–`00:54:25`. Good: right task &gt; data `00:12:05`–`00:14:50`; who misleads on benchmarks + open source vs China `00:42:23`–`00:48:45`; why not hire from OpenAI `01:07:04`–`01:08:24`. Skim: data vendors/neolabs `00:15:11`–`00:18:53`; round/investors/hiring `00:56:09`–`01:05:44`. Skip ads `00:01:34`–`00:04:30`, `01:10:44`–end.</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-diogo-almeida.mp3" length="21030572" type="audio/mpeg"/>
-<itunes:duration>21:54</itunes:duration>
 <itunes:author>Atlas Gowda</itunes:author>
 <itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
 <itunes:explicit>false</itunes:explicit>
