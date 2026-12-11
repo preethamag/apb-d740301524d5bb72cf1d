@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Fri, 11 Dec 2026 22:37:03 GMT</lastBuildDate>
-<pubDate>Fri, 11 Dec 2026 22:34:56 GMT</pubDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:43:46 GMT</lastBuildDate>
+<pubDate>Fri, 11 Dec 2026 22:41:30 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,20 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Moonshots EP #321 — The Year of Dario Amodei / Cheap Chinese Models vs US Dollars / CIA Briefs the AI Labs / Mustafa's Containment vs Merging with AI / Meta's Universal Brain Model / 30 Million Queries per Shower / Claude Finds a Dwarf Planet (Conversation)</title>
+<itunes:title>Moonshots EP #321 — The Year of Dario Amodei / Cheap Chinese Models vs US Dollars / CIA Briefs the AI Labs / Mustafa's Containment vs Merging with AI / Meta's Universal Brain Model / 30 Million Queries per Shower / Claude Finds a Dwarf Planet (Conversation)</itunes:title>
+<guid isPermaLink="false">moonshots-321</guid>
+<pubDate>Fri, 11 Dec 2026 22:41:30 GMT</pubDate>
+<description>Andrew and Ava brief Moonshots EP #321 with Peter Diamandis, Salim Ismail, Dave Blundin and Alex Wissner-Gross: TIME names Dario Amodei Person of the Year, and Alex calls his safety stance anti-competitive toward open-weight models; Dario keeps the merge-all-labs idea on the table; Chinese open models now carry most OpenRouter tokens while US closed models take 75% of the dollars; the CIA shares intel with US AI labs; Mustafa Suleyman's containment argument vs Alex's optional merge with superintelligence; Meta's Universal Brain Model and three levels of mind uploading; OpenAI's per-query water and energy numbers (30 million queries per shower); and Claude finding a dwarf-planet candidate in five hours. Listen to 00:00–14:00 and 21:00–29:00.</description>
+<itunes:summary>Andrew and Ava brief Moonshots EP #321 with Peter Diamandis, Salim Ismail, Dave Blundin and Alex Wissner-Gross: TIME names Dario Amodei Person of the Year, and Alex calls his safety stance anti-competitive toward open-weight models; Dario keeps the merge-all-labs idea on the table; Chinese open models now carry most OpenRouter tokens while US closed models take 75% of the dollars; the CIA shares intel with US AI labs; Mustafa Suleyman's containment argument vs Alex's optional merge with superintelligence; Meta's Universal Brain Model and three levels of mind uploading; OpenAI's per-query water and energy numbers (30 million queries per shower); and Claude finding a dwarf-planet candidate in five hours. Listen to 00:00–14:00 and 21:00–29:00.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-321.mp3" length="18286892" type="audio/mpeg"/>
+<itunes:duration>19:03</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>How I AI — Claire Vo (solo): GPT-6.3 Astra and Codex Persistent Mode — a 12-Hour, 70-Subagent Cleanup, "Great Engineer, Terrible PM," and Painterly Blender Animations (Conversational)</title>
 <itunes:title>How I AI — Claire Vo (solo): GPT-6.3 Astra and Codex Persistent Mode — a 12-Hour, 70-Subagent Cleanup, "Great Engineer, Terrible PM," and Painterly Blender Animations (Conversational)</itunes:title>
