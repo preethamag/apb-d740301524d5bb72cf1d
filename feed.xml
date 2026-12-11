@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Thu, 10 Dec 2026 16:41:21 GMT</lastBuildDate>
-<pubDate>Thu, 10 Dec 2026 16:36:22 GMT</pubDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:36:37 GMT</lastBuildDate>
+<pubDate>Fri, 11 Dec 2026 22:34:56 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — Claire Vo (solo): GPT-6.3 Astra and Codex Persistent Mode — a 12-Hour, 70-Subagent Cleanup, "Great Engineer, Terrible PM," and Painterly Blender Animations (Conversational)</title>
+<itunes:title>How I AI — Claire Vo (solo): GPT-6.3 Astra and Codex Persistent Mode — a 12-Hour, 70-Subagent Cleanup, "Great Engineer, Terrible PM," and Painterly Blender Animations (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-gpt63-astra</guid>
+<pubDate>Fri, 11 Dec 2026 22:34:56 GMT</pubDate>
+<description>Andrew and Ava brief How I AI: Claire Vo's solo review of OpenAI's GPT-6.3 Astra and Codex Persistent Mode, based on about 72 hours of early-access use. Why she went back to Codex after disliking 6.2; the 12-hour, 70-subagent overnight cleanup that removed roughly a quarter million lines of code across three repos; "great engineer, terrible PM" tunnel vision; computer-use QA; when to leave Persistent Mode on or off; and the painterly Blender animations she built. Her impressions are early and one person's; the benchmark comparison is a later episode. Listen to 06:30–13:50 and 16:30–18:10.
+
+Listen verdict: LISTEN 06:30-13:50 (12-hour overnight cleanup, nine PRs, tunnel vision) and 16:30-18:10 (computer-use QA). Good 04:39-06:30, 13:50-16:30, 30:38-32:25. Skim 00:00-01:10, 19:28-29:09 (creative demos), 29:09-30:38, 32:26-33:49. Skip ads 01:12-02:22, 18:17-19:26, 33:49-end (box-transcript times).
+
+Sticky insights:
+- Persistent Mode keeps a Codex thread working for hours; Claire says it fixed 6.2's habit of giving up. Same price as 6.2; OpenAI says it is more token efficient (their claim).
+- A 12-hour, 70-subagent overnight run cleaned up one big repo (about 117k lines removed, 64k added; almost 250k removed across three repos), made reviewable by heavy tests, an adversarial review by Gemini Neon, and nine pull requests.
+- Great engineer, terrible product manager: tunnel vision and loss of context; token efficiency sometimes cost complete thinking.
+- Computer use plus Persistent Mode did QA on a preview of a 75k-line removal and found a couple of bugs before it said ready.
+- Creative work in code (Blender, a waltz benchmark that took ~72 hours of prompting, saved as a reusable skill); defaults show 'slop tells' like lighthouses and octopuses.</description>
+<itunes:summary>Andrew and Ava brief How I AI: Claire Vo's solo review of OpenAI's GPT-6.3 Astra and Codex Persistent Mode, based on about 72 hours of early-access use. Why she went back to Codex after disliking 6.2; the 12-hour, 70-subagent overnight cleanup that removed roughly a quarter million lines of code across three repos; "great engineer, terrible PM" tunnel vision; computer-use QA; when to leave Persistent Mode on or off; and the painterly Blender animations she built. Her impressions are early and one person's; the benchmark comparison is a later episode. Listen to 06:30–13:50 and 16:30–18:10.
+
+Listen verdict: LISTEN 06:30-13:50 (12-hour overnight cleanup, nine PRs, tunnel vision) and 16:30-18:10 (computer-use QA). Good 04:39-06:30, 13:50-16:30, 30:38-32:25. Skim 00:00-01:10, 19:28-29:09 (creative demos), 29:09-30:38, 32:26-33:49. Skip ads 01:12-02:22, 18:17-19:26, 33:49-end (box-transcript times).
+
+Sticky insights:
+- Persistent Mode keeps a Codex thread working for hours; Claire says it fixed 6.2's habit of giving up. Same price as 6.2; OpenAI says it is more token efficient (their claim).
+- A 12-hour, 70-subagent overnight run cleaned up one big repo (about 117k lines removed, 64k added; almost 250k removed across three repos), made reviewable by heavy tests, an adversarial review by Gemini Neon, and nine pull requests.
+- Great engineer, terrible product manager: tunnel vision and loss of context; token efficiency sometimes cost complete thinking.
+- Computer use plus Persistent Mode did QA on a preview of a 75k-line removal and found a couple of bugs before it said ready.
+- Creative work in code (Blender, a waltz benchmark that took ~72 hours of prompting, saved as a reusable skill); defaults show 'slop tells' like lighthouses and octopuses.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-gpt63-astra.mp3" length="9597356" type="audio/mpeg"/>
+<itunes:duration>10:00</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — Jensen Huang Before the Senate / OpenAI's $45B Spend and Flat Revenue / Encryption and Bitcoin Scare / Cognition vs Higgsfield vs Vinted: Will AI Customers Stay Loyal? / Sequoia's $100B Bar (Conversational)</title>
 <itunes:title>20VC — Jensen Huang Before the Senate / OpenAI's $45B Spend and Flat Revenue / Encryption and Bitcoin Scare / Cognition vs Higgsfield vs Vinted: Will AI Customers Stay Loyal? / Sequoia's $100B Bar (Conversational)</itunes:title>
