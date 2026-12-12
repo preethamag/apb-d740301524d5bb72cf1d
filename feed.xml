@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 12 Dec 2026 04:02:30 GMT</lastBuildDate>
-<pubDate>Sat, 12 Dec 2026 04:00:33 GMT</pubDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:06:22 GMT</lastBuildDate>
+<pubDate>Sat, 12 Dec 2026 16:04:35 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — Marcello Gallo (CRO, Factory): $100M ARR in ~11 Months, Uncapped Commission Tied to Consumption, One to Five Accounts per Rep, the Second Question Reps Fear, "Why Not 50?" on Discounts, and Replacing Clari in 35 Minutes (Conversational)</title>
+<itunes:title>20VC — Marcello Gallo (CRO, Factory): $100M ARR in ~11 Months, Uncapped Commission Tied to Consumption, One to Five Accounts per Rep, the Second Question Reps Fear, "Why Not 50?" on Discounts, and Replacing Clari in 35 Minutes (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-factory-marcello-gallo</guid>
+<pubDate>Sat, 12 Dec 2026 16:04:35 GMT</pubDate>
+<description>Andrew and Ava brief 20VC with Harry Stebbings and Marcello Gallo, CRO of Factory, which reached $100M ARR in about 11 months selling AI coding agents: the Chris Degnan–Cognition fallout; why he wants uncapped commission and pay tied to consumption, with quotas up 30–40%; one to five accounts per enterprise rep and $3–5M lands grown by deployment curves; the second question reps are scared to ask; weighted pipeline forecasting within 2% and "why not 50?" on discounts; and replacing Clari in 35 minutes with Factory's Droid. Listen to 10:00–14:00 and 22:00–30:00.
+
+Listen verdict: LISTEN 09:00-14:00 (uncapped commission, pay tied to consumption, order takers) and 22:00-30:00 (the second question, 1-5 accounts, deployment curves, Athens deal). Good 33:00-39:00 (weighted pipeline, 'why not 50?'), 44:00-46:00 (Clari replaced with Droid), 48:00-50:00 (most-proud-deal interview question). Skim 04:20-09:00 (Degnan drama), 14:00-22:00, 39:00-44:00, 46:00-48:00, 50:00-58:40. Skip ads 00:00-04:20 (after a 1-min cold open) and 58:40-end (box-copy times).
+
+Sticky insights:
+- Factory hit $100M ARR in about 11 months (show notes); Marcello will raise quotas 30-40% next year and tie part of variable pay to consumption, since paying only on the land is 'a mistake' in a consumption business.
+- Uncapped commission: he would pay accelerators even on a $1B deal; against guaranteed pay (Harry: Anthropic reportedly pays some reps $1.2M).
+- Enterprise reps own 1-5 accounts (mid-market 100-150); lands are $3-5M, grown by deployment curves agreed at the proof-of-concept readout.
+- Forecast weighted by stage, activity and time in quarter; mid-market within +/-2% at quarter start (his claim); 'raw pipeline is bullshit'; 'pipeline builds courage'.
+- Built a Clari replacement in ~35 minutes with Droid (Clari ~$200-250k/yr); ops team of 3 instead of '15 analysts'.</description>
+<itunes:summary>Andrew and Ava brief 20VC with Harry Stebbings and Marcello Gallo, CRO of Factory, which reached $100M ARR in about 11 months selling AI coding agents: the Chris Degnan–Cognition fallout; why he wants uncapped commission and pay tied to consumption, with quotas up 30–40%; one to five accounts per enterprise rep and $3–5M lands grown by deployment curves; the second question reps are scared to ask; weighted pipeline forecasting within 2% and "why not 50?" on discounts; and replacing Clari in 35 minutes with Factory's Droid. Listen to 10:00–14:00 and 22:00–30:00.
+
+Listen verdict: LISTEN 09:00-14:00 (uncapped commission, pay tied to consumption, order takers) and 22:00-30:00 (the second question, 1-5 accounts, deployment curves, Athens deal). Good 33:00-39:00 (weighted pipeline, 'why not 50?'), 44:00-46:00 (Clari replaced with Droid), 48:00-50:00 (most-proud-deal interview question). Skim 04:20-09:00 (Degnan drama), 14:00-22:00, 39:00-44:00, 46:00-48:00, 50:00-58:40. Skip ads 00:00-04:20 (after a 1-min cold open) and 58:40-end (box-copy times).
+
+Sticky insights:
+- Factory hit $100M ARR in about 11 months (show notes); Marcello will raise quotas 30-40% next year and tie part of variable pay to consumption, since paying only on the land is 'a mistake' in a consumption business.
+- Uncapped commission: he would pay accelerators even on a $1B deal; against guaranteed pay (Harry: Anthropic reportedly pays some reps $1.2M).
+- Enterprise reps own 1-5 accounts (mid-market 100-150); lands are $3-5M, grown by deployment curves agreed at the proof-of-concept readout.
+- Forecast weighted by stage, activity and time in quarter; mid-market within +/-2% at quarter start (his claim); 'raw pipeline is bullshit'; 'pipeline builds courage'.
+- Built a Clari replacement in ~35 minutes with Droid (Clari ~$200-250k/yr); ops team of 3 instead of '15 analysts'.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-factory-marcello-gallo.mp3" length="14359724" type="audio/mpeg"/>
+<itunes:duration>14:57</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — Alex Kantrowitz &amp; Ranjan Roy: AI Buildout in Trouble? Nscale's Paused $45B Anthropic Data Center, Soaring CoreWeave and Oracle Default Swaps, the Brockman "Leader in Waiting" Story, and Dario Unleashed (Conversational)</title>
 <itunes:title>Big Technology — Alex Kantrowitz &amp; Ranjan Roy: AI Buildout in Trouble? Nscale's Paused $45B Anthropic Data Center, Soaring CoreWeave and Oracle Default Swaps, the Brockman "Leader in Waiting" Story, and Dario Unleashed (Conversational)</itunes:title>
