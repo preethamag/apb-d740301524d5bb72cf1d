@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Fri, 11 Dec 2026 22:43:46 GMT</lastBuildDate>
-<pubDate>Fri, 11 Dec 2026 22:41:30 GMT</pubDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:02:05 GMT</lastBuildDate>
+<pubDate>Sat, 12 Dec 2026 04:00:33 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — Alex Kantrowitz &amp; Ranjan Roy: AI Buildout in Trouble? Nscale's Paused $45B Anthropic Data Center, Soaring CoreWeave and Oracle Default Swaps, the Brockman "Leader in Waiting" Story, and Dario Unleashed (Conversational)</title>
+<itunes:title>Big Technology — Alex Kantrowitz &amp; Ranjan Roy: AI Buildout in Trouble? Nscale's Paused $45B Anthropic Data Center, Soaring CoreWeave and Oracle Default Swaps, the Brockman "Leader in Waiting" Story, and Dario Unleashed (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-ai-buildout-altman-dario</guid>
+<pubDate>Sat, 12 Dec 2026 04:00:33 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology's Friday episode with Alex Kantrowitz and Ranjan Roy: Nscale's paused $45 billion West Virginia data center for Anthropic and Nvidia's reluctance to backstop neocloud debt; a Fed hike, Ohio data center bans and soaring Oracle and CoreWeave credit default swaps; Bloomberg's 40% cut to neocloud spending through 2030 and why Amazon, Google and Microsoft may win; Nvidia's new end-user disclosure rules and the China chips debate; the FT's Greg Brockman "leader in waiting" story; and Dario Amodei as TIME Person of the Year taking aim at China, Jensen Huang and Mark Zuckerberg. Listen to 02:00–11:00 and 15:00–21:00.
+
+Listen verdict: LISTEN 02:00-11:00 (Nscale pause, Nvidia backstop, Alex's four-pressure cascade, Garman) and 15:00-21:30 (Oracle/CoreWeave credit default swaps, contagion, Bloomberg 40% cut). Good 50:00-58:00 (Dario vs Jensen/Zuckerberg), 23:00-29:00 (Nvidia end-user rule, China chips). Skim 11:00-15:00, 21:30-23:00, 29:00-35:10, 42:00-50:00 (Brockman story). Skip 35:10-38:10 (show philosophy), ads 00:00-01:10, 38:10-42:00, 59:17-end (box-copy times).
+
+Sticky insights:
+- Nscale's West Virginia data center for Anthropic ($45B committed to Nvidia chips via Nscale) is paused for financing; WSJ implies Nvidia is reluctant to backstop neocloud loans.
+- Alex's cascade: hard fundraising, Jensen fallout, a Fed hike from 4% to 4.25% with two more expected in 2027 (CNBC), and 10 Ohio jurisdictions voting to restrict data centers; Amazon, Google and Microsoft gain.
+- Credit default swaps: Oracle 5-year 150 to 375 bps; CoreWeave 400 to 1,400 bps (Ranjan).
+- Bloomberg: neocloud spending 2027-2030 now ~$754B vs a $1.27T forecast (~40% less); Ranjan: less growth, not less compute.
+- Dario on Jensen and Zuckerberg: they don't understand these systems; Ranjan sees no courage in Dario's China criticism since Anthropic has no China business.</description>
+<itunes:summary>Andrew and Ava brief Big Technology's Friday episode with Alex Kantrowitz and Ranjan Roy: Nscale's paused $45 billion West Virginia data center for Anthropic and Nvidia's reluctance to backstop neocloud debt; a Fed hike, Ohio data center bans and soaring Oracle and CoreWeave credit default swaps; Bloomberg's 40% cut to neocloud spending through 2030 and why Amazon, Google and Microsoft may win; Nvidia's new end-user disclosure rules and the China chips debate; the FT's Greg Brockman "leader in waiting" story; and Dario Amodei as TIME Person of the Year taking aim at China, Jensen Huang and Mark Zuckerberg. Listen to 02:00–11:00 and 15:00–21:00.
+
+Listen verdict: LISTEN 02:00-11:00 (Nscale pause, Nvidia backstop, Alex's four-pressure cascade, Garman) and 15:00-21:30 (Oracle/CoreWeave credit default swaps, contagion, Bloomberg 40% cut). Good 50:00-58:00 (Dario vs Jensen/Zuckerberg), 23:00-29:00 (Nvidia end-user rule, China chips). Skim 11:00-15:00, 21:30-23:00, 29:00-35:10, 42:00-50:00 (Brockman story). Skip 35:10-38:10 (show philosophy), ads 00:00-01:10, 38:10-42:00, 59:17-end (box-copy times).
+
+Sticky insights:
+- Nscale's West Virginia data center for Anthropic ($45B committed to Nvidia chips via Nscale) is paused for financing; WSJ implies Nvidia is reluctant to backstop neocloud loans.
+- Alex's cascade: hard fundraising, Jensen fallout, a Fed hike from 4% to 4.25% with two more expected in 2027 (CNBC), and 10 Ohio jurisdictions voting to restrict data centers; Amazon, Google and Microsoft gain.
+- Credit default swaps: Oracle 5-year 150 to 375 bps; CoreWeave 400 to 1,400 bps (Ranjan).
+- Bloomberg: neocloud spending 2027-2030 now ~$754B vs a $1.27T forecast (~40% less); Ranjan: less growth, not less compute.
+- Dario on Jensen and Zuckerberg: they don't understand these systems; Ranjan sees no courage in Dario's China criticism since Anthropic has no China business.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-ai-buildout-altman-dario.mp3" length="15153068" type="audio/mpeg"/>
+<itunes:duration>15:47</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots EP #321 — The Year of Dario Amodei / Cheap Chinese Models vs US Dollars / CIA Briefs the AI Labs / Mustafa's Containment vs Merging with AI / Meta's Universal Brain Model / 30 Million Queries per Shower / Claude Finds a Dwarf Planet (Conversation)</title>
 <itunes:title>Moonshots EP #321 — The Year of Dario Amodei / Cheap Chinese Models vs US Dollars / CIA Briefs the AI Labs / Mustafa's Containment vs Merging with AI / Meta's Universal Brain Model / 30 Million Queries per Shower / Claude Finds a Dwarf Planet (Conversation)</itunes:title>
