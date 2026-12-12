@@ -7,7 +7,7 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 12 Dec 2026 04:02:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:02:30 GMT</lastBuildDate>
 <pubDate>Sat, 12 Dec 2026 04:00:33 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
@@ -1015,42 +1015,6 @@ Listen verdict: SKIM (~22 min content; heavy overlap with his 20VC interview on 
 Listen verdict: SKIM (~22 min content; heavy overlap with his 20VC interview on Oct 12). LISTEN `00:10:20`-`00:15:13` (four modes of human+agent work; teamwork graph learning from agent sessions) and `00:20:17`-`00:22:45` (headless is brainless; Jev dynamic UI). Good: `00:03:05`-`00:06:17` (jobs, bank branches) and `00:15:13`-`00:17:38` (models vs harness, model blending). Skim `00:01:00`-`00:03:05`, `00:06:17`-`00:10:20`, `00:17:38`-`00:20:17`. Skip ads `00:00:00`-`00:01:00`, `00:22:58`-end.</itunes:summary>
 <enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-cannon-brookes.mp3" length="10450604" type="audio/mpeg"/>
 <itunes:duration>10:53</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>Moonshots — Figure AI's Brett Adcock on Helix 3 'Baby AGI' / The First Humanoid Scaling Laws / The World Ran Out of Compute / Figure 4's Hands / China vs Tesla / Robots, Not Meat Puppets / Hark and the OpenAI Breakup (Conversational)</title>
-<itunes:title>Moonshots — Figure AI's Brett Adcock on Helix 3 'Baby AGI' / The First Humanoid Scaling Laws / The World Ran Out of Compute / Figure 4's Hands / China vs Tesla / Robots, Not Meat Puppets / Hark and the OpenAI Breakup (Conversational)</itunes:title>
-<guid isPermaLink="false">moonshots-figure-adcock</guid>
-<pubDate>Mon, 16 Nov 2026 19:11:02 GMT</pubDate>
-<description>Andrew and Ava brief Moonshots' visit to Figure AI, where Peter Diamandis and Dave Blundin sit down with founder and CEO Brett Adcock: why Figure won't ship a home robot until it works with no remote operator, the Helix 3 "baby AGI" they saw in Figure's secret Black Box lab, the K-cup demo and the $500M Post-it, the first data scaling laws for humanoid robots, why all inference runs on the robot, the 100,000-GPU deal and his claim that "the world ran out of compute" in September 2026, Figure 4 and its near-human hands at a $300 to $500 a month lease, lights-out manufacturing at BotQ, why he says robots, not "meat puppets," should do the physical work for superintelligent AI, his take on China, Tesla and Unitree, and Hark's growth, the OpenAI breakup and why he thinks the iPhone goes away. Listen from 10:26 to 15:32 for the K-cup story and 1:15:08 to 1:18:15 for the meat puppets argument.
-
-Listen verdict: SKIM-PLUS (~2h13m; ~2h05m content). LISTEN `00:03:13`–`00:09:21` (home timeline, Helix 3 'two-year-old in an adult body'); `00:10:26`–`00:15:32` (four chapters, K-cup + $500M Post-it); `00:29:18`–`00:31:24` (humanoid data scaling laws, Black Box); `01:15:08`–`01:18:15` (robots not 'meat puppets'); `01:42:04`–`01:47:11` ('the world ran out of compute'); `01:58:53`–`02:02:04` (OpenAI 'we fired them', iPhone going away). Good: `00:19:46`–`00:24:03`, `00:31:24`–`00:40:47`, `01:00:39`–`01:05:49`, `01:20:19`–`01:24:23`, `01:27:32`–`01:31:46`, `01:47:11`–`01:52:30`. Skim: `00:40:47`–`00:57:32`, `01:24:23`–`01:27:32`, `01:33:49`–`01:42:04`, `02:03:05`–`02:11:31`. Skip `00:00:00`–`00:01:14`, ads (`00:57:50`–`00:58:55`, `01:31:50`–`01:33:50`), `02:11:31`–end.</description>
-<itunes:summary>Andrew and Ava brief Moonshots' visit to Figure AI, where Peter Diamandis and Dave Blundin sit down with founder and CEO Brett Adcock: why Figure won't ship a home robot until it works with no remote operator, the Helix 3 "baby AGI" they saw in Figure's secret Black Box lab, the K-cup demo and the $500M Post-it, the first data scaling laws for humanoid robots, why all inference runs on the robot, the 100,000-GPU deal and his claim that "the world ran out of compute" in September 2026, Figure 4 and its near-human hands at a $300 to $500 a month lease, lights-out manufacturing at BotQ, why he says robots, not "meat puppets," should do the physical work for superintelligent AI, his take on China, Tesla and Unitree, and Hark's growth, the OpenAI breakup and why he thinks the iPhone goes away. Listen from 10:26 to 15:32 for the K-cup story and 1:15:08 to 1:18:15 for the meat puppets argument.
-
-Listen verdict: SKIM-PLUS (~2h13m; ~2h05m content). LISTEN `00:03:13`–`00:09:21` (home timeline, Helix 3 'two-year-old in an adult body'); `00:10:26`–`00:15:32` (four chapters, K-cup + $500M Post-it); `00:29:18`–`00:31:24` (humanoid data scaling laws, Black Box); `01:15:08`–`01:18:15` (robots not 'meat puppets'); `01:42:04`–`01:47:11` ('the world ran out of compute'); `01:58:53`–`02:02:04` (OpenAI 'we fired them', iPhone going away). Good: `00:19:46`–`00:24:03`, `00:31:24`–`00:40:47`, `01:00:39`–`01:05:49`, `01:20:19`–`01:24:23`, `01:27:32`–`01:31:46`, `01:47:11`–`01:52:30`. Skim: `00:40:47`–`00:57:32`, `01:24:23`–`01:27:32`, `01:33:49`–`01:42:04`, `02:03:05`–`02:11:31`. Skip `00:00:00`–`00:01:14`, ads (`00:57:50`–`00:58:55`, `01:31:50`–`01:33:50`), `02:11:31`–end.</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-figure-adcock.mp3" length="35594924" type="audio/mpeg"/>
-<itunes:duration>37:05</itunes:duration>
-<itunes:author>Atlas Gowda</itunes:author>
-<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-<itunes:episodeType>full</itunes:episodeType>
-</item>
-<item>
-<title>How I AI — Claire Vo on Token Fraud: Six Abuse Patterns / Why Free Trials Are Over / AI Gateways, Radar &amp; Bot ID / A Jev Fraud Classifier / If You Sell AI, You Sell Compute (Conversational)</title>
-<itunes:title>How I AI — Claire Vo on Token Fraud: Six Abuse Patterns / Why Free Trials Are Over / AI Gateways, Radar &amp; Bot ID / A Jev Fraud Classifier / If You Sell AI, You Sell Compute (Conversational)</itunes:title>
-<guid isPermaLink="false">how-i-ai-token-fraud</guid>
-<pubDate>Mon, 16 Nov 2026 16:13:28 GMT</pubDate>
-<description>Andrew and Ava brief Claire Vo's solo How I AI episode on token fraud, the people who aren't real customers using an AI product to burn its paid model calls, which she says cost her bootstrapped ChatPRD tens of thousands of dollars this past year: the six abuse patterns (trial farming, promo-code resale, bad cards, relays, a "monster" custom MCP running as a 24/7 worker, model probing); who the abusers are, from a Roblox and Fortnite map studio to sympathetic users in high-cost countries; why she killed free trials; the business and technical controls (AI gateway, hourly spend alerts, Stripe Radar, Bot ID, firewall, auth bot protection); the four AI loops that watch the bots, including a Jev fraud classifier and why your AI support desk is an attack vector; and her rule, if you sell AI, you sell compute. Listen from 5:25 to 11:24 and 30:25 to 38:00.
-
-Listen verdict: SKIM (39:46; ~37 min content; solo talk with no guest). LISTEN if you run any AI product with sign-ups: six abuse patterns incl. the 24/7 MCP worker `00:05:25`–`00:11:24`; bots that watch the bots (Jev classifier, hourly agent, support-desk attack vector) `00:30:25`–`00:35:30`; takeaways `00:35:30`–`00:38:00`. Skim: abuser types `00:11:24`–`00:13:45`; business controls `00:15:00`–`00:20:20`; technical defenses `00:20:53`–`00:30:25` (useful checklist if you build). Skip ads `00:00:54`–`00:02:05`, `00:20:20`–`00:20:53`, outro `00:39:18`–end.</description>
-<itunes:summary>Andrew and Ava brief Claire Vo's solo How I AI episode on token fraud, the people who aren't real customers using an AI product to burn its paid model calls, which she says cost her bootstrapped ChatPRD tens of thousands of dollars this past year: the six abuse patterns (trial farming, promo-code resale, bad cards, relays, a "monster" custom MCP running as a 24/7 worker, model probing); who the abusers are, from a Roblox and Fortnite map studio to sympathetic users in high-cost countries; why she killed free trials; the business and technical controls (AI gateway, hourly spend alerts, Stripe Radar, Bot ID, firewall, auth bot protection); the four AI loops that watch the bots, including a Jev fraud classifier and why your AI support desk is an attack vector; and her rule, if you sell AI, you sell compute. Listen from 5:25 to 11:24 and 30:25 to 38:00.
-
-Listen verdict: SKIM (39:46; ~37 min content; solo talk with no guest). LISTEN if you run any AI product with sign-ups: six abuse patterns incl. the 24/7 MCP worker `00:05:25`–`00:11:24`; bots that watch the bots (Jev classifier, hourly agent, support-desk attack vector) `00:30:25`–`00:35:30`; takeaways `00:35:30`–`00:38:00`. Skim: abuser types `00:11:24`–`00:13:45`; business controls `00:15:00`–`00:20:20`; technical defenses `00:20:53`–`00:30:25` (useful checklist if you build). Skip ads `00:00:54`–`00:02:05`, `00:20:20`–`00:20:53`, outro `00:39:18`–end.</itunes:summary>
-<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-token-fraud.mp3" length="11866796" type="audio/mpeg"/>
-<itunes:duration>12:22</itunes:duration>
 <itunes:author>Atlas Gowda</itunes:author>
 <itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
 <itunes:explicit>false</itunes:explicit>
