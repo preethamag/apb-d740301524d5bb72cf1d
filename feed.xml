@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 12 Dec 2026 16:06:22 GMT</lastBuildDate>
-<pubDate>Sat, 12 Dec 2026 16:04:35 GMT</pubDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:11:35 GMT</lastBuildDate>
+<pubDate>Sun, 13 Dec 2026 16:10:04 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,38 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Lenny's Podcast — Jeff Patton: What AI Is Not Changing, the Two Things Great Product Teams Do, "Dancing Bearware," Why Waterfall Was a Warning, and Story Mapping in a Few Minutes (Conversational)</title>
+<itunes:title>Lenny's Podcast — Jeff Patton: What AI Is Not Changing, the Two Things Great Product Teams Do, "Dancing Bearware," Why Waterfall Was a Warning, and Story Mapping in a Few Minutes (Conversational)</itunes:title>
+<guid isPermaLink="false">lenny-jeff-patton</guid>
+<pubDate>Sun, 13 Dec 2026 16:10:04 GMT</pubDate>
+<description>Andrew and Ava brief Lenny's Podcast with Jeff Patton, author of User Story Mapping, on what AI is not changing: the two things Jeff looks for in a good product team (time with users every week and measuring whether a release helped), output versus outcome versus impact, the "dancing bearware" warning about vibe-coded products, why the Agile Manifesto says little about value and why the waterfall paper was a warning, story mapping as a few minutes of shared thinking, and why shared understanding matters for AI agents too. Listen to 12:00–17:00, 23:00–27:00 and 34:00–44:00.
+
+Listen verdict: LISTEN 12:00-17:00 (output, outcome and impact; the two things great teams do), 23:00-27:00 (dancing bearware) and 34:00-44:30 (Agile, waterfall and the Royce paper). Good 05:40-09:00 (waiter versus doctor), 20:00-23:00 (SOAP notes), 56:00-60:00 (shared understanding, vacation photo effect). Skim 02:30-05:00, 09:00-12:00, 27:00-34:00, 45:46-55:00, 60:00-67:00. Skip ads 04:20-05:40 and 33:00-34:00, and the lightning round 67:30-end (box-copy times).
+
+Sticky insights:
+- Two things Jeff looks for in a good product team: time with the people who use the product (at least weekly) and measuring whether each release made a difference.
+- Output is what you build, outcome is the benefit to users, impact is the benefit to the company and lags behind outcome.
+- 'Dancing bearware': a company with 2.65M users shipped an AI-built feature over its teams' warnings and, in Jeff's words, people hated it.
+- The waterfall diagram came from Winston Royce's paper, which warned that it invites failure; Jeff believes 15 of the 17 Agile Manifesto authors were consultants.
+- Shared understanding matters for AI agents as well as people; stories are for conversation, not perfect writing.</description>
+<itunes:summary>Andrew and Ava brief Lenny's Podcast with Jeff Patton, author of User Story Mapping, on what AI is not changing: the two things Jeff looks for in a good product team (time with users every week and measuring whether a release helped), output versus outcome versus impact, the "dancing bearware" warning about vibe-coded products, why the Agile Manifesto says little about value and why the waterfall paper was a warning, story mapping as a few minutes of shared thinking, and why shared understanding matters for AI agents too. Listen to 12:00–17:00, 23:00–27:00 and 34:00–44:00.
+
+Listen verdict: LISTEN 12:00-17:00 (output, outcome and impact; the two things great teams do), 23:00-27:00 (dancing bearware) and 34:00-44:30 (Agile, waterfall and the Royce paper). Good 05:40-09:00 (waiter versus doctor), 20:00-23:00 (SOAP notes), 56:00-60:00 (shared understanding, vacation photo effect). Skim 02:30-05:00, 09:00-12:00, 27:00-34:00, 45:46-55:00, 60:00-67:00. Skip ads 04:20-05:40 and 33:00-34:00, and the lightning round 67:30-end (box-copy times).
+
+Sticky insights:
+- Two things Jeff looks for in a good product team: time with the people who use the product (at least weekly) and measuring whether each release made a difference.
+- Output is what you build, outcome is the benefit to users, impact is the benefit to the company and lags behind outcome.
+- 'Dancing bearware': a company with 2.65M users shipped an AI-built feature over its teams' warnings and, in Jeff's words, people hated it.
+- The waterfall diagram came from Winston Royce's paper, which warned that it invites failure; Jeff believes 15 of the 17 Agile Manifesto authors were consultants.
+- Shared understanding matters for AI agents as well as people; stories are for conversation, not perfect writing.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/lenny-jeff-patton.mp3" length="15855020" type="audio/mpeg"/>
+<itunes:duration>16:31</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — Marcello Gallo (CRO, Factory): $100M ARR in ~11 Months, Uncapped Commission Tied to Consumption, One to Five Accounts per Rep, the Second Question Reps Fear, "Why Not 50?" on Discounts, and Replacing Clari in 35 Minutes (Conversational)</title>
 <itunes:title>20VC — Marcello Gallo (CRO, Factory): $100M ARR in ~11 Months, Uncapped Commission Tied to Consumption, One to Five Accounts per Rep, the Second Question Reps Fear, "Why Not 50?" on Discounts, and Replacing Clari in 35 Minutes (Conversational)</itunes:title>
