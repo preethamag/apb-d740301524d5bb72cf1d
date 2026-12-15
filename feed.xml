@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Tue, 15 Dec 2026 16:01:32 GMT</lastBuildDate>
-<pubDate>Tue, 15 Dec 2026 15:59:15 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:16:44 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 22:14:17 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Moonshots EP #322 — GPT-6.3 Astra: A Model That Works for a Full Day at a Fraction of the Cost, Skydive, Soft Nationalization, Ownership and Nvidia (Conversational)</title>
+<itunes:title>Moonshots EP #322 — GPT-6.3 Astra: A Model That Works for a Full Day at a Fraction of the Cost, Skydive, Soft Nationalization, Ownership and Nvidia (Conversational)</itunes:title>
+<guid isPermaLink="false">moonshots-322-gpt-6-3-astra</guid>
+<pubDate>Tue, 15 Dec 2026 22:14:17 GMT</pubDate>
+<description>Andrew and Ava brief Moonshots episode 322 with Emad Mostaque and the mates: OpenAI's GPT-6.3 Astra, which the hosts say matches or beats Anthropic's Fable 5.2 at one eleventh the price, its persistent mode for hours-long work, agents that coordinate themselves, why it might be so cheap, OpenAI's Skydive computer-control assistant and what it means for software, the retirement of GPT-5, AI math results, the reported 'soft nationalization' talks, JD Vance on ownership, robots, and Nvidia renting compute. Hosts' projections and opinions are labeled. Listen to 23:00–42:00, 43:00–54:00, 1:13:00–1:27:00 and 1:29:00–1:37:00.
+
+Listen verdict: LISTEN 23:00-42:00 (Astra, price, agents, looping), 43:00-54:00 (Skydive), 1:13:00-1:27:00 (soft nationalization and security), 1:29:00-1:37:00 (Vance, ownership, robots). Good 54:00-1:12:00 (GPT-5 retirement, math). Skim 00:00-23:00 warm-up, 1:37:00-1:46:00, 1:46:40-1:54:00 Nvidia, AMA. Skip ads and health segment.
+
+Sticky insights:
+- The hosts say GPT-6.3 Astra is the same or better than Anthropic's Fable 5.2 at one eleventh the price, and Peter says the frontier war has moved to price.
+- Astra has a persistent mode that can work on one problem for hours, sometimes as much as a day.
+- Dave says one agent can now act as the master and coordinate the others out of the box.
+- OpenAI's Skydive controls a Mac by voice or typing, and the hosts say it threatens software that relies on switching costs.</description>
+<itunes:summary>Andrew and Ava brief Moonshots episode 322 with Emad Mostaque and the mates: OpenAI's GPT-6.3 Astra, which the hosts say matches or beats Anthropic's Fable 5.2 at one eleventh the price, its persistent mode for hours-long work, agents that coordinate themselves, why it might be so cheap, OpenAI's Skydive computer-control assistant and what it means for software, the retirement of GPT-5, AI math results, the reported 'soft nationalization' talks, JD Vance on ownership, robots, and Nvidia renting compute. Hosts' projections and opinions are labeled. Listen to 23:00–42:00, 43:00–54:00, 1:13:00–1:27:00 and 1:29:00–1:37:00.
+
+Listen verdict: LISTEN 23:00-42:00 (Astra, price, agents, looping), 43:00-54:00 (Skydive), 1:13:00-1:27:00 (soft nationalization and security), 1:29:00-1:37:00 (Vance, ownership, robots). Good 54:00-1:12:00 (GPT-5 retirement, math). Skim 00:00-23:00 warm-up, 1:37:00-1:46:00, 1:46:40-1:54:00 Nvidia, AMA. Skip ads and health segment.
+
+Sticky insights:
+- The hosts say GPT-6.3 Astra is the same or better than Anthropic's Fable 5.2 at one eleventh the price, and Peter says the frontier war has moved to price.
+- Astra has a persistent mode that can work on one problem for hours, sometimes as much as a day.
+- Dave says one agent can now act as the master and coordinate the others out of the box.
+- OpenAI's Skydive controls a Mac by voice or typing, and the hosts say it threatens software that relies on switching costs.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-322-gpt-6-3-astra.mp3" length="28678700" type="audio/mpeg"/>
+<itunes:duration>29:52</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Lenny's Podcast — Google DeepMind's Melvin Johnson: Why Neon Won People Over, Behavior Over Raw Capability, How Post-Training Works, Design Taste, Alignment and AGI (Conversational)</title>
 <itunes:title>Lenny's Podcast — Google DeepMind's Melvin Johnson: Why Neon Won People Over, Behavior Over Raw Capability, How Post-Training Works, Design Taste, Alignment and AGI (Conversational)</itunes:title>
