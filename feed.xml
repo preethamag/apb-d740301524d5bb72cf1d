@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 14 Dec 2026 16:03:56 GMT</lastBuildDate>
-<pubDate>Mon, 14 Dec 2026 16:01:09 GMT</pubDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:01:32 GMT</lastBuildDate>
+<pubDate>Tue, 15 Dec 2026 15:59:15 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,36 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Lenny's Podcast — Google DeepMind's Melvin Johnson: Why Neon Won People Over, Behavior Over Raw Capability, How Post-Training Works, Design Taste, Alignment and AGI (Conversational)</title>
+<itunes:title>Lenny's Podcast — Google DeepMind's Melvin Johnson: Why Neon Won People Over, Behavior Over Raw Capability, How Post-Training Works, Design Taste, Alignment and AGI (Conversational)</itunes:title>
+<guid isPermaLink="false">lenny-deepmind-google-is-cooking</guid>
+<pubDate>Tue, 15 Dec 2026 15:59:15 GMT</pubDate>
+<description>Andrew and Ava brief Lenny's Podcast with Melvin Johnson, who leads post-training for Google's Gemini models at DeepMind: what changed at Google, why Neon optimized for behavior and taste over a bit of raw capability, how hallucination and over-scoping were reduced, how post-training works (supervised fine-tuning, then reinforcement learning), the design loop with Google's designers, open versus closed models, alignment, recursive self-improvement, AGI as a moving goalpost, and what AI in the physical world could unlock. Listen to 02:00–09:00, 11:00–17:00, 18:00–25:00, 28:00–36:00 and 43:00–53:00.
+
+Listen verdict: LISTEN 02:00-09:00 (what changed, the Neon behavior goals), 11:00-17:00 (hallucination, over-scoping, Twitter feedback), 18:00-25:00 (post-training explained) and 28:00-36:00 (design loop). Good 43:00-53:00 (alignment, self-improvement, AGI). Skim 36:00-43:00 and 53:00-66:00. Skip ads about 05:00-06:10 and 38:30-39:25, and the lightning round.
+
+Sticky insights:
+- Melvin says that for the first time, Google's Gemini leaderboard had more behavior metrics than quality metrics, and that if a trade-off was needed they would make the model nicer and lose two percent of capability.
+- He says the hallucination rate went from a double-digit percentage to lower single digits, and he names over-scoping in coding as another behavior they worked on.
+- Post-training is explained in two stages: supervised fine-tuning on good example answers, then reinforcement learning where sampled answers are rewarded.
+- Google's designers push the model and correct it in loops; the best results become training data and rewards, and a new version comes back within days to a week.</description>
+<itunes:summary>Andrew and Ava brief Lenny's Podcast with Melvin Johnson, who leads post-training for Google's Gemini models at DeepMind: what changed at Google, why Neon optimized for behavior and taste over a bit of raw capability, how hallucination and over-scoping were reduced, how post-training works (supervised fine-tuning, then reinforcement learning), the design loop with Google's designers, open versus closed models, alignment, recursive self-improvement, AGI as a moving goalpost, and what AI in the physical world could unlock. Listen to 02:00–09:00, 11:00–17:00, 18:00–25:00, 28:00–36:00 and 43:00–53:00.
+
+Listen verdict: LISTEN 02:00-09:00 (what changed, the Neon behavior goals), 11:00-17:00 (hallucination, over-scoping, Twitter feedback), 18:00-25:00 (post-training explained) and 28:00-36:00 (design loop). Good 43:00-53:00 (alignment, self-improvement, AGI). Skim 36:00-43:00 and 53:00-66:00. Skip ads about 05:00-06:10 and 38:30-39:25, and the lightning round.
+
+Sticky insights:
+- Melvin says that for the first time, Google's Gemini leaderboard had more behavior metrics than quality metrics, and that if a trade-off was needed they would make the model nicer and lose two percent of capability.
+- He says the hallucination rate went from a double-digit percentage to lower single digits, and he names over-scoping in coding as another behavior they worked on.
+- Post-training is explained in two stages: supervised fine-tuning on good example answers, then reinforcement learning where sampled answers are rewarded.
+- Google's designers push the model and correct it in loops; the best results become training data and rewards, and a new version comes back within days to a week.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/lenny-deepmind-google-is-cooking.mp3" length="16100396" type="audio/mpeg"/>
+<itunes:duration>16:46</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — Peter Specht of Creandum: Why Tripling Revenue Is No Longer Enough, Tranche Rounds as a "Ponzi Scheme," Moats and Kingmaking in AI, and Inside the Investment Committee (Conversational)</title>
 <itunes:title>20VC — Peter Specht of Creandum: Why Tripling Revenue Is No Longer Enough, Tranche Rounds as a "Ponzi Scheme," Moats and Kingmaking in AI, and Inside the Investment Committee (Conversational)</itunes:title>
