@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Thu, 17 Dec 2026 16:01:21 GMT</lastBuildDate>
-<pubDate>Thu, 17 Dec 2026 15:59:53 GMT</pubDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:05:18 GMT</lastBuildDate>
+<pubDate>Thu, 17 Dec 2026 19:03:45 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,20 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Moonshots EP #323 — 2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K (Conversational)</title>
+<itunes:title>Moonshots EP #323 — 2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K (Conversational)</itunes:title>
+<guid isPermaLink="false">moonshots-323-2027-predictions</guid>
+<pubDate>Thu, 17 Dec 2026 19:03:45 GMT</pubDate>
+<description>Andrew and Ava brief Moonshots EP #323 with Peter Diamandis, Salim Ismail, Dave Blundin, Alex Wissner-Gross and guest Emad Mostaque: grading last year's 2026 predictions, then 2027 predictions, including Peter's hundred-times return by an autonomous AI business, a US open-weight model (one whose trained weights anyone can download) ranking first globally, and cyberattacks tripling; Dave's prediction that fewer than 1% of Americans will have 1,000 AI agents and his "neural network horsepower" metric; Salim's predictions of conversing with elephants, an AI civil service in a G20 country, and Bitcoin at $200K; Alex's predictions on generalist models absorbing robotics specialists, computational cures for 200+ diseases, and the Fermi paradox, plus his hot take that quantum computing is cooked; Emad's predictions of a unified theory of physics, layoffs to digital twins, real-time photorealism, and a peak in digital advertising; and a lightning round. Every forecast is labeled as the speaker's prediction. Listen to 15:41–38:25, 42:00–49:45, 51:29–1:11:38 and 1:11:38–1:26:01.</description>
+<itunes:summary>Andrew and Ava brief Moonshots EP #323 with Peter Diamandis, Salim Ismail, Dave Blundin, Alex Wissner-Gross and guest Emad Mostaque: grading last year's 2026 predictions, then 2027 predictions, including Peter's hundred-times return by an autonomous AI business, a US open-weight model (one whose trained weights anyone can download) ranking first globally, and cyberattacks tripling; Dave's prediction that fewer than 1% of Americans will have 1,000 AI agents and his "neural network horsepower" metric; Salim's predictions of conversing with elephants, an AI civil service in a G20 country, and Bitcoin at $200K; Alex's predictions on generalist models absorbing robotics specialists, computational cures for 200+ diseases, and the Fermi paradox, plus his hot take that quantum computing is cooked; Emad's predictions of a unified theory of physics, layoffs to digital twins, real-time photorealism, and a peak in digital advertising; and a lightning round. Every forecast is labeled as the speaker's prediction. Listen to 15:41–38:25, 42:00–49:45, 51:29–1:11:38 and 1:11:38–1:26:01.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/moonshots-323-2027-predictions.mp3" length="23479340" type="audio/mpeg"/>
+<itunes:duration>24:27</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC Trio EP.87 — OpenAI: Microsoft Acquisition or IPO in 2027? Meta Blocks Instinct and the Agent Wars, Compute Stocks, Investment Committee: ClickHouse, Rogo or Exa, Cyber Hacks and Adobe (Conversational)</title>
 <itunes:title>20VC Trio EP.87 — OpenAI: Microsoft Acquisition or IPO in 2027? Meta Blocks Instinct and the Agent Wars, Compute Stocks, Investment Committee: ClickHouse, Rogo or Exa, Cyber Hacks and Adobe (Conversational)</itunes:title>
