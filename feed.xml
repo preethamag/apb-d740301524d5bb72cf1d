@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 16 Dec 2026 18:57:44 GMT</lastBuildDate>
-<pubDate>Wed, 16 Dec 2026 18:55:52 GMT</pubDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:01:21 GMT</lastBuildDate>
+<pubDate>Thu, 17 Dec 2026 15:59:53 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,20 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC Trio EP.87 — OpenAI: Microsoft Acquisition or IPO in 2027? Meta Blocks Instinct and the Agent Wars, Compute Stocks, Investment Committee: ClickHouse, Rogo or Exa, Cyber Hacks and Adobe (Conversational)</title>
+<itunes:title>20VC Trio EP.87 — OpenAI: Microsoft Acquisition or IPO in 2027? Meta Blocks Instinct and the Agent Wars, Compute Stocks, Investment Committee: ClickHouse, Rogo or Exa, Cyber Hacks and Adobe (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-openai-microsoft-ipo-agent-wars</guid>
+<pubDate>Thu, 17 Dec 2026 15:59:53 GMT</pubDate>
+<description>Andrew and Ava brief the 20VC trio, Harry Stebbings, Rory O'Driscoll and Jason Lemkin: Meta blocking Instinct on WhatsApp and platforms locking down access for AI agents, OpenAI's Skydive, why compute stocks fell (financing, not demand), OpenAI's leaked financials and whether it goes public or is bought by Microsoft in 2027, Nvidia and Bitcoin, the investment committee ranking Exa, ClickHouse and Rogo, Jason's vow not to invest in human-centric software, the wave of hacks, cyber stocks, and Adobe's weak growth outlook. Bets, forecasts and opinions are labeled. Listen to 04:18–13:30, 16:57–25:28 and 31:57–44:30.</description>
+<itunes:summary>Andrew and Ava brief the 20VC trio, Harry Stebbings, Rory O'Driscoll and Jason Lemkin: Meta blocking Instinct on WhatsApp and platforms locking down access for AI agents, OpenAI's Skydive, why compute stocks fell (financing, not demand), OpenAI's leaked financials and whether it goes public or is bought by Microsoft in 2027, Nvidia and Bitcoin, the investment committee ranking Exa, ClickHouse and Rogo, Jason's vow not to invest in human-centric software, the wave of hacks, cyber stocks, and Adobe's weak growth outlook. Bets, forecasts and opinions are labeled. Listen to 04:18–13:30, 16:57–25:28 and 31:57–44:30.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-openai-microsoft-ipo-agent-wars.mp3" length="18330284" type="audio/mpeg"/>
+<itunes:duration>19:06</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — The Case For Open Source AI, With Clem Delangue: Concentration vs Distribution, Cybersecurity Defense, OpenRouter Share, Cryptography, Nvidia and Limits on Open Models (Conversational)</title>
 <itunes:title>Big Technology — The Case For Open Source AI, With Clem Delangue: Concentration vs Distribution, Cybersecurity Defense, OpenRouter Share, Cryptography, Nvidia and Limits on Open Models (Conversational)</itunes:title>
