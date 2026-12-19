@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 19 Dec 2026 00:55:14 GMT</lastBuildDate>
-<pubDate>Sat, 19 Dec 2026 00:53:47 GMT</pubDate>
+<lastBuildDate>Sat, 19 Dec 2026 16:05:35 GMT</lastBuildDate>
+<pubDate>Sat, 19 Dec 2026 16:04:03 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,20 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense | Missing Etched and Hugging Face, with Ed Lando (Conversational)</title>
+<itunes:title>20VC — 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense | Missing Etched and Hugging Face, with Ed Lando (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-ed-lando-angel-investing</guid>
+<pubDate>Sat, 19 Dec 2026 16:04:03 GMT</pubDate>
+<description>Andrew and Ava brief 20VC with Harry Stebbings and angel investor Ed Lando of Pareto: where Ed's first investing money came from, why he writes many checks, and his ten lessons from more than a thousand investments, including not overlooking the quiet, determined nerd, being valuation sensitive in most cases (and missing Etched on price), getting second opinions on first impressions, not judging the initial idea (missing Hugging Face), backing impressive people recommended by impressive people, why almost nothing really works, timing versus founder quality, meeting all co-founders, watching emerging waves, and luck. Also: why Ed thinks pre-seed funds don't make sense, selling early stakes, and his interest in longevity and brain repair. Opinions are labeled as the speakers' views.</description>
+<itunes:summary>Andrew and Ava brief 20VC with Harry Stebbings and angel investor Ed Lando of Pareto: where Ed's first investing money came from, why he writes many checks, and his ten lessons from more than a thousand investments, including not overlooking the quiet, determined nerd, being valuation sensitive in most cases (and missing Etched on price), getting second opinions on first impressions, not judging the initial idea (missing Hugging Face), backing impressive people recommended by impressive people, why almost nothing really works, timing versus founder quality, meeting all co-founders, watching emerging waves, and luck. Also: why Ed thinks pre-seed funds don't make sense, selling early stakes, and his interest in longevity and brain repair. Opinions are labeled as the speakers' views.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-ed-lando-angel-investing.mp3" length="22128428" type="audio/mpeg"/>
+<itunes:duration>23:03</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology — OpenAI's Stunning New Voice AI, Meta's 2027 Ambitions, Microsoft's Copilot Woes (with Ranjan Roy) (Conversational)</title>
 <itunes:title>Big Technology — OpenAI's Stunning New Voice AI, Meta's 2027 Ambitions, Microsoft's Copilot Woes (with Ranjan Roy) (Conversational)</itunes:title>
