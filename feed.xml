@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Thu, 17 Dec 2026 19:05:53 GMT</lastBuildDate>
-<pubDate>Thu, 17 Dec 2026 19:03:45 GMT</pubDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:54:46 GMT</lastBuildDate>
+<pubDate>Sat, 19 Dec 2026 00:53:47 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,20 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — OpenAI's Stunning New Voice AI, Meta's 2027 Ambitions, Microsoft's Copilot Woes (with Ranjan Roy) (Conversational)</title>
+<itunes:title>Big Technology — OpenAI's Stunning New Voice AI, Meta's 2027 Ambitions, Microsoft's Copilot Woes (with Ranjan Roy) (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-openai-skydive-voice</guid>
+<pubDate>Sat, 19 Dec 2026 00:53:47 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology's Friday episode with Alex Kantrowitz and Ranjan Roy: OpenAI's Skydive, a voice interface that controls your computer, and Alex's Amazon bookkeeping demo; why it is fast (a continuous video stream instead of screenshots); their disagreement over whether clicking through today's apps is the lasting form; privacy and the Mac permissions Apple requires; whether voice control weakens Apple's hardware advantage; AI and IT services spending; OpenAI's delayed donut-shaped speaker; Meta's plans for Muse for Enterprise in 2027; and Microsoft's slowing Copilot seat growth. Opinions are labeled as the hosts' views.</description>
+<itunes:summary>Andrew and Ava brief Big Technology's Friday episode with Alex Kantrowitz and Ranjan Roy: OpenAI's Skydive, a voice interface that controls your computer, and Alex's Amazon bookkeeping demo; why it is fast (a continuous video stream instead of screenshots); their disagreement over whether clicking through today's apps is the lasting form; privacy and the Mac permissions Apple requires; whether voice control weakens Apple's hardware advantage; AI and IT services spending; OpenAI's delayed donut-shaped speaker; Meta's plans for Muse for Enterprise in 2027; and Microsoft's slowing Copilot seat growth. Opinions are labeled as the hosts' views.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-openai-skydive-voice.mp3" length="11125676" type="audio/mpeg"/>
+<itunes:duration>11:35</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots EP #323 — 2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K (Conversational)</title>
 <itunes:title>Moonshots EP #323 — 2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K (Conversational)</itunes:title>
