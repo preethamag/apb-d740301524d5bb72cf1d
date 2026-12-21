@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Sat, 19 Dec 2026 16:06:11 GMT</lastBuildDate>
-<pubDate>Sat, 19 Dec 2026 16:04:03 GMT</pubDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:09:12 GMT</lastBuildDate>
+<pubDate>Mon, 21 Dec 2026 22:08:09 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,20 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — My honest Opus 5.6 and Sonnet 5.6 review (with Claire Vo) (Conversational)</title>
+<itunes:title>How I AI — My honest Opus 5.6 and Sonnet 5.6 review (with Claire Vo) (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-opus-56-review</guid>
+<pubDate>Mon, 21 Dec 2026 22:08:09 GMT</pubDate>
+<description>Andrew and Ava brief How I AI, where Claire Vo reviews Anthropic's Claude Opus 5.6 and Sonnet 5.6. Opus is ambitious and spiky: it one-shot her Devin clone (Shopfloor, 14 cents a run) and worked autonomously for about 12 hours, but has weak taste and bad ideas. Sonnet is a tactical workhorse for clear, repeatable jobs at half the price. Also covered: the gap between engineering speed and product taste, Homeroom, holiday 3D demos and games, billing fixes, a desktop port, prompting fixes including an overnight prompt with a time and $15 budget, which model to use alongside GPT-6.3 Astra and Gemini 4 Neon, and double usage through January 3. Opinions are labeled as Claire's views.</description>
+<itunes:summary>Andrew and Ava brief How I AI, where Claire Vo reviews Anthropic's Claude Opus 5.6 and Sonnet 5.6. Opus is ambitious and spiky: it one-shot her Devin clone (Shopfloor, 14 cents a run) and worked autonomously for about 12 hours, but has weak taste and bad ideas. Sonnet is a tactical workhorse for clear, repeatable jobs at half the price. Also covered: the gap between engineering speed and product taste, Homeroom, holiday 3D demos and games, billing fixes, a desktop port, prompting fixes including an overnight prompt with a time and $15 budget, which model to use alongside GPT-6.3 Astra and Gemini 4 Neon, and double usage through January 3. Opinions are labeled as Claire's views.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-opus-56-review.mp3" length="13528748" type="audio/mpeg"/>
+<itunes:duration>14:06</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense | Missing Etched and Hugging Face, with Ed Lando (Conversational)</title>
 <itunes:title>20VC — 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense | Missing Etched and Hugging Face, with Ed Lando (Conversational)</itunes:title>
