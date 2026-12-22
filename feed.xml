@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 21 Dec 2026 22:09:12 GMT</lastBuildDate>
-<pubDate>Mon, 21 Dec 2026 22:08:09 GMT</pubDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:13:11 GMT</lastBuildDate>
+<pubDate>Tue, 22 Dec 2026 16:13:09 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback &amp; Biggest Surprise of the Year (with Harry Stebbings, Jason Lemkin and Rory O'Driscoll) (Conversational)</title>
+<itunes:title>20VC — The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback &amp; Biggest Surprise of the Year (with Harry Stebbings, Jason Lemkin and Rory O'Driscoll) (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-2026-startup-awards</guid>
+<pubDate>Tue, 22 Dec 2026 16:13:09 GMT</pubDate>
+<description>Andrew and Ava brief 20VC's 2026 Startup Awards, where the trio of Harry Stebbings, Jason Lemkin and Rory O'Driscoll hand out end-of-year awards. Founder of the year splits between Alex Karp of Palantir, Mark Zuckerberg and Dario Amodei of Anthropic, judged by results. Breakout founders include Noah of Instinct, Scott Wu of Cognition, Higgsfield and Kalshi. Comebacks include Perplexity, Snowflake, Plaid, OpenSea and Okta. Supporting actors include Alexandr Wang at Meta, Gwynne Shotwell at SpaceX and Harley Finkelstein at Shopify. Investors of the year center on early Anthropic backers such as Spark, Lightspeed and Amazon. Products of the year include Muse, Waymo, OpenClaw and Instinct, and the surprise of the year is that four of the Magnificent Seven underperformed the S&amp;P 500, with Apple best. All awards are the hosts' opinions, and Jason's 2027 agent prediction is labeled as his prediction.
+
+Listen verdict: LISTEN 00:03:31-00:09:32 (founder of the year), 00:15:36-00:17:19 (Snowflake and Plaid comebacks), 00:35:17-00:42:25 (product of the year, the 1,600-hour build-vs-buy math, OpenClaw to agents) and 00:42:30-00:47:04 (biggest surprises: Mag 7 vs S&amp;P, autonomous agents, software selloff). Good 00:09:58-00:13:35 (breakout founders) and 00:24:13-00:32:24 (investors). Skim supporting actor 00:19:42-00:24:13 and emerging investors 00:32:24-00:35:17. Skip sponsor reads 00:00:00-00:02:40 and 00:49:24-00:52:39 (box-transcript times).</description>
+<itunes:summary>Andrew and Ava brief 20VC's 2026 Startup Awards, where the trio of Harry Stebbings, Jason Lemkin and Rory O'Driscoll hand out end-of-year awards. Founder of the year splits between Alex Karp of Palantir, Mark Zuckerberg and Dario Amodei of Anthropic, judged by results. Breakout founders include Noah of Instinct, Scott Wu of Cognition, Higgsfield and Kalshi. Comebacks include Perplexity, Snowflake, Plaid, OpenSea and Okta. Supporting actors include Alexandr Wang at Meta, Gwynne Shotwell at SpaceX and Harley Finkelstein at Shopify. Investors of the year center on early Anthropic backers such as Spark, Lightspeed and Amazon. Products of the year include Muse, Waymo, OpenClaw and Instinct, and the surprise of the year is that four of the Magnificent Seven underperformed the S&amp;P 500, with Apple best. All awards are the hosts' opinions, and Jason's 2027 agent prediction is labeled as his prediction.
+
+Listen verdict: LISTEN 00:03:31-00:09:32 (founder of the year), 00:15:36-00:17:19 (Snowflake and Plaid comebacks), 00:35:17-00:42:25 (product of the year, the 1,600-hour build-vs-buy math, OpenClaw to agents) and 00:42:30-00:47:04 (biggest surprises: Mag 7 vs S&amp;P, autonomous agents, software selloff). Good 00:09:58-00:13:35 (breakout founders) and 00:24:13-00:32:24 (investors). Skim supporting actor 00:19:42-00:24:13 and emerging investors 00:32:24-00:35:17. Skip sponsor reads 00:00:00-00:02:40 and 00:49:24-00:52:39 (box-transcript times).</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-2026-startup-awards.mp3" length="11519276" type="audio/mpeg"/>
+<itunes:duration>12:00</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>How I AI — My honest Opus 5.6 and Sonnet 5.6 review (with Claire Vo) (Conversational)</title>
 <itunes:title>How I AI — My honest Opus 5.6 and Sonnet 5.6 review (with Claire Vo) (Conversational)</itunes:title>
