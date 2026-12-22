@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Tue, 22 Dec 2026 16:13:11 GMT</lastBuildDate>
-<pubDate>Tue, 22 Dec 2026 16:13:09 GMT</pubDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:34:57 GMT</lastBuildDate>
+<pubDate>Tue, 22 Dec 2026 16:34:55 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Lenny's Podcast — Why AI is creating a boom of new artists | Inside the next creator economy (with Jack Brody, Suno) (Conversational)</title>
+<itunes:title>Lenny's Podcast — Why AI is creating a boom of new artists | Inside the next creator economy (with Jack Brody, Suno) (Conversational)</itunes:title>
+<guid isPermaLink="false">lenny-ai-artists-creator-economy</guid>
+<pubDate>Tue, 22 Dec 2026 16:34:55 GMT</pubDate>
+<description>Andrew and Ava brief Lenny's Podcast with Jack Brody, chief product officer at Suno, the AI music app. Jack says AI is overturning old product rules: instead of a narrow ideal customer profile, Suno serves first-time creators and professional producers. He explains Suno's partnerships with Warner Music, BMG and Believe, retrained V6 models and revenue sharing with rights holders, and compares AI backlash to the history of music technology. Also covered: building from what models can do, why each prompt returns two songs and feeds preference data back to the model, a culture of innovation, why AI may mean more product managers per engineer, taste, hiring for adaptability, strategy with flywheels, the self-listening loop behind retention, lessons from Snapchat's 2018 redesign, and parenting with four kids under four. Opinions and predictions are labeled as Jack's.
+
+Listen verdict: LISTEN 00:01:41-00:08:44 (broad vs narrow audience), 00:20:11-00:22:51 (two outputs, preference data), 00:29:09-00:33:28 (PMs vs designers), 00:49:15-00:55:27 (retention, self-listening loop). Good 00:09:45-00:17:29 (rights, revenue share, music history) and 00:41:51-00:49:10 (strategy, flywheels, video). Skim 00:23:09-00:29:04 and 00:34:54-00:41:29. Skip sponsor reads around 00:08:44 and 00:33:28 (box-transcript times).</description>
+<itunes:summary>Andrew and Ava brief Lenny's Podcast with Jack Brody, chief product officer at Suno, the AI music app. Jack says AI is overturning old product rules: instead of a narrow ideal customer profile, Suno serves first-time creators and professional producers. He explains Suno's partnerships with Warner Music, BMG and Believe, retrained V6 models and revenue sharing with rights holders, and compares AI backlash to the history of music technology. Also covered: building from what models can do, why each prompt returns two songs and feeds preference data back to the model, a culture of innovation, why AI may mean more product managers per engineer, taste, hiring for adaptability, strategy with flywheels, the self-listening loop behind retention, lessons from Snapchat's 2018 redesign, and parenting with four kids under four. Opinions and predictions are labeled as Jack's.
+
+Listen verdict: LISTEN 00:01:41-00:08:44 (broad vs narrow audience), 00:20:11-00:22:51 (two outputs, preference data), 00:29:09-00:33:28 (PMs vs designers), 00:49:15-00:55:27 (retention, self-listening loop). Good 00:09:45-00:17:29 (rights, revenue share, music history) and 00:41:51-00:49:10 (strategy, flywheels, video). Skim 00:23:09-00:29:04 and 00:34:54-00:41:29. Skip sponsor reads around 00:08:44 and 00:33:28 (box-transcript times).</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/lenny-ai-artists-creator-economy.mp3" length="12844460" type="audio/mpeg"/>
+<itunes:duration>13:23</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback &amp; Biggest Surprise of the Year (with Harry Stebbings, Jason Lemkin and Rory O'Driscoll) (Conversational)</title>
 <itunes:title>20VC — The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback &amp; Biggest Surprise of the Year (with Harry Stebbings, Jason Lemkin and Rory O'Driscoll) (Conversational)</itunes:title>
