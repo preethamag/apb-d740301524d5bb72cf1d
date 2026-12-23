@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 23 Dec 2026 16:05:25 GMT</lastBuildDate>
-<pubDate>Wed, 23 Dec 2026 16:05:23 GMT</pubDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:28:07 GMT</lastBuildDate>
+<pubDate>Wed, 23 Dec 2026 16:28:05 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft) (Conversational)</title>
+<itunes:title>How I AI — How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft) (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-microsoft-copilot-context</guid>
+<pubDate>Wed, 23 Dec 2026 16:28:05 GMT</pubDate>
+<description>Andrew and Ava brief How I AI with Jacob Andreou, executive vice president of Copilot at Microsoft. Jacob explains how his team improved Copilot step by step: first basic quality tests, then improvements for individual customers, and now features for specific job functions like finance and sales. He argues that models and the way people interact with them need each other, and that context about a company's real work may matter more than raw model intelligence. Microsoft put the whole Office suite inside Copilot so individuals can change how they work without forcing colleagues to switch. Also covered: lessons from social apps, developers as early adopters, Copilot Code for non-developers running safely in the cloud, and designing AI coworker personalities. Opinions are labeled as Jacob's.
+
+Listen verdict: LISTEN 00:03:28-00:05:40 (quality ladder), 00:06:36-00:10:28 (models and form factors, context vs IQ, Work IQ) and 00:12:33-00:16:34 (Office inside Copilot, developers, Copilot Code). Good 00:01:45-00:03:28 (social lessons) and 00:16:50-00:19:40 (agent personality). Skip ads around 00:00:30-00:00:53 and 00:10:28-00:11:20 (box-transcript times).</description>
+<itunes:summary>Andrew and Ava brief How I AI with Jacob Andreou, executive vice president of Copilot at Microsoft. Jacob explains how his team improved Copilot step by step: first basic quality tests, then improvements for individual customers, and now features for specific job functions like finance and sales. He argues that models and the way people interact with them need each other, and that context about a company's real work may matter more than raw model intelligence. Microsoft put the whole Office suite inside Copilot so individuals can change how they work without forcing colleagues to switch. Also covered: lessons from social apps, developers as early adopters, Copilot Code for non-developers running safely in the cloud, and designing AI coworker personalities. Opinions are labeled as Jacob's.
+
+Listen verdict: LISTEN 00:03:28-00:05:40 (quality ladder), 00:06:36-00:10:28 (models and form factors, context vs IQ, Work IQ) and 00:12:33-00:16:34 (Office inside Copilot, developers, Copilot Code). Good 00:01:45-00:03:28 (social lessons) and 00:16:50-00:19:40 (agent personality). Skip ads around 00:00:30-00:00:53 and 00:10:28-00:11:20 (box-transcript times).</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-microsoft-copilot-context.mp3" length="8542508" type="audio/mpeg"/>
+<itunes:duration>8:54</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology Podcast — Will AI Survive The Politics Of 2027? — With Anthony Scaramucci (Conversational)</title>
 <itunes:title>Big Technology Podcast — Will AI Survive The Politics Of 2027? — With Anthony Scaramucci (Conversational)</itunes:title>
