@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Tue, 22 Dec 2026 16:35:30 GMT</lastBuildDate>
-<pubDate>Tue, 22 Dec 2026 16:34:55 GMT</pubDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:05:25 GMT</lastBuildDate>
+<pubDate>Wed, 23 Dec 2026 16:05:23 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology Podcast — Will AI Survive The Politics Of 2027? — With Anthony Scaramucci (Conversational)</title>
+<itunes:title>Big Technology Podcast — Will AI Survive The Politics Of 2027? — With Anthony Scaramucci (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-scaramucci-politics-2027</guid>
+<pubDate>Wed, 23 Dec 2026 16:05:23 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology Podcast with Anthony Scaramucci on the political backlash against tech and AI. Scaramucci argues tech leaders got too close to Trump and acted as if the rules didn't apply to them, and warns that two-tiered systems kill hope for aspiring founders. He says companies should help ordinary people directly, through food banks, education and free AI training, because AI tools are the "last mile" while disadvantaged kids need help with the "first 18 miles." The host reads polls showing most Americans think AI is moving too fast and oppose local data centers. Also covered: the midterms and Democrats taking Congress, Texas Democrats' stance on data centers, the allegations around Nvidia's Jensen Huang, Scaramucci's bullish market view, Bitcoin, and his guesses for 2028. Opinions, predictions and allegations are labeled as such.
+
+Listen verdict: LISTEN 00:02:38-00:10:19 (Trump and tech, two-tiered systems), 00:14:38-00:20:44 (last mile vs first 18 miles, food insecurity), 00:21:34-00:31:13 (polls, community engagement, free AI training). Good 00:34:40-00:39:04 (midterms, Texas Democrats) and 00:43:25-00:47:53 (Jensen Huang). Skim 00:10:19-00:14:38 and 00:48:45-00:53:59 (markets, Bitcoin, 2028). Skip ads at the start, around 00:31:13-00:33:49, and at the end (box-transcript times).</description>
+<itunes:summary>Andrew and Ava brief Big Technology Podcast with Anthony Scaramucci on the political backlash against tech and AI. Scaramucci argues tech leaders got too close to Trump and acted as if the rules didn't apply to them, and warns that two-tiered systems kill hope for aspiring founders. He says companies should help ordinary people directly, through food banks, education and free AI training, because AI tools are the "last mile" while disadvantaged kids need help with the "first 18 miles." The host reads polls showing most Americans think AI is moving too fast and oppose local data centers. Also covered: the midterms and Democrats taking Congress, Texas Democrats' stance on data centers, the allegations around Nvidia's Jensen Huang, Scaramucci's bullish market view, Bitcoin, and his guesses for 2028. Opinions, predictions and allegations are labeled as such.
+
+Listen verdict: LISTEN 00:02:38-00:10:19 (Trump and tech, two-tiered systems), 00:14:38-00:20:44 (last mile vs first 18 miles, food insecurity), 00:21:34-00:31:13 (polls, community engagement, free AI training). Good 00:34:40-00:39:04 (midterms, Texas Democrats) and 00:43:25-00:47:53 (Jensen Huang). Skim 00:10:19-00:14:38 and 00:48:45-00:53:59 (markets, Bitcoin, 2028). Skip ads at the start, around 00:31:13-00:33:49, and at the end (box-transcript times).</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-scaramucci-politics-2027.mp3" length="11026220" type="audio/mpeg"/>
+<itunes:duration>11:29</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Lenny's Podcast — Why AI is creating a boom of new artists | Inside the next creator economy (with Jack Brody, Suno) (Conversational)</title>
 <itunes:title>Lenny's Podcast — Why AI is creating a boom of new artists | Inside the next creator economy (with Jack Brody, Suno) (Conversational)</itunes:title>
