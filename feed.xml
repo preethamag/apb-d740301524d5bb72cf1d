@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Wed, 23 Dec 2026 16:28:07 GMT</lastBuildDate>
-<pubDate>Wed, 23 Dec 2026 16:28:05 GMT</pubDate>
+<lastBuildDate>Fri, 25 Dec 2026 18:59:38 GMT</lastBuildDate>
+<pubDate>Fri, 25 Dec 2026 18:59:36 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology Podcast — 2026 In Review: It Really Was The Year Of Agents! (with Ranjan Roy) (Conversational)</title>
+<itunes:title>Big Technology Podcast — 2026 In Review: It Really Was The Year Of Agents! (with Ranjan Roy) (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-2026-review-agents</guid>
+<pubDate>Fri, 25 Dec 2026 18:59:36 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology Podcast's Christmas 2026 review with Alex Kantrowitz and Ranjan Roy of Margins. Alex admits Ranjan was right that 2026 was the year of AI agents, and calls it possibly the most consequential year in tech history. They debate whether better models or better harnesses drove the leap, and credit open-weight models too. Anthropic's rise is their story of the year, with revenue growth, purpose-built apps like Claude Code, and a successful IPO, while ChatGPT lost its status as the default name for AI. Also covered: Jensen Huang as the shock of the year, Chinese AI labs and export controls, whether OpenAI grew up, Meta's comeback with Muse, and grading their 2026 predictions, including Apple and Siri. Opinions and reported allegations are labeled as such.
+
+Listen verdict: LISTEN 00:02:34-00:06:55 (year of agents), 00:07:48-00:12:14 (what enabled the leap, models vs harnesses) and 00:12:14-00:17:32 (Anthropic story of the year). Good 00:19:21-00:24:31 (Jensen, Chinese labs) and 00:26:16-00:29:52 (Meta, predictions, Apple). Skim 00:17:32-00:19:21 (OpenAI, Skydive) and 00:24:31-00:26:16 (OpenAI grew up). Skip ads at the start and end (box-transcript times).</description>
+<itunes:summary>Andrew and Ava brief Big Technology Podcast's Christmas 2026 review with Alex Kantrowitz and Ranjan Roy of Margins. Alex admits Ranjan was right that 2026 was the year of AI agents, and calls it possibly the most consequential year in tech history. They debate whether better models or better harnesses drove the leap, and credit open-weight models too. Anthropic's rise is their story of the year, with revenue growth, purpose-built apps like Claude Code, and a successful IPO, while ChatGPT lost its status as the default name for AI. Also covered: Jensen Huang as the shock of the year, Chinese AI labs and export controls, whether OpenAI grew up, Meta's comeback with Muse, and grading their 2026 predictions, including Apple and Siri. Opinions and reported allegations are labeled as such.
+
+Listen verdict: LISTEN 00:02:34-00:06:55 (year of agents), 00:07:48-00:12:14 (what enabled the leap, models vs harnesses) and 00:12:14-00:17:32 (Anthropic story of the year). Good 00:19:21-00:24:31 (Jensen, Chinese labs) and 00:26:16-00:29:52 (Meta, predictions, Apple). Skim 00:17:32-00:19:21 (OpenAI, Skydive) and 00:24:31-00:26:16 (OpenAI grew up). Skip ads at the start and end (box-transcript times).</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-2026-review-agents.mp3" length="9124268" type="audio/mpeg"/>
+<itunes:duration>9:30</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>How I AI — How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft) (Conversational)</title>
 <itunes:title>How I AI — How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft) (Conversational)</itunes:title>
