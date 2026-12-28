@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 16:11:26 GMT</lastBuildDate>
-<pubDate>Mon, 28 Dec 2026 16:10:50 GMT</pubDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:28:22 GMT</lastBuildDate>
+<pubDate>Mon, 28 Dec 2026 16:28:21 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>How I AI — Inside Loom's AI playbook: Codex, Cursor, and tiny teams (with Zach Waugh and Rick Messer) (Conversational)</title>
+<itunes:title>How I AI — Inside Loom's AI playbook: Codex, Cursor, and tiny teams (with Zach Waugh and Rick Messer) (Conversational)</itunes:title>
+<guid isPermaLink="false">how-i-ai-loom-ai-playbook</guid>
+<pubDate>Mon, 28 Dec 2026 16:28:21 GMT</pubDate>
+<description>Andrew and Ava brief How I AI's conversation between Claire Vo and Loom's Zach Waugh (engineer) and Rick Messer (designer). Loom, Atlassian's video messaging tool, gave them six weeks to rebuild its Mac app from scratch with AI. They describe building before designing, using live debug panels, letting designers and product managers ship code, using Figma to prompt coding tools, splitting up oversized changes, and creating custom AI skills to diagnose failed recordings. Humans still review code and decide which features to leave out.
+
+Listen verdict: LISTEN 00:05:10-00:09:00 (debug panels and designers shipping code), 00:10:19-00:12:55 (using Apple's design system in Figma to prompt AI) and 00:18:12-00:22:33 (diagnosing failed recordings and rebuilding from scratch). Good 00:01:28-00:05:10 (six-week rebuild), 00:16:04-00:18:12 (large pull requests) and 00:22:33-00:26:00 (what remains human). Skim 00:09:00-00:10:19 (team coordination) and 00:14:05-00:16:04 (ghost holes demo). Skip ads at the start and around 00:12:55-00:14:05.</description>
+<itunes:summary>Andrew and Ava brief How I AI's conversation between Claire Vo and Loom's Zach Waugh (engineer) and Rick Messer (designer). Loom, Atlassian's video messaging tool, gave them six weeks to rebuild its Mac app from scratch with AI. They describe building before designing, using live debug panels, letting designers and product managers ship code, using Figma to prompt coding tools, splitting up oversized changes, and creating custom AI skills to diagnose failed recordings. Humans still review code and decide which features to leave out.
+
+Listen verdict: LISTEN 00:05:10-00:09:00 (debug panels and designers shipping code), 00:10:19-00:12:55 (using Apple's design system in Figma to prompt AI) and 00:18:12-00:22:33 (diagnosing failed recordings and rebuilding from scratch). Good 00:01:28-00:05:10 (six-week rebuild), 00:16:04-00:18:12 (large pull requests) and 00:22:33-00:26:00 (what remains human). Skim 00:09:00-00:10:19 (team coordination) and 00:14:05-00:16:04 (ghost holes demo). Skip ads at the start and around 00:12:55-00:14:05.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/how-i-ai-loom-ai-playbook.mp3" length="7413932" type="audio/mpeg"/>
+<itunes:duration>7:43</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>20VC — 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027 (Conversational)</title>
 <itunes:title>20VC — 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027 (Conversational)</itunes:title>
