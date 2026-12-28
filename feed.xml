@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Fri, 25 Dec 2026 19:00:06 GMT</lastBuildDate>
-<pubDate>Fri, 25 Dec 2026 18:59:36 GMT</pubDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:10:52 GMT</lastBuildDate>
+<pubDate>Mon, 28 Dec 2026 16:10:50 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>20VC — 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027 (Conversational)</title>
+<itunes:title>20VC — 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027 (Conversational)</itunes:title>
+<guid isPermaLink="false">20vc-2027-predictions</guid>
+<pubDate>Mon, 28 Dec 2026 16:10:50 GMT</pubDate>
+<description>Andrew and Ava brief 20VC's 2027 predictions episode with Harry Stebbings, Jason Lemkin and Rory O'Driscoll. Every forecast is a host prediction. Jason's host prediction is that security stocks double again; the hosts debate which AI companies are overvalued, which agent infrastructure startups will break out or be acquired, and whether OpenAI will change CEOs before going public. They also cover cyberattacks, the IPO market, the Magnificent Seven, traditional software, public backlash against tech, layoffs and venture fundraising.
+
+Listen verdict: LISTEN 00:21:29-00:26:23 (acquisitions of agent infrastructure), 00:28:32-00:34:22 (how spending splits between model providers and incumbents, cyberattacks) and 00:37:53-00:43:43 (Magnificent Seven and traditional software). Good 00:06:39-00:17:06 (valuations and breakout startups) and 00:43:43-00:47:23 (unpopular predictions). Skim 00:04:03-00:06:39 (neoclouds), 00:17:06-00:21:29 (CEOs) and 00:34:22-00:37:53 (IPOs). Skip ads at the start and end.</description>
+<itunes:summary>Andrew and Ava brief 20VC's 2027 predictions episode with Harry Stebbings, Jason Lemkin and Rory O'Driscoll. Every forecast is a host prediction. Jason's host prediction is that security stocks double again; the hosts debate which AI companies are overvalued, which agent infrastructure startups will break out or be acquired, and whether OpenAI will change CEOs before going public. They also cover cyberattacks, the IPO market, the Magnificent Seven, traditional software, public backlash against tech, layoffs and venture fundraising.
+
+Listen verdict: LISTEN 00:21:29-00:26:23 (acquisitions of agent infrastructure), 00:28:32-00:34:22 (how spending splits between model providers and incumbents, cyberattacks) and 00:37:53-00:43:43 (Magnificent Seven and traditional software). Good 00:06:39-00:17:06 (valuations and breakout startups) and 00:43:43-00:47:23 (unpopular predictions). Skim 00:04:03-00:06:39 (neoclouds), 00:17:06-00:21:29 (CEOs) and 00:34:22-00:37:53 (IPOs). Skip ads at the start and end.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/20vc-2027-predictions.mp3" length="12311852" type="audio/mpeg"/>
+<itunes:duration>12:49</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Big Technology Podcast — 2026 In Review: It Really Was The Year Of Agents! (with Ranjan Roy) (Conversational)</title>
 <itunes:title>Big Technology Podcast — 2026 In Review: It Really Was The Year Of Agents! (with Ranjan Roy) (Conversational)</itunes:title>
