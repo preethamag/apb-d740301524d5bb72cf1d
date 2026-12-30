@@ -7,8 +7,8 @@
 <description>Private conversational briefings of the podcasts Preetham follows (Moonshots, 20VC, Big Technology, How I AI, Lenny's Podcast). Personal feed -- not a public show.</description>
 <language>en-us</language>
 <copyright>Private feed for Preetham Gowda</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 19:22:48 GMT</lastBuildDate>
-<pubDate>Mon, 28 Dec 2026 19:21:14 GMT</pubDate>
+<lastBuildDate>Wed, 30 Dec 2026 16:12:50 GMT</lastBuildDate>
+<pubDate>Wed, 30 Dec 2026 16:10:09 GMT</pubDate>
 <image><url>https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg</url><title>Atlas Podme Briefings</title><link>https://preethamag.github.io/apb-d740301524d5bb72cf1d/</link></image>
 <itunes:title>Atlas Podme Briefings</itunes:title>
 <itunes:author>Atlas Gowda</itunes:author>
@@ -22,6 +22,24 @@
 <googleplay:block>yes</googleplay:block>
 <podcast:locked>yes</podcast:locked>
 <podcast:guid>b044ab43-6e17-5859-8432-0c8418dce19c</podcast:guid>
+<item>
+<title>Big Technology — The Truth About How AI Is Changing Work, With Molly Graham (Conversational)</title>
+<itunes:title>Big Technology — The Truth About How AI Is Changing Work, With Molly Graham (Conversational)</itunes:title>
+<guid isPermaLink="false">big-technology-molly-graham</guid>
+<pubDate>Wed, 30 Dec 2026 16:10:09 GMT</pubDate>
+<description>Andrew and Ava brief Big Technology Podcast's holiday crossover with TED's WorkLife, "The Truth About How AI Is Changing Work — With Molly Graham." Alex Kantrowitz and Molly Graham, host of WorkLife, discuss whether AI is eliminating jobs, why hiring is quietly slowing, how people adapt when parts of a job change, how small teams are doing work that used to take whole departments, and the emerging rules of AI etiquette at work. Opinions and predictions are labeled as those of the speakers.
+
+Listen verdict: LISTEN 19:19-28:56 (the silent hiring freeze and Molly's rule of thumb on headcount growth), 39:25-48:25 (Ethan Mollick on small teams and the organizational AI gap) and 58:43-1:03:02 (what not to do with AI at work). Good 00:52-06:08 (jobs data and fear narratives), 11:23-17:36 (OECD adoption data) and 32:30-39:25 (adapting to change). Skim the mid-roll ads around 28:56-31:36 and the closing promos.</description>
+<itunes:summary>Andrew and Ava brief Big Technology Podcast's holiday crossover with TED's WorkLife, "The Truth About How AI Is Changing Work — With Molly Graham." Alex Kantrowitz and Molly Graham, host of WorkLife, discuss whether AI is eliminating jobs, why hiring is quietly slowing, how people adapt when parts of a job change, how small teams are doing work that used to take whole departments, and the emerging rules of AI etiquette at work. Opinions and predictions are labeled as those of the speakers.
+
+Listen verdict: LISTEN 19:19-28:56 (the silent hiring freeze and Molly's rule of thumb on headcount growth), 39:25-48:25 (Ethan Mollick on small teams and the organizational AI gap) and 58:43-1:03:02 (what not to do with AI at work). Good 00:52-06:08 (jobs data and fear narratives), 11:23-17:36 (OECD adoption data) and 32:30-39:25 (adapting to change). Skim the mid-roll ads around 28:56-31:36 and the closing promos.</itunes:summary>
+<enclosure url="https://preethamag.github.io/apb-d740301524d5bb72cf1d/audio/big-technology-molly-graham.mp3" length="19543724" type="audio/mpeg"/>
+<itunes:duration>20:21</itunes:duration>
+<itunes:author>Atlas Gowda</itunes:author>
+<itunes:image href="https://preethamag.github.io/apb-d740301524d5bb72cf1d/cover-v2.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>Moonshots EP #324 — Holiday Special: Answering the Hardest Questions We've Ever Asked (Conversational)</title>
 <itunes:title>Moonshots EP #324 — Holiday Special: Answering the Hardest Questions We've Ever Asked (Conversational)</itunes:title>
